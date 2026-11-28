@@ -2393,13 +2393,40 @@
       "duration": 40,
       "recovery": 53,
       "source": "whoop-api"
+    },
+    {
+      "id": "whoop-api-73badf71-6a7d-4920-a829-22e4b488adef",
+      "date": "2026-11-28",
+      "strain": 7.5,
+      "type": null,
+      "duration": 44,
+      "recovery": 39,
+      "source": "whoop-api"
+    },
+    {
+      "id": "whoop-api-eee6fc42-82e7-4534-89dd-ed721e57d304",
+      "date": "2026-11-28",
+      "strain": 6.1,
+      "type": null,
+      "duration": 63,
+      "recovery": 39,
+      "source": "whoop-api"
+    },
+    {
+      "id": "whoop-api-da6fa9ff-e849-4e9a-99aa-6994aba75d27",
+      "date": "2026-11-28",
+      "strain": 8.4,
+      "type": null,
+      "duration": 109,
+      "recovery": 39,
+      "source": "whoop-api"
     }
   ],
-  "lastSync": "2026-11-28T14:55:50.532Z",
+  "lastSync": "2026-11-28T23:15:01.208Z",
   "syncStats": {
-    "added": 0,
+    "added": 3,
     "preserved": 265,
     "updated": 0,
-    "total": 266
+    "total": 269
   }
 }
