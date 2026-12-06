@@ -2438,13 +2438,22 @@
       "duration": 64,
       "recovery": 63,
       "source": "whoop-api"
+    },
+    {
+      "id": "whoop-api-c0f7a0bf-86a0-4997-b862-4c723b8b4196",
+      "date": "2026-12-06",
+      "strain": 5.1,
+      "type": null,
+      "duration": 77,
+      "recovery": 43,
+      "source": "whoop-api"
     }
   ],
-  "lastSync": "2026-12-06T15:04:16.337Z",
+  "lastSync": "2026-12-06T23:50:20.746Z",
   "syncStats": {
-    "added": 0,
+    "added": 1,
     "preserved": 270,
     "updated": 0,
-    "total": 271
+    "total": 272
   }
 }
