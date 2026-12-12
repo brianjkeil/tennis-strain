@@ -2478,18 +2478,36 @@
     {
       "id": "whoop-api-951b54eb-d03e-4ec7-8322-a9c98eb2e445",
       "date": "2026-12-10",
+      "strain": 6.2,
+      "type": null,
+      "duration": 176,
+      "recovery": 64,
+      "source": "whoop-api"
+    },
+    {
+      "id": "whoop-api-1f102b4a-c856-4944-90f6-df06a040bafd",
+      "date": "2026-12-11",
       "strain": 4.7,
       "type": null,
-      "duration": 17,
-      "recovery": 64,
+      "duration": 115,
+      "recovery": 85,
+      "source": "whoop-api"
+    },
+    {
+      "id": "whoop-api-57f58eb4-0769-4e10-8837-30937a79fe69",
+      "date": "2026-12-11",
+      "strain": 5.6,
+      "type": null,
+      "duration": 180,
+      "recovery": 85,
       "source": "whoop-api"
     }
   ],
-  "lastSync": "2026-12-11T13:17:01.995Z",
+  "lastSync": "2026-12-12T09:03:59.537Z",
   "syncStats": {
     "added": 2,
-    "preserved": 273,
-    "updated": 0,
-    "total": 276
+    "preserved": 274,
+    "updated": 1,
+    "total": 278
   }
 }
