@@ -2501,13 +2501,22 @@
       "duration": 180,
       "recovery": 85,
       "source": "whoop-api"
+    },
+    {
+      "id": "whoop-api-c948b2ab-5486-471f-8975-01535c74310f",
+      "date": "2026-12-12",
+      "strain": 5.3,
+      "type": null,
+      "duration": 231,
+      "recovery": 53,
+      "source": "whoop-api"
     }
   ],
-  "lastSync": "2026-12-12T09:03:59.537Z",
+  "lastSync": "2026-12-13T03:45:35.804Z",
   "syncStats": {
-    "added": 2,
-    "preserved": 274,
-    "updated": 1,
-    "total": 278
+    "added": 1,
+    "preserved": 276,
+    "updated": 0,
+    "total": 279
   }
 }
