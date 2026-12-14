@@ -2521,10 +2521,10 @@
       "source": "whoop-api"
     }
   ],
-  "lastSync": "2026-12-13T20:46:21.493Z",
+  "lastSync": "2026-12-14T12:01:22.212Z",
   "syncStats": {
-    "added": 1,
-    "preserved": 277,
+    "added": 0,
+    "preserved": 278,
     "updated": 0,
     "total": 280
   }
