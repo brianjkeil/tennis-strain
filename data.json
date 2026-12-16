@@ -2519,13 +2519,31 @@
       "duration": 169,
       "recovery": 44,
       "source": "whoop-api"
+    },
+    {
+      "id": "whoop-api-d1fff8d7-247f-4c07-959d-cc69b410acd9",
+      "date": "2026-12-15",
+      "strain": 6.2,
+      "type": null,
+      "duration": 21,
+      "recovery": 73,
+      "source": "whoop-api"
+    },
+    {
+      "id": "whoop-api-a9231296-1618-4ce9-b5cc-c4d8673cff18",
+      "date": "2026-12-15",
+      "strain": 5.1,
+      "type": null,
+      "duration": 27,
+      "recovery": 73,
+      "source": "whoop-api"
     }
   ],
-  "lastSync": "2026-12-15T13:37:42.497Z",
+  "lastSync": "2026-12-16T08:18:36.557Z",
   "syncStats": {
-    "added": 0,
+    "added": 2,
     "preserved": 278,
     "updated": 0,
-    "total": 280
+    "total": 282
   }
 }
