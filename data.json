@@ -2577,18 +2577,27 @@
     {
       "id": "whoop-api-f0d5ae14-1dcd-4a70-b16e-3334301af28d",
       "date": "2026-12-19",
-      "strain": 7.4,
+      "strain": 7.8,
       "type": null,
-      "duration": 36,
+      "duration": 59,
+      "recovery": 76,
+      "source": "whoop-api"
+    },
+    {
+      "id": "whoop-api-378fae46-d0eb-49b1-bffc-396252bb943f",
+      "date": "2026-12-19",
+      "strain": 11.1,
+      "type": null,
+      "duration": 86,
       "recovery": 76,
       "source": "whoop-api"
     }
   ],
-  "lastSync": "2026-12-19T20:48:41.463Z",
+  "lastSync": "2026-12-20T03:19:01.476Z",
   "syncStats": {
     "added": 1,
-    "preserved": 283,
-    "updated": 0,
-    "total": 287
+    "preserved": 284,
+    "updated": 1,
+    "total": 288
   }
 }
