@@ -2620,10 +2620,10 @@
       "source": "whoop-api"
     }
   ],
-  "lastSync": "2026-12-22T22:41:40.797Z",
+  "lastSync": "2026-12-23T04:30:28.184Z",
   "syncStats": {
-    "added": 1,
-    "preserved": 287,
+    "added": 0,
+    "preserved": 288,
     "updated": 0,
     "total": 291
   }
