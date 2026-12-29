@@ -2631,18 +2631,18 @@
     {
       "id": "whoop-api-fbb357d7-fb92-44f5-b81f-4843632d3f11",
       "date": "2026-12-28",
-      "strain": 7.2,
+      "strain": 8.7,
       "type": null,
-      "duration": 42,
+      "duration": 102,
       "recovery": 44,
       "source": "whoop-api"
     }
   ],
-  "lastSync": "2026-12-28T15:23:55.945Z",
+  "lastSync": "2026-12-29T01:25:50.148Z",
   "syncStats": {
-    "added": 1,
-    "preserved": 289,
-    "updated": 0,
+    "added": 0,
+    "preserved": 290,
+    "updated": 1,
     "total": 293
   }
 }
