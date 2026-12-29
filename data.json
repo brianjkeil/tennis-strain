@@ -2636,13 +2636,31 @@
       "duration": 102,
       "recovery": 44,
       "source": "whoop-api"
+    },
+    {
+      "id": "whoop-api-15dc1cdd-7a71-4cc3-a73d-11b9bf2cda4b",
+      "date": "2026-12-29",
+      "strain": 6.5,
+      "type": null,
+      "duration": 86,
+      "recovery": 55,
+      "source": "whoop-api"
+    },
+    {
+      "id": "whoop-api-b1c78760-30d3-41b4-be23-bcc0eb9cc144",
+      "date": "2026-12-29",
+      "strain": 7.8,
+      "type": null,
+      "duration": 80,
+      "recovery": 55,
+      "source": "whoop-api"
     }
   ],
-  "lastSync": "2026-12-29T14:25:46.369Z",
+  "lastSync": "2026-12-29T22:59:27.785Z",
   "syncStats": {
-    "added": 0,
+    "added": 2,
     "preserved": 290,
     "updated": 0,
-    "total": 293
+    "total": 295
   }
 }
