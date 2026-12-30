@@ -2654,13 +2654,22 @@
       "duration": 80,
       "recovery": 55,
       "source": "whoop-api"
+    },
+    {
+      "id": "whoop-api-1205c406-65a7-4558-8425-a64c5987d6cf",
+      "date": "2026-12-30",
+      "strain": 4.6,
+      "type": null,
+      "duration": 75,
+      "recovery": 82,
+      "source": "whoop-api"
     }
   ],
-  "lastSync": "2026-12-30T13:32:46.893Z",
+  "lastSync": "2026-12-30T23:12:00.685Z",
   "syncStats": {
-    "added": 0,
+    "added": 1,
     "preserved": 292,
     "updated": 0,
-    "total": 295
+    "total": 296
   }
 }
