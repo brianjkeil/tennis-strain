@@ -344,7 +344,9 @@ async function fetchDataJson() {
       return fresh ? { ...s, type: local.type, pendingAt: local.pendingAt } : { ...s, type: s.type || local.type || null };
     });
     const remoteIds = new Set(data.sessions.map(s=>s.id));
-    sessions.filter(s=>!remoteIds.has(s.id) && !String(s.id).startsWith('whoop-')).forEach(s=>merged.push(s));
+    // Keep what only this browser has (hand-logged, CSV imports), minus deleted sessions and CSV copies of synced ones.
+    const synced = s => data.sessions.some(r=>r.date===s.date && Math.abs(r.strain-s.strain)<0.06);
+    sessions.filter(s=>!remoteIds.has(s.id) && !String(s.id).startsWith('whoop-api-') && !(s.source==='whoop-csv' && synced(s))).forEach(s=>merged.push(s));
     sessions = merged.sort((a,b)=>new Date(a.date)-new Date(b.date));
     save();
     if (data.lastSync) {
