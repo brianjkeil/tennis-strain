@@ -1,31 +1,30 @@
 {
   "sessions": [
     {
-      "id": "whoop-api-ff4de1c6-1298-42c4-89c1-105f3679a821",
-      "date": "2026-01-01",
-      "strain": 11.5,
-      "type": "singles",
-      "duration": 62,
-      "recovery": 36,
-      "source": "whoop-api"
-    },
-    {
       "id": "whoop-api-186e5b55-637f-4631-875d-e55c1a6a4222",
       "date": "2026-01-01",
       "strain": 11,
       "type": "singles",
       "duration": 73,
       "recovery": 36,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-01T15:09:00.330Z",
+      "avgHr": 110,
+      "maxHr": 144,
+      "pctRecorded": 1
     },
     {
-      "id": "whoop-api-7c999860-f201-4e1b-9303-ab69bdf156f0",
-      "date": "2026-01-02",
-      "strain": 13.4,
+      "id": "whoop-api-ff4de1c6-1298-42c4-89c1-105f3679a821",
+      "date": "2026-01-01",
+      "strain": 11.5,
       "type": "singles",
-      "duration": 82,
-      "recovery": 66,
-      "source": "whoop-api"
+      "duration": 62,
+      "recovery": 36,
+      "source": "whoop-api",
+      "start": "2026-01-01T16:23:00.000Z",
+      "avgHr": 114,
+      "maxHr": 150,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-ebebb750-97a7-4581-9aa5-4e7c5bce8696",
@@ -34,7 +33,24 @@
       "type": "doubles",
       "duration": 87,
       "recovery": 66,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-02T13:04:30.430Z",
+      "avgHr": 104,
+      "maxHr": 133,
+      "pctRecorded": 0.9998639
+    },
+    {
+      "id": "whoop-api-7c999860-f201-4e1b-9303-ab69bdf156f0",
+      "date": "2026-01-02",
+      "strain": 13.4,
+      "type": "singles",
+      "duration": 82,
+      "recovery": 66,
+      "source": "whoop-api",
+      "start": "2026-01-02T14:45:00.120Z",
+      "avgHr": 118,
+      "maxHr": 147,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-f2ddde2b-2059-46e8-bbc8-ae122c446ff5",
@@ -43,7 +59,11 @@
       "type": "doubles",
       "duration": 176,
       "recovery": 53,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-04T16:35:30.000Z",
+      "avgHr": 111,
+      "maxHr": 145,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-641a2881-499e-4392-ba26-620482477d5d",
@@ -52,16 +72,11 @@
       "type": "singles",
       "duration": 82,
       "recovery": 59,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-27453dab-479a-45d4-8c3d-68bddb91322f",
-      "date": "2026-01-07",
-      "strain": 12.7,
-      "type": "singles",
-      "duration": 70,
-      "recovery": 69,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-05T15:37:30.350Z",
+      "avgHr": 121,
+      "maxHr": 146,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-c59de19f-cf5f-4f29-a0e1-fff98180edee",
@@ -70,7 +85,24 @@
       "type": "singles",
       "duration": 87,
       "recovery": 69,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-07T15:33:00.120Z",
+      "avgHr": 119,
+      "maxHr": 146,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-27453dab-479a-45d4-8c3d-68bddb91322f",
+      "date": "2026-01-07",
+      "strain": 12.7,
+      "type": "singles",
+      "duration": 70,
+      "recovery": 69,
+      "source": "whoop-api",
+      "start": "2026-01-07T23:40:00.000Z",
+      "avgHr": 116,
+      "maxHr": 148,
+      "pctRecorded": 0.9880952
     },
     {
       "id": "whoop-api-ad81baac-5cbe-49b6-b5c5-d9a55f8eb042",
@@ -79,25 +111,11 @@
       "type": "singles",
       "duration": 93,
       "recovery": 95,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-5261d67b-234f-4cbd-b582-048f75e4f245",
-      "date": "2026-01-10",
-      "strain": 11.5,
-      "type": "singles",
-      "duration": 92,
-      "recovery": 73,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-64607f65-1502-4507-bea3-cac6f6783c7f",
-      "date": "2026-01-10",
-      "strain": 10.5,
-      "type": "doubles",
-      "duration": 59,
-      "recovery": 73,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-09T15:34:30.330Z",
+      "avgHr": 125,
+      "maxHr": 153,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-bf4f99d7-116b-43f7-8a27-f71a6f28d2a6",
@@ -106,7 +124,38 @@
       "type": "doubles",
       "duration": 56,
       "recovery": 73,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-10T16:04:30.230Z",
+      "avgHr": 121,
+      "maxHr": 151,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-64607f65-1502-4507-bea3-cac6f6783c7f",
+      "date": "2026-01-10",
+      "strain": 10.5,
+      "type": "doubles",
+      "duration": 59,
+      "recovery": 73,
+      "source": "whoop-api",
+      "start": "2026-01-10T17:01:00.000Z",
+      "avgHr": 110,
+      "maxHr": 154,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-5261d67b-234f-4cbd-b582-048f75e4f245",
+      "date": "2026-01-10",
+      "strain": 11.5,
+      "type": "doubles",
+      "duration": 92,
+      "recovery": 73,
+      "source": "whoop-api",
+      "start": "2026-01-10T18:01:30.000Z",
+      "avgHr": 106,
+      "maxHr": 144,
+      "pctRecorded": 1,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-2ad2719b-bc0e-44a2-93fa-65228290940a",
@@ -115,7 +164,11 @@
       "type": "doubles",
       "duration": 166,
       "recovery": 89,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-11T16:40:30.150Z",
+      "avgHr": 102,
+      "maxHr": 144,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-f337dccc-882b-49d8-837c-b35ae1ccd090",
@@ -124,7 +177,11 @@
       "type": "singles",
       "duration": 80,
       "recovery": 45,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-12T15:40:30.040Z",
+      "avgHr": 123,
+      "maxHr": 173,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-66db183e-3e35-4e52-a79e-a335f9ec1130",
@@ -133,7 +190,11 @@
       "type": "singles",
       "duration": 79,
       "recovery": 45,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-15T15:46:30.290Z",
+      "avgHr": 125,
+      "maxHr": 154,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-5c320be1-d19c-4e8a-ac31-fd9add793762",
@@ -142,25 +203,39 @@
       "type": "singles",
       "duration": 91,
       "recovery": 43,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-dff772d7-1d58-4914-b1ac-9c62c4b6c36a",
-      "date": "2026-01-17",
-      "strain": 11.3,
-      "type": "singles",
-      "duration": 84,
-      "recovery": 37,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-16T20:03:00.270Z",
+      "avgHr": 117,
+      "maxHr": 149,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-93c62c7f-8006-4e3c-a03f-4b7781903131",
       "date": "2026-01-17",
       "strain": 12.3,
-      "type": "doubles",
+      "type": "singles",
       "duration": 55,
       "recovery": 37,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-17T16:04:30.840Z",
+      "avgHr": 120,
+      "maxHr": 144,
+      "pctRecorded": 1,
+      "tagSource": "you"
+    },
+    {
+      "id": "whoop-api-dff772d7-1d58-4914-b1ac-9c62c4b6c36a",
+      "date": "2026-01-17",
+      "strain": 11.3,
+      "type": "doubles",
+      "duration": 84,
+      "recovery": 37,
+      "source": "whoop-api",
+      "start": "2026-01-17T18:01:30.670Z",
+      "avgHr": 107,
+      "maxHr": 141,
+      "pctRecorded": 1,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-e4db3744-7b92-4b49-81e2-e4da688c804c",
@@ -169,7 +244,11 @@
       "type": "doubles",
       "duration": 170,
       "recovery": 44,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-18T16:40:30.220Z",
+      "avgHr": 101,
+      "maxHr": 149,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-1e59bc8d-6a65-48da-b7b7-9234f8ef7536",
@@ -178,7 +257,11 @@
       "type": "singles",
       "duration": 86,
       "recovery": 57,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-19T21:04:30.530Z",
+      "avgHr": 123,
+      "maxHr": 164,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-f8243c7d-7066-4110-ad51-839e16b5c3ff",
@@ -187,7 +270,11 @@
       "type": "singles",
       "duration": 81,
       "recovery": 74,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-20T15:40:30.370Z",
+      "avgHr": 128,
+      "maxHr": 165,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-d44fbaa9-6968-438f-b425-f1c05a1d346a",
@@ -196,7 +283,11 @@
       "type": "singles",
       "duration": 73,
       "recovery": 38,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-21T20:46:30.340Z",
+      "avgHr": 104,
+      "maxHr": 137,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-325c3c21-d224-4549-bd2c-6bc40a4868eb",
@@ -205,25 +296,39 @@
       "type": "singles",
       "duration": 94,
       "recovery": 90,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-b158070c-e34e-4135-b436-63808d04081d",
-      "date": "2026-01-24",
-      "strain": 9.7,
-      "type": "singles",
-      "duration": 87,
-      "recovery": 73,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-23T15:34:30.840Z",
+      "avgHr": 129,
+      "maxHr": 168,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-fcbdb26e-1ba9-4400-85b4-569b14f8f8f9",
       "date": "2026-01-24",
       "strain": 12.7,
-      "type": "doubles",
+      "type": "singles",
       "duration": 55,
       "recovery": 73,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-24T16:07:30.550Z",
+      "avgHr": 122,
+      "maxHr": 152,
+      "pctRecorded": 1,
+      "tagSource": "you"
+    },
+    {
+      "id": "whoop-api-b158070c-e34e-4135-b436-63808d04081d",
+      "date": "2026-01-24",
+      "strain": 9.7,
+      "type": "doubles",
+      "duration": 87,
+      "recovery": 73,
+      "source": "whoop-api",
+      "start": "2026-01-24T18:05:00.000Z",
+      "avgHr": 100,
+      "maxHr": 138,
+      "pctRecorded": 0.9999522,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-cc17bf3d-fb01-4c38-9002-a16a5e12a42a",
@@ -232,7 +337,11 @@
       "type": "doubles",
       "duration": 180,
       "recovery": 71,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-25T16:40:30.410Z",
+      "avgHr": 114,
+      "maxHr": 164,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-4f4c0348-8979-4157-b213-2e1f7c48e6d6",
@@ -241,7 +350,11 @@
       "type": "singles",
       "duration": 80,
       "recovery": 73,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-27T15:43:30.300Z",
+      "avgHr": 123,
+      "maxHr": 158,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-776999db-2e0b-41f5-b60e-a85fac08f506",
@@ -250,7 +363,11 @@
       "type": "singles",
       "duration": 81,
       "recovery": 56,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-28T15:40:30.650Z",
+      "avgHr": 127,
+      "maxHr": 156,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-d6dc22a9-d7ce-45cf-9a59-78b1930f88ac",
@@ -259,7 +376,11 @@
       "type": "singles",
       "duration": 93,
       "recovery": 94,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-01-30T20:33:00.100Z",
+      "avgHr": 122,
+      "maxHr": 153,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-bc2d32a1-ea82-40a3-a2e5-ca47937d3ff6",
@@ -268,7 +389,11 @@
       "type": "doubles",
       "duration": 177,
       "recovery": 72,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-02-01T16:34:30.490Z",
+      "avgHr": 109,
+      "maxHr": 155,
+      "pctRecorded": 0.99769175
     },
     {
       "id": "whoop-api-c09d4100-6df9-4ff6-8748-9056ecfbd76f",
@@ -277,7 +402,11 @@
       "type": "singles",
       "duration": 93,
       "recovery": 67,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-02-02T15:39:00.940Z",
+      "avgHr": 125,
+      "maxHr": 154,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-5185bdda-4152-4f4f-be74-2abe72014a24",
@@ -286,7 +415,11 @@
       "type": "singles",
       "duration": 88,
       "recovery": 49,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-02-04T15:39:00.720Z",
+      "avgHr": 121,
+      "maxHr": 152,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-e2a84c07-7ba9-4950-a4ad-43fc2c7fe416",
@@ -295,25 +428,11 @@
       "type": "singles",
       "duration": 87,
       "recovery": 52,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-6740407b-b052-4db4-963b-548314ecf2ef",
-      "date": "2026-02-07",
-      "strain": 9.9,
-      "type": "doubles",
-      "duration": 83,
-      "recovery": 74,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-63f18f89-fed7-4c02-badb-d855621d6ee9",
-      "date": "2026-02-07",
-      "strain": 10,
-      "type": "doubles",
-      "duration": 50,
-      "recovery": 74,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-02-06T15:34:30.030Z",
+      "avgHr": 121,
+      "maxHr": 148,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-27fbe86b-50d3-491c-9c5e-170c8ecc9f6e",
@@ -322,7 +441,37 @@
       "type": "singles",
       "duration": 61,
       "recovery": 74,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-02-07T16:00:00.000Z",
+      "avgHr": 113,
+      "maxHr": 147,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-63f18f89-fed7-4c02-badb-d855621d6ee9",
+      "date": "2026-02-07",
+      "strain": 10,
+      "type": "doubles",
+      "duration": 50,
+      "recovery": 74,
+      "source": "whoop-api",
+      "start": "2026-02-07T17:05:00.000Z",
+      "avgHr": 111,
+      "maxHr": 148,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-6740407b-b052-4db4-963b-548314ecf2ef",
+      "date": "2026-02-07",
+      "strain": 9.9,
+      "type": "doubles",
+      "duration": 83,
+      "recovery": 74,
+      "source": "whoop-api",
+      "start": "2026-02-07T18:03:00.000Z",
+      "avgHr": 102,
+      "maxHr": 143,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-21ece493-1928-48c9-9927-861e5e76ec60",
@@ -331,7 +480,11 @@
       "type": "doubles",
       "duration": 167,
       "recovery": 80,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-02-08T16:43:30.700Z",
+      "avgHr": 107,
+      "maxHr": 139,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-b1df9ef9-f94c-4ae8-9f89-62abf71b86af",
@@ -340,7 +493,11 @@
       "type": "singles",
       "duration": 93,
       "recovery": 63,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-02-13T17:01:30.070Z",
+      "avgHr": 125,
+      "maxHr": 162,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-1fe09c81-20cc-4777-b7ae-1987249fd240",
@@ -349,16 +506,11 @@
       "type": "singles",
       "duration": 89,
       "recovery": 92,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-c243ebf9-8438-427c-a68d-70a4399edcb2",
-      "date": "2026-02-21",
-      "strain": 12.4,
-      "type": "doubles",
-      "duration": 89,
-      "recovery": 79,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-02-20T15:33:00.000Z",
+      "avgHr": 127,
+      "maxHr": 153,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-b14ecf44-db17-4bb0-95b2-7fb0215b63a4",
@@ -367,7 +519,24 @@
       "type": "singles",
       "duration": 58,
       "recovery": 79,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-02-21T16:03:00.630Z",
+      "avgHr": 121,
+      "maxHr": 152,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-c243ebf9-8438-427c-a68d-70a4399edcb2",
+      "date": "2026-02-21",
+      "strain": 12.4,
+      "type": "doubles",
+      "duration": 89,
+      "recovery": 79,
+      "source": "whoop-api",
+      "start": "2026-02-21T17:58:30.470Z",
+      "avgHr": 109,
+      "maxHr": 144,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-bd443357-0d81-43b4-89f4-55e4fee6dcfd",
@@ -376,7 +545,11 @@
       "type": "doubles",
       "duration": 190,
       "recovery": 67,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-02-22T16:35:30.000Z",
+      "avgHr": 111,
+      "maxHr": 152,
+      "pctRecorded": 0.99998945
     },
     {
       "id": "whoop-api-71fe2078-685a-4d18-8dd7-6ea01cba57a4",
@@ -385,7 +558,11 @@
       "type": "singles",
       "duration": 76,
       "recovery": 56,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-02-26T15:43:30.030Z",
+      "avgHr": 106,
+      "maxHr": 162,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-04788c01-32ba-4ba6-92ec-2be9a0e6f25f",
@@ -394,25 +571,11 @@
       "type": "doubles",
       "duration": 80,
       "recovery": 76,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-9537b320-87d7-460f-ab88-7f93c640c166",
-      "date": "2026-02-28",
-      "strain": 12.8,
-      "type": "doubles",
-      "duration": 89,
-      "recovery": 81,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-15a5f0b5-e623-407f-bdd6-a9778ecd22a4",
-      "date": "2026-02-28",
-      "strain": 11.2,
-      "type": "singles",
-      "duration": 55,
-      "recovery": 81,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-02-27T19:40:30.000Z",
+      "avgHr": 99,
+      "maxHr": 141,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-2e266a5c-a592-45c1-8ce2-e594406f6134",
@@ -421,7 +584,37 @@
       "type": "singles",
       "duration": 56,
       "recovery": 81,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-02-28T16:00:00.000Z",
+      "avgHr": 106,
+      "maxHr": 149,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-15a5f0b5-e623-407f-bdd6-a9778ecd22a4",
+      "date": "2026-02-28",
+      "strain": 11.2,
+      "type": "singles",
+      "duration": 55,
+      "recovery": 81,
+      "source": "whoop-api",
+      "start": "2026-02-28T17:00:00.000Z",
+      "avgHr": 110,
+      "maxHr": 163,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-9537b320-87d7-460f-ab88-7f93c640c166",
+      "date": "2026-02-28",
+      "strain": 12.8,
+      "type": "doubles",
+      "duration": 89,
+      "recovery": 81,
+      "source": "whoop-api",
+      "start": "2026-02-28T18:00:00.000Z",
+      "avgHr": 110,
+      "maxHr": 156,
+      "pctRecorded": 0.9897004
     },
     {
       "id": "whoop-api-8768f3b1-95b7-4f75-8517-2d09f0ea8ffb",
@@ -430,7 +623,11 @@
       "type": "singles",
       "duration": 86,
       "recovery": 71,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-03-03T20:01:00.000Z",
+      "avgHr": 113,
+      "maxHr": 167,
+      "pctRecorded": 0.9998701
     },
     {
       "id": "whoop-api-eb938d2c-c91a-42c2-a443-96872c1bb3ec",
@@ -439,7 +636,11 @@
       "type": "singles",
       "duration": 87,
       "recovery": 93,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-03-04T15:05:30.000Z",
+      "avgHr": 115,
+      "maxHr": 156,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-bf577f1f-9911-4f49-9368-fa8d86e0cb6b",
@@ -448,7 +649,11 @@
       "type": "singles",
       "duration": 98,
       "recovery": 61,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-03-05T15:33:00.410Z",
+      "avgHr": 117,
+      "maxHr": 161,
+      "pctRecorded": 0.99011594
     },
     {
       "id": "whoop-api-c5c6b090-3412-4a83-a1e4-5ec6a41c5a21",
@@ -457,16 +662,11 @@
       "type": "singles",
       "duration": 82,
       "recovery": 68,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-acbc74b6-85f4-4ccf-adc3-1c029aa427d9",
-      "date": "2026-03-07",
-      "strain": 11.9,
-      "type": "doubles",
-      "duration": 80,
-      "recovery": 90,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-03-06T15:42:00.540Z",
+      "avgHr": 119,
+      "maxHr": 153,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-faca6c85-f09b-4415-9540-8c8d80899ba8",
@@ -475,16 +675,24 @@
       "type": "singles",
       "duration": 60,
       "recovery": 90,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-03-07T16:00:30.000Z",
+      "avgHr": 105,
+      "maxHr": 146,
+      "pctRecorded": 0.99994725
     },
     {
-      "id": "whoop-api-700b5566-af7b-4bdd-b866-29e165ea645b",
-      "date": "2026-03-14",
-      "strain": 15.1,
+      "id": "whoop-api-acbc74b6-85f4-4ccf-adc3-1c029aa427d9",
+      "date": "2026-03-07",
+      "strain": 11.9,
       "type": "doubles",
-      "duration": 118,
-      "recovery": 66,
-      "source": "whoop-api"
+      "duration": 80,
+      "recovery": 90,
+      "source": "whoop-api",
+      "start": "2026-03-07T17:10:00.000Z",
+      "avgHr": 107,
+      "maxHr": 155,
+      "pctRecorded": 0.9997917
     },
     {
       "id": "whoop-api-be537167-d022-4de4-a2b6-e2546bdf4efe",
@@ -493,7 +701,24 @@
       "type": "singles",
       "duration": 55,
       "recovery": 66,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-03-14T15:03:00.000Z",
+      "avgHr": 106,
+      "maxHr": 152,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-700b5566-af7b-4bdd-b866-29e165ea645b",
+      "date": "2026-03-14",
+      "strain": 15.1,
+      "type": "doubles",
+      "duration": 118,
+      "recovery": 66,
+      "source": "whoop-api",
+      "start": "2026-03-14T16:00:00.000Z",
+      "avgHr": 116,
+      "maxHr": 155,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-a553d90b-3b2f-484e-98e4-54c7cd40958a",
@@ -502,7 +727,11 @@
       "type": "doubles",
       "duration": 170,
       "recovery": 64,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-03-15T15:42:30.000Z",
+      "avgHr": 100,
+      "maxHr": 157,
+      "pctRecorded": 0.999956
     },
     {
       "id": "whoop-api-d11635cf-eb7c-441e-9fa3-bb86c9f010f7",
@@ -511,7 +740,11 @@
       "type": "doubles",
       "duration": 77,
       "recovery": 93,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-03-17T19:05:30.000Z",
+      "avgHr": 92,
+      "maxHr": 123,
+      "pctRecorded": 0.9998478
     },
     {
       "id": "whoop-api-b19f3759-669c-4fd9-b5dc-d91836fbc1b8",
@@ -520,7 +753,11 @@
       "type": "singles",
       "duration": 90,
       "recovery": 79,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-03-19T14:33:00.630Z",
+      "avgHr": 119,
+      "maxHr": 162,
+      "pctRecorded": 0.9938957
     },
     {
       "id": "whoop-api-b59bf204-9a98-43b7-b8a9-d7d7c3bf01b2",
@@ -529,16 +766,11 @@
       "type": "singles",
       "duration": 84,
       "recovery": 89,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-b9f439f9-9309-460a-9682-9b3d1abe9380",
-      "date": "2026-03-21",
-      "strain": 14.4,
-      "type": "singles",
-      "duration": 87,
-      "recovery": 69,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-03-20T14:35:00.000Z",
+      "avgHr": 114,
+      "maxHr": 154,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-25036f3a-8b8f-4673-bd45-cbcf0f6a3b90",
@@ -547,7 +779,24 @@
       "type": "singles",
       "duration": 56,
       "recovery": 69,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-03-21T15:02:30.000Z",
+      "avgHr": 115,
+      "maxHr": 166,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-b9f439f9-9309-460a-9682-9b3d1abe9380",
+      "date": "2026-03-21",
+      "strain": 14.4,
+      "type": "singles",
+      "duration": 87,
+      "recovery": 69,
+      "source": "whoop-api",
+      "start": "2026-03-21T16:05:00.000Z",
+      "avgHr": 117,
+      "maxHr": 156,
+      "pctRecorded": 0.994636
     },
     {
       "id": "whoop-api-1dc8801f-253c-4e4a-827c-7a0608b5b647",
@@ -556,7 +805,11 @@
       "type": "doubles",
       "duration": 118,
       "recovery": 72,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-03-22T15:10:00.000Z",
+      "avgHr": 94,
+      "maxHr": 136,
+      "pctRecorded": 0.999938
     },
     {
       "id": "whoop-api-8d58111d-08b1-41d0-81b6-e4ea8e36cc7a",
@@ -565,7 +818,11 @@
       "type": "singles",
       "duration": 82,
       "recovery": 47,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-03-23T14:39:00.320Z",
+      "avgHr": 112,
+      "maxHr": 148,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-fcff2baa-5ba1-455f-983c-3162fbdeca0e",
@@ -574,7 +831,11 @@
       "type": "singles",
       "duration": 92,
       "recovery": 54,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-03-24T14:35:00.000Z",
+      "avgHr": 112,
+      "maxHr": 151,
+      "pctRecorded": 0.99995846
     },
     {
       "id": "whoop-api-65143aee-a28f-4369-9a73-04c8d1aed798",
@@ -583,7 +844,11 @@
       "type": "doubles",
       "duration": 174,
       "recovery": 84,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-03-26T16:13:30.300Z",
+      "avgHr": 100,
+      "maxHr": 157,
+      "pctRecorded": 0.99993294
     },
     {
       "id": "whoop-api-1d0b795f-a746-4978-beac-94578644dd65",
@@ -592,16 +857,11 @@
       "type": "singles",
       "duration": 87,
       "recovery": 63,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-697dea58-6891-4640-a47f-458276be09f3",
-      "date": "2026-03-29",
-      "strain": 10.3,
-      "type": "singles",
-      "duration": 63,
-      "recovery": 80,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-03-27T14:33:00.300Z",
+      "avgHr": 117,
+      "maxHr": 161,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-88db85ab-eb78-4313-a03f-201a7893ab2b",
@@ -610,7 +870,24 @@
       "type": "doubles",
       "duration": 88,
       "recovery": 80,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-03-29T12:33:00.070Z",
+      "avgHr": 110,
+      "maxHr": 148,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-697dea58-6891-4640-a47f-458276be09f3",
+      "date": "2026-03-29",
+      "strain": 10.3,
+      "type": "singles",
+      "duration": 63,
+      "recovery": 80,
+      "source": "whoop-api",
+      "start": "2026-03-29T14:01:00.000Z",
+      "avgHr": 102,
+      "maxHr": 166,
+      "pctRecorded": 0.9997638
     },
     {
       "id": "whoop-api-90e2e4fc-f471-43d8-a952-439081c38983",
@@ -619,7 +896,11 @@
       "type": "doubles",
       "duration": 98,
       "recovery": 91,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-03-30T11:55:00.000Z",
+      "avgHr": 96,
+      "maxHr": 151,
+      "pctRecorded": 0.99985373
     },
     {
       "id": "whoop-api-39deef3d-4cf6-4eed-af09-0d650c6f37e7",
@@ -628,16 +909,11 @@
       "type": "doubles",
       "duration": 94,
       "recovery": 78,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-9ac9ed3c-3502-450f-9dce-b54adaf37786",
-      "date": "2026-04-01",
-      "strain": 14,
-      "type": "doubles",
-      "duration": 86,
-      "recovery": 58,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-03-31T12:36:00.800Z",
+      "avgHr": 101,
+      "maxHr": 146,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-cc549da6-bd6a-484b-b653-96bfcbfc0eee",
@@ -646,7 +922,24 @@
       "type": "doubles",
       "duration": 86,
       "recovery": 58,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-04-01T12:01:30.000Z",
+      "avgHr": 93,
+      "maxHr": 132,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-9ac9ed3c-3502-450f-9dce-b54adaf37786",
+      "date": "2026-04-01",
+      "strain": 14,
+      "type": "doubles",
+      "duration": 86,
+      "recovery": 58,
+      "source": "whoop-api",
+      "start": "2026-04-01T17:06:00.620Z",
+      "avgHr": 117,
+      "maxHr": 158,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-7d326b73-bd4c-4dfc-9df8-6d306338df39",
@@ -655,16 +948,11 @@
       "type": "doubles",
       "duration": 117,
       "recovery": 49,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-b107b0d6-e999-4ee4-b46d-74508aa348c2",
-      "date": "2026-04-03",
-      "strain": 12.9,
-      "type": "doubles",
-      "duration": 92,
-      "recovery": 58,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-04-02T13:04:00.000Z",
+      "avgHr": 89,
+      "maxHr": 140,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-f0e4c20f-28a2-4460-b602-071157403539",
@@ -673,7 +961,24 @@
       "type": "doubles",
       "duration": 80,
       "recovery": 58,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-04-03T12:00:30.000Z",
+      "avgHr": 99,
+      "maxHr": 134,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-b107b0d6-e999-4ee4-b46d-74508aa348c2",
+      "date": "2026-04-03",
+      "strain": 12.9,
+      "type": "doubles",
+      "duration": 92,
+      "recovery": 58,
+      "source": "whoop-api",
+      "start": "2026-04-03T18:00:30.000Z",
+      "avgHr": 111,
+      "maxHr": 154,
+      "pctRecorded": 0.99991125
     },
     {
       "id": "whoop-api-34f4b220-8396-415d-b7a1-aa69d11836e2",
@@ -682,7 +987,11 @@
       "type": "doubles",
       "duration": 90,
       "recovery": 91,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-04-04T12:30:00.000Z",
+      "avgHr": 86,
+      "maxHr": 132,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-e5bbee4b-7e22-4d89-8f22-a6fe8bc9be92",
@@ -691,7 +1000,11 @@
       "type": "doubles",
       "duration": 86,
       "recovery": 97,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-04-06T12:00:00.000Z",
+      "avgHr": 93,
+      "maxHr": 145,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-93edf3bb-d0f1-4396-9085-7faeeaccc54b",
@@ -700,7 +1013,11 @@
       "type": "doubles",
       "duration": 89,
       "recovery": 57,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-04-10T12:00:30.000Z",
+      "avgHr": 103,
+      "maxHr": 145,
+      "pctRecorded": 0.99999815
     },
     {
       "id": "whoop-api-9b86f159-1357-4e03-a78d-eed8e1ece72f",
@@ -709,7 +1026,11 @@
       "type": "doubles",
       "duration": 90,
       "recovery": 73,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-04-11T12:34:30.970Z",
+      "avgHr": 106,
+      "maxHr": 146,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-03254381-cde8-47ec-bf8c-0a53c039c669",
@@ -718,16 +1039,25 @@
       "type": "singles",
       "duration": 88,
       "recovery": 57,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-04-13T15:07:30.400Z",
+      "avgHr": 120,
+      "maxHr": 153,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-ebbb2123-0b9a-4075-9b06-241d93e87414",
       "date": "2026-04-14",
       "strain": 13.2,
-      "type": "singles",
+      "type": "doubles",
       "duration": 84,
       "recovery": 62,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-04-14T19:10:00.000Z",
+      "avgHr": 112,
+      "maxHr": 152,
+      "pctRecorded": 0.999988,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-a4929c1d-777b-4914-bb68-bba2631d9f6c",
@@ -736,16 +1066,11 @@
       "type": "doubles",
       "duration": 84,
       "recovery": 79,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-2253552a-1c7e-419f-bfa4-959fe37ca5f4",
-      "date": "2026-04-17",
-      "strain": 8.1,
-      "type": "doubles",
-      "duration": 37,
-      "recovery": 98,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-04-15T19:08:30.000Z",
+      "avgHr": 94,
+      "maxHr": 147,
+      "pctRecorded": 0.99985206
     },
     {
       "id": "whoop-api-4cb00da0-ac7c-4b8a-9ebf-7c55e714764d",
@@ -754,16 +1079,24 @@
       "type": "doubles",
       "duration": 76,
       "recovery": 98,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-04-17T19:13:30.040Z",
+      "avgHr": 109,
+      "maxHr": 151,
+      "pctRecorded": 1
     },
     {
-      "id": "whoop-api-183a6273-72e9-4866-ac57-230f4722add0",
-      "date": "2026-04-18",
-      "strain": 15.1,
-      "type": "singles",
-      "duration": 83,
-      "recovery": 81,
-      "source": "whoop-api"
+      "id": "whoop-api-2253552a-1c7e-419f-bfa4-959fe37ca5f4",
+      "date": "2026-04-17",
+      "strain": 8.1,
+      "type": "doubles",
+      "duration": 37,
+      "recovery": 98,
+      "source": "whoop-api",
+      "start": "2026-04-17T20:46:30.920Z",
+      "avgHr": 109,
+      "maxHr": 153,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-d91971e7-147e-4166-b7ee-014bcfa84fb0",
@@ -772,7 +1105,24 @@
       "type": "singles",
       "duration": 55,
       "recovery": 81,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-04-18T15:05:30.000Z",
+      "avgHr": 126,
+      "maxHr": 165,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-183a6273-72e9-4866-ac57-230f4722add0",
+      "date": "2026-04-18",
+      "strain": 15.1,
+      "type": "singles",
+      "duration": 83,
+      "recovery": 81,
+      "source": "whoop-api",
+      "start": "2026-04-18T16:05:00.000Z",
+      "avgHr": 119,
+      "maxHr": 165,
+      "pctRecorded": 0.9995984
     },
     {
       "id": "whoop-api-216bdc26-a99a-4bc2-913f-17a292e2aceb",
@@ -781,7 +1131,11 @@
       "type": "doubles",
       "duration": 200,
       "recovery": 94,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-04-19T15:05:30.000Z",
+      "avgHr": 85,
+      "maxHr": 143,
+      "pctRecorded": 0.99998415
     },
     {
       "id": "whoop-api-f6a693b3-836e-45fa-acf1-2673d9b7a171",
@@ -790,7 +1144,11 @@
       "type": "singles",
       "duration": 84,
       "recovery": 92,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-04-21T15:10:30.380Z",
+      "avgHr": 123,
+      "maxHr": 166,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-ac74c14c-4b3e-4223-a8a3-201513a7eadd",
@@ -799,7 +1157,11 @@
       "type": "singles",
       "duration": 90,
       "recovery": 58,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-04-22T15:04:30.430Z",
+      "avgHr": 115,
+      "maxHr": 155,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-338a2bc6-04c7-4ac3-98cf-6e5a58478fa1",
@@ -808,7 +1170,11 @@
       "type": "singles",
       "duration": 64,
       "recovery": 69,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-04-25T15:05:30.000Z",
+      "avgHr": 120,
+      "maxHr": 158,
+      "pctRecorded": 0.9998487
     },
     {
       "id": "whoop-api-a9e9d536-1710-4292-ad4f-fc7ad099236c",
@@ -817,7 +1183,11 @@
       "type": "doubles",
       "duration": 174,
       "recovery": 81,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-04-26T15:40:00.000Z",
+      "avgHr": 94,
+      "maxHr": 156,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-1728e651-7f3e-4de3-82fc-c3bd48b09878",
@@ -826,7 +1196,11 @@
       "type": "singles",
       "duration": 91,
       "recovery": 86,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-04-28T15:05:30.000Z",
+      "avgHr": 117,
+      "maxHr": 159,
+      "pctRecorded": 0.99991024
     },
     {
       "id": "whoop-api-726905a1-5c0a-443c-a6a2-1e6c944339a7",
@@ -835,16 +1209,11 @@
       "type": "singles",
       "duration": 88,
       "recovery": 57,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-ea54a71c-7f0b-4c17-a752-817a4e4289ce",
-      "date": "2026-05-02",
-      "strain": 12.5,
-      "type": "singles",
-      "duration": 93,
-      "recovery": 56,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-05-01T15:07:30.920Z",
+      "avgHr": 116,
+      "maxHr": 170,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-00036295-a862-4bd2-b607-2aec1aebaac1",
@@ -853,7 +1222,24 @@
       "type": "singles",
       "duration": 55,
       "recovery": 56,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-05-02T15:00:30.000Z",
+      "avgHr": 99,
+      "maxHr": 138,
+      "pctRecorded": 0.99994546
+    },
+    {
+      "id": "whoop-api-ea54a71c-7f0b-4c17-a752-817a4e4289ce",
+      "date": "2026-05-02",
+      "strain": 12.5,
+      "type": "singles",
+      "duration": 93,
+      "recovery": 56,
+      "source": "whoop-api",
+      "start": "2026-05-02T16:35:00.000Z",
+      "avgHr": 102,
+      "maxHr": 159,
+      "pctRecorded": 0.9999964
     },
     {
       "id": "whoop-api-be84c6cc-2f13-4f66-943f-21f9cc9472fe",
@@ -862,7 +1248,11 @@
       "type": "doubles",
       "duration": 82,
       "recovery": 45,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-05-03T15:42:00.180Z",
+      "avgHr": 105,
+      "maxHr": 149,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-0b5ae658-22b6-411b-b3bf-43fa1a145571",
@@ -871,7 +1261,11 @@
       "type": "singles",
       "duration": 91,
       "recovery": 94,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-05-04T15:03:00.970Z",
+      "avgHr": 116,
+      "maxHr": 155,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-0ae96742-852d-4e01-a164-b5cc503bc850",
@@ -880,7 +1274,11 @@
       "type": "singles",
       "duration": 88,
       "recovery": 80,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-05-06T15:06:00.650Z",
+      "avgHr": 120,
+      "maxHr": 154,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-55ccba83-4fe6-4b2a-a688-2607311c4f1d",
@@ -889,7 +1287,11 @@
       "type": "singles",
       "duration": 61,
       "recovery": 71,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-05-07T22:05:00.000Z",
+      "avgHr": 113,
+      "maxHr": 165,
+      "pctRecorded": 0.9998816
     },
     {
       "id": "whoop-api-91a7847b-59ed-452c-9503-4d7618e69ae5",
@@ -898,7 +1300,11 @@
       "type": "singles",
       "duration": 80,
       "recovery": 71,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-05-09T15:10:00.000Z",
+      "avgHr": 92,
+      "maxHr": 137,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-9a1de360-812d-48b2-bbcb-1ac52338a6d8",
@@ -907,7 +1313,11 @@
       "type": "doubles",
       "duration": 171,
       "recovery": 79,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-05-10T15:43:30.240Z",
+      "avgHr": 107,
+      "maxHr": 152,
+      "pctRecorded": 0.99992615
     },
     {
       "id": "whoop-api-90bb2f1c-46ed-45c6-a096-53fe277cf844",
@@ -916,16 +1326,11 @@
       "type": "singles",
       "duration": 78,
       "recovery": 77,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-d1423322-ea43-4c39-a4a3-8a2c63b6e81f",
-      "date": "2026-05-14",
-      "strain": 8.7,
-      "type": "singles",
-      "duration": 49,
-      "recovery": 96,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-05-12T14:10:30.000Z",
+      "avgHr": 111,
+      "maxHr": 151,
+      "pctRecorded": 0.99565965
     },
     {
       "id": "whoop-api-94ae98dd-5e6d-453d-9153-ba67b7ae5ef4",
@@ -934,7 +1339,24 @@
       "type": "singles",
       "duration": 85,
       "recovery": 96,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-05-14T15:05:00.000Z",
+      "avgHr": 117,
+      "maxHr": 153,
+      "pctRecorded": 0.99993104
+    },
+    {
+      "id": "whoop-api-d1423322-ea43-4c39-a4a3-8a2c63b6e81f",
+      "date": "2026-05-14",
+      "strain": 8.7,
+      "type": "singles",
+      "duration": 49,
+      "recovery": 96,
+      "source": "whoop-api",
+      "start": "2026-05-14T19:10:00.000Z",
+      "avgHr": 106,
+      "maxHr": 137,
+      "pctRecorded": 0.99996907
     },
     {
       "id": "whoop-api-7430e6f6-8d4d-48d3-b58c-9dc0d99a8557",
@@ -943,7 +1365,11 @@
       "type": "singles",
       "duration": 81,
       "recovery": 72,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-05-15T15:16:30.600Z",
+      "avgHr": 110,
+      "maxHr": 148,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-c3af3436-0808-445b-b4e2-64f915321e93",
@@ -952,7 +1378,11 @@
       "type": "singles",
       "duration": 82,
       "recovery": 68,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-05-16T15:05:00.000Z",
+      "avgHr": 85,
+      "maxHr": 151,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-b174f8b1-d487-488c-93d2-756a3cb51eee",
@@ -961,7 +1391,11 @@
       "type": "doubles",
       "duration": 170,
       "recovery": 44,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-05-17T15:40:00.000Z",
+      "avgHr": 73,
+      "maxHr": 130,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-6a8c2dc0-2166-4ed6-97d3-b69772909d97",
@@ -970,7 +1404,11 @@
       "type": "singles",
       "duration": 84,
       "recovery": 78,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-05-18T15:09:00.310Z",
+      "avgHr": 107,
+      "maxHr": 151,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-b377de32-ccaf-4805-8d20-ccd9c867e3a0",
@@ -979,7 +1417,11 @@
       "type": "singles",
       "duration": 95,
       "recovery": 85,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-05-21T15:15:30.000Z",
+      "avgHr": 107,
+      "maxHr": 154,
+      "pctRecorded": 0.9999036
     },
     {
       "id": "whoop-api-c856b4bd-85b1-4a2a-9ae5-2df5abaa8087",
@@ -988,7 +1430,11 @@
       "type": "doubles",
       "duration": 170,
       "recovery": 54,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-05-24T15:40:00.000Z",
+      "avgHr": 87,
+      "maxHr": 146,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-6c170d3d-de6a-4930-af4d-cdf268c5b4e3",
@@ -997,7 +1443,11 @@
       "type": "singles",
       "duration": 93,
       "recovery": 67,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-05-25T15:05:00.000Z",
+      "avgHr": 112,
+      "maxHr": 155,
+      "pctRecorded": 0.9827012
     },
     {
       "id": "whoop-api-59bb4886-774c-4d53-9087-1784089e24f8",
@@ -1006,16 +1456,11 @@
       "type": "singles",
       "duration": 84,
       "recovery": 75,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-06bff921-4688-4dfc-bf36-d614f08ebd67",
-      "date": "2026-05-27",
-      "strain": 6.3,
-      "type": "doubles",
-      "duration": 80,
-      "recovery": 53,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-05-26T14:07:30.190Z",
+      "avgHr": 111,
+      "maxHr": 151,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-d1fb0913-ddbe-4b22-ad5e-885ad21897bf",
@@ -1024,7 +1469,24 @@
       "type": "singles",
       "duration": 60,
       "recovery": 53,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-05-27T18:00:00.000Z",
+      "avgHr": 95,
+      "maxHr": 138,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-06bff921-4688-4dfc-bf36-d614f08ebd67",
+      "date": "2026-05-27",
+      "strain": 6.3,
+      "type": "doubles",
+      "duration": 80,
+      "recovery": 53,
+      "source": "whoop-api",
+      "start": "2026-05-27T19:05:00.000Z",
+      "avgHr": 85,
+      "maxHr": 118,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-c2465766-cfd0-48c4-851a-de811438c5e2",
@@ -1033,7 +1495,11 @@
       "type": "singles",
       "duration": 81,
       "recovery": 93,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-05-28T15:10:00.000Z",
+      "avgHr": 111,
+      "maxHr": 147,
+      "pctRecorded": 0.9999754
     },
     {
       "id": "whoop-api-53292532-7656-49a7-9f40-bb7c042fd6d3",
@@ -1042,7 +1508,11 @@
       "type": "doubles",
       "duration": 167,
       "recovery": 51,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-05-31T15:45:00.000Z",
+      "avgHr": 89,
+      "maxHr": 154,
+      "pctRecorded": 0.9999502
     },
     {
       "id": "whoop-api-e7cb5bdd-60fc-455c-bb93-1ba0a7218549",
@@ -1051,7 +1521,11 @@
       "type": "singles",
       "duration": 85,
       "recovery": 86,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-06-01T14:05:00.000Z",
+      "avgHr": 109,
+      "maxHr": 143,
+      "pctRecorded": 0.9998762
     },
     {
       "id": "whoop-api-595db5ef-56ca-468f-bf18-daab65209bc1",
@@ -1060,7 +1534,11 @@
       "type": "singles",
       "duration": 78,
       "recovery": 54,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-06-02T15:11:00.580Z",
+      "avgHr": 107,
+      "maxHr": 146,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-617b3dda-6a33-46dc-8c97-fcfefe93c649",
@@ -1069,7 +1547,11 @@
       "type": "singles",
       "duration": 86,
       "recovery": 92,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-06-03T15:05:00.000Z",
+      "avgHr": 105,
+      "maxHr": 144,
+      "pctRecorded": 0.9999457
     },
     {
       "id": "whoop-api-d56450ef-4cfb-47d3-969b-1cf2d533c4f7",
@@ -1078,16 +1560,11 @@
       "type": "singles",
       "duration": 82,
       "recovery": 62,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-49d468f7-f708-45b2-bf94-c774a7359b29",
-      "date": "2026-06-06",
-      "strain": 7.6,
-      "type": "singles",
-      "duration": 77,
-      "recovery": 65,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-06-05T15:10:00.000Z",
+      "avgHr": 108,
+      "maxHr": 148,
+      "pctRecorded": 0.99979675
     },
     {
       "id": "whoop-api-1e4089b5-0f3b-4232-b323-c41a4090bf0e",
@@ -1096,7 +1573,24 @@
       "type": "singles",
       "duration": 53,
       "recovery": 65,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-06-06T15:05:00.000Z",
+      "avgHr": 104,
+      "maxHr": 144,
+      "pctRecorded": 0.9999088
+    },
+    {
+      "id": "whoop-api-49d468f7-f708-45b2-bf94-c774a7359b29",
+      "date": "2026-06-06",
+      "strain": 7.6,
+      "type": "singles",
+      "duration": 77,
+      "recovery": 65,
+      "source": "whoop-api",
+      "start": "2026-06-06T16:15:00.000Z",
+      "avgHr": 91,
+      "maxHr": 143,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-97790fa1-60ed-4d76-8b7b-4681583720e8",
@@ -1105,7 +1599,11 @@
       "type": "doubles",
       "duration": 89,
       "recovery": 71,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-06-13T12:30:00.000Z",
+      "avgHr": 102,
+      "maxHr": 140,
+      "pctRecorded": 0.99967974
     },
     {
       "id": "whoop-api-d62e366e-f6ac-43a7-b8bd-a3158d23eca0",
@@ -1114,16 +1612,11 @@
       "type": "doubles",
       "duration": 90,
       "recovery": 70,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-eace80a0-9ede-49d6-b3a7-22e8dd456419",
-      "date": "2026-06-17",
-      "strain": 9.7,
-      "type": "doubles",
-      "duration": 80,
-      "recovery": 52,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-06-15T11:45:00.000Z",
+      "avgHr": 88,
+      "maxHr": 122,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-64cf0e3b-f1eb-4076-ab47-67d8f2b1167b",
@@ -1132,16 +1625,24 @@
       "type": "singles",
       "duration": 61,
       "recovery": 52,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-06-17T11:30:00.190Z",
+      "avgHr": 119,
+      "maxHr": 156,
+      "pctRecorded": 1
     },
     {
-      "id": "whoop-api-d23251cc-e24d-49f3-bd64-28d441771b5a",
-      "date": "2026-06-18",
-      "strain": 12.7,
-      "type": "singles",
-      "duration": 60,
-      "recovery": 56,
-      "source": "whoop-api"
+      "id": "whoop-api-eace80a0-9ede-49d6-b3a7-22e8dd456419",
+      "date": "2026-06-17",
+      "strain": 9.7,
+      "type": "doubles",
+      "duration": 80,
+      "recovery": 52,
+      "source": "whoop-api",
+      "start": "2026-06-17T12:40:00.000Z",
+      "avgHr": 101,
+      "maxHr": 136,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-26b03cb2-6415-40d6-812b-47b7427d5f13",
@@ -1150,7 +1651,24 @@
       "type": "singles",
       "duration": 81,
       "recovery": 56,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-06-18T11:30:00.000Z",
+      "avgHr": 108,
+      "maxHr": 157,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-d23251cc-e24d-49f3-bd64-28d441771b5a",
+      "date": "2026-06-18",
+      "strain": 12.7,
+      "type": "singles",
+      "duration": 60,
+      "recovery": 56,
+      "source": "whoop-api",
+      "start": "2026-06-18T15:12:00.570Z",
+      "avgHr": 113,
+      "maxHr": 153,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-b222f997-d7c7-4511-86a6-4395168c0291",
@@ -1159,7 +1677,11 @@
       "type": "doubles",
       "duration": 92,
       "recovery": 39,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-06-20T12:35:00.000Z",
+      "avgHr": 82,
+      "maxHr": 117,
+      "pctRecorded": 0.9999203
     },
     {
       "id": "whoop-api-2ab78219-8d68-42ad-9e14-7540e703b7c7",
@@ -1168,7 +1690,11 @@
       "type": "doubles",
       "duration": 91,
       "recovery": 57,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-06-21T12:10:00.000Z",
+      "avgHr": 98,
+      "maxHr": 137,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-4602e29c-930d-454e-9489-f72b1b536749",
@@ -1177,16 +1703,11 @@
       "type": "doubles",
       "duration": 101,
       "recovery": 96,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-5e7b0b2c-2314-4f06-8175-d25e01f1f8f0",
-      "date": "2026-06-23",
-      "strain": 9.7,
-      "type": "singles",
-      "duration": 73,
-      "recovery": 67,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-06-22T11:50:00.000Z",
+      "avgHr": 84,
+      "maxHr": 124,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-0efaecbd-5ce6-43bb-a77d-ea55b1491a6b",
@@ -1195,7 +1716,24 @@
       "type": "singles",
       "duration": 60,
       "recovery": 67,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-06-23T11:52:00.810Z",
+      "avgHr": 110,
+      "maxHr": 145,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-5e7b0b2c-2314-4f06-8175-d25e01f1f8f0",
+      "date": "2026-06-23",
+      "strain": 9.7,
+      "type": "singles",
+      "duration": 73,
+      "recovery": 67,
+      "source": "whoop-api",
+      "start": "2026-06-23T14:05:00.000Z",
+      "avgHr": 101,
+      "maxHr": 141,
+      "pctRecorded": 0.99986756
     },
     {
       "id": "whoop-api-93114fb1-c4b4-41c7-b2e2-f8bb7775a2c7",
@@ -1204,7 +1742,11 @@
       "type": "doubles",
       "duration": 86,
       "recovery": 81,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-06-25T12:35:00.000Z",
+      "avgHr": 91,
+      "maxHr": 126,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-74844eef-dbbd-4a14-be94-6599dc5361d5",
@@ -1213,7 +1755,11 @@
       "type": "doubles",
       "duration": 93,
       "recovery": 82,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-06-26T11:50:00.050Z",
+      "avgHr": 101,
+      "maxHr": 125,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-578c6d7a-9676-44d2-a10a-db603b74acbe",
@@ -1222,7 +1768,11 @@
       "type": "doubles",
       "duration": 86,
       "recovery": 58,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-06-27T12:35:00.000Z",
+      "avgHr": 91,
+      "maxHr": 132,
+      "pctRecorded": 0.99958324
     },
     {
       "id": "whoop-api-32dbed95-1541-4a57-a989-4f03756571a8",
@@ -1231,16 +1781,11 @@
       "type": "doubles",
       "duration": 86,
       "recovery": 81,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-4e56f1d5-f55f-4047-b830-45efdb99b089",
-      "date": "2026-06-30",
-      "strain": 9.9,
-      "type": "singles",
-      "duration": 55,
-      "recovery": 94,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-06-29T11:49:00.000Z",
+      "avgHr": 91,
+      "maxHr": 129,
+      "pctRecorded": 0.99998254
     },
     {
       "id": "whoop-api-b78768f3-d2c7-4a98-b612-34b83f76561f",
@@ -1249,7 +1794,24 @@
       "type": "doubles",
       "duration": 80,
       "recovery": 94,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-06-30T12:40:00.000Z",
+      "avgHr": 88,
+      "maxHr": 131,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-4e56f1d5-f55f-4047-b830-45efdb99b089",
+      "date": "2026-06-30",
+      "strain": 9.9,
+      "type": "singles",
+      "duration": 55,
+      "recovery": 94,
+      "source": "whoop-api",
+      "start": "2026-06-30T15:05:00.000Z",
+      "avgHr": 104,
+      "maxHr": 144,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-aa0d181f-d0ac-46df-a39f-22508d16e661",
@@ -1258,16 +1820,11 @@
       "type": "doubles",
       "duration": 95,
       "recovery": 60,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-28917919-0342-4088-a0d9-2d0ebf16496f",
-      "date": "2026-07-02",
-      "strain": 10.8,
-      "type": "doubles",
-      "duration": 85,
-      "recovery": 53,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-01T11:50:00.000Z",
+      "avgHr": 87,
+      "maxHr": 120,
+      "pctRecorded": 0.9931579
     },
     {
       "id": "whoop-api-04376e82-c231-4901-a9b3-76e877f08e0a",
@@ -1276,7 +1833,24 @@
       "type": "singles",
       "duration": 85,
       "recovery": 53,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-02T11:35:00.000Z",
+      "avgHr": 106,
+      "maxHr": 148,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-28917919-0342-4088-a0d9-2d0ebf16496f",
+      "date": "2026-07-02",
+      "strain": 10.8,
+      "type": "doubles",
+      "duration": 85,
+      "recovery": 53,
+      "source": "whoop-api",
+      "start": "2026-07-02T13:10:00.000Z",
+      "avgHr": 104,
+      "maxHr": 133,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-37f40218-866a-48ee-836c-be23617486f7",
@@ -1285,7 +1859,11 @@
       "type": "doubles",
       "duration": 111,
       "recovery": 92,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-03T11:50:00.000Z",
+      "avgHr": 89,
+      "maxHr": 128,
+      "pctRecorded": 0.9999701
     },
     {
       "id": "whoop-api-8bb4acde-9f3e-4111-acc6-8e3a84a0378d",
@@ -1294,7 +1872,11 @@
       "type": "doubles",
       "duration": 94,
       "recovery": 77,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-04T12:01:00.200Z",
+      "avgHr": 96,
+      "maxHr": 134,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-9e536ce0-1802-4e64-828a-fa0105a4b037",
@@ -1303,7 +1885,11 @@
       "type": "singles",
       "duration": 65,
       "recovery": 77,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-04T15:05:00.000Z",
+      "avgHr": 109,
+      "maxHr": 156,
+      "pctRecorded": 0.9997906
     },
     {
       "id": "whoop-api-c4e80540-0742-4b86-a147-632298e741ee",
@@ -1312,7 +1898,11 @@
       "type": "doubles",
       "duration": 91,
       "recovery": 61,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-06T11:54:00.000Z",
+      "avgHr": 92,
+      "maxHr": 138,
+      "pctRecorded": 0.98717946
     },
     {
       "id": "whoop-api-278f0c32-665d-4428-86b8-bd123bca96c1",
@@ -1321,7 +1911,11 @@
       "type": "singles",
       "duration": 119,
       "recovery": 61,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-07T12:05:00.730Z",
+      "avgHr": 110,
+      "maxHr": 149,
+      "pctRecorded": 0.98611903
     },
     {
       "id": "whoop-api-7fb4c6ec-8000-4bd1-8a1e-fde8c0c97bb7",
@@ -1330,16 +1924,11 @@
       "type": "doubles",
       "duration": 91,
       "recovery": 91,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-35be1abf-3109-4ef1-9628-d9047e365c91",
-      "date": "2026-07-09",
-      "strain": 6.2,
-      "type": "doubles",
-      "duration": 19,
-      "recovery": 89,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-08T11:55:00.000Z",
+      "avgHr": 96,
+      "maxHr": 137,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-085364de-baa7-4e10-a197-05434f7b58cb",
@@ -1348,7 +1937,24 @@
       "type": "doubles",
       "duration": 23,
       "recovery": 89,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-09T12:59:00.210Z",
+      "avgHr": 94,
+      "maxHr": 119,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-35be1abf-3109-4ef1-9628-d9047e365c91",
+      "date": "2026-07-09",
+      "strain": 6.2,
+      "type": "doubles",
+      "duration": 19,
+      "recovery": 89,
+      "source": "whoop-api",
+      "start": "2026-07-09T13:42:00.140Z",
+      "avgHr": 109,
+      "maxHr": 131,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-157efb76-1c20-45cd-97ba-2eb9d8d28787",
@@ -1357,7 +1963,11 @@
       "type": "singles",
       "duration": 51,
       "recovery": 46,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-10T13:10:00.000Z",
+      "avgHr": 111,
+      "maxHr": 159,
+      "pctRecorded": 0.9999542
     },
     {
       "id": "whoop-api-ae9457f3-e6ba-43b2-8d5c-a5577f5d4510",
@@ -1366,7 +1976,11 @@
       "type": "doubles",
       "duration": 113,
       "recovery": 84,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-11T12:35:00.000Z",
+      "avgHr": 90,
+      "maxHr": 121,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-a26c508b-be08-4b45-b25f-b7c791c89a7d",
@@ -1375,7 +1989,11 @@
       "type": "singles",
       "duration": 85,
       "recovery": 80,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-13T21:36:00.770Z",
+      "avgHr": 107,
+      "maxHr": 144,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-3fa27e5e-8a38-4501-960f-21d7fc0cf737",
@@ -1384,7 +2002,11 @@
       "type": "doubles",
       "duration": 120,
       "recovery": 71,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-15T11:50:00.000Z",
+      "avgHr": 85,
+      "maxHr": 132,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-792e1abb-02c7-41d1-a12a-78bc4dfbb1b5",
@@ -1393,7 +2015,11 @@
       "type": "singles",
       "duration": 71,
       "recovery": 49,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-16T11:50:00.930Z",
+      "avgHr": 119,
+      "maxHr": 149,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-4e6bbc58-eea5-4cd6-9119-ce234694158f",
@@ -1402,7 +2028,11 @@
       "type": "singles",
       "duration": 46,
       "recovery": 60,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-17T13:07:00.480Z",
+      "avgHr": 103,
+      "maxHr": 142,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-053781d1-0af6-4e5d-951d-324e585b1424",
@@ -1411,7 +2041,11 @@
       "type": "doubles",
       "duration": 63,
       "recovery": 41,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-18T11:57:00.620Z",
+      "avgHr": 110,
+      "maxHr": 140,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-2f5adf53-091d-40a4-94e2-59da6de70831",
@@ -1420,7 +2054,11 @@
       "type": "doubles",
       "duration": 106,
       "recovery": 60,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-19T13:19:00.000Z",
+      "avgHr": 80,
+      "maxHr": 117,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-b55762db-14f6-4c7a-9d61-9e19a52cc062",
@@ -1429,7 +2067,11 @@
       "type": "doubles",
       "duration": 87,
       "recovery": 74,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-20T11:50:00.000Z",
+      "avgHr": 87,
+      "maxHr": 120,
+      "pctRecorded": 0.9528353
     },
     {
       "id": "whoop-api-eef7a747-ad2e-40f0-892d-10f83c944cbf",
@@ -1438,7 +2080,11 @@
       "type": "doubles",
       "duration": 90,
       "recovery": 43,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-21T12:35:00.000Z",
+      "avgHr": 82,
+      "maxHr": 129,
+      "pctRecorded": 0.98833334
     },
     {
       "id": "whoop-api-aeddde57-979a-40fc-bfe8-1631dcbc197f",
@@ -1447,16 +2093,11 @@
       "type": "doubles",
       "duration": 76,
       "recovery": 70,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-97fb7b57-ab11-4985-a6c9-2cdf8ad3cbe1",
-      "date": "2026-07-24",
-      "strain": 8.6,
-      "type": "doubles",
-      "duration": 82,
-      "recovery": 74,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-23T12:40:00.000Z",
+      "avgHr": 87,
+      "maxHr": 120,
+      "pctRecorded": 0.98969734
     },
     {
       "id": "whoop-api-86d9714a-fd66-406b-b0b2-187e6d90d0ca",
@@ -1465,7 +2106,24 @@
       "type": "singles",
       "duration": 65,
       "recovery": 74,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-24T13:02:00.000Z",
+      "avgHr": 108,
+      "maxHr": 147,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-97fb7b57-ab11-4985-a6c9-2cdf8ad3cbe1",
+      "date": "2026-07-24",
+      "strain": 8.6,
+      "type": "doubles",
+      "duration": 82,
+      "recovery": 74,
+      "source": "whoop-api",
+      "start": "2026-07-24T14:15:00.000Z",
+      "avgHr": 97,
+      "maxHr": 129,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-ae0d1704-7090-4b10-9c1e-50369a3bc8dc",
@@ -1474,7 +2132,11 @@
       "type": "doubles",
       "duration": 82,
       "recovery": 75,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-25T12:40:00.000Z",
+      "avgHr": 99,
+      "maxHr": 142,
+      "pctRecorded": 0.9996321
     },
     {
       "id": "whoop-api-91fc8883-e945-45bf-abb6-c7f8ac9e4baf",
@@ -1483,7 +2145,11 @@
       "type": "singles",
       "duration": 56,
       "recovery": 59,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-07-31T13:03:00.000Z",
+      "avgHr": 96,
+      "maxHr": 135,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-ced8bf84-8bef-4808-be94-e8532c77ecdb",
@@ -1492,7 +2158,11 @@
       "type": "doubles",
       "duration": 82,
       "recovery": 9,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-01T12:45:00.000Z",
+      "avgHr": 103,
+      "maxHr": 136,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-8f59cdff-0528-4f74-8e03-b79de8c62065",
@@ -1501,7 +2171,11 @@
       "type": "doubles",
       "duration": 72,
       "recovery": 41,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-03T11:55:00.000Z",
+      "avgHr": 89,
+      "maxHr": 113,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-cc0edae6-3be0-4e91-8361-a92efe95d943",
@@ -1510,7 +2184,11 @@
       "type": "doubles",
       "duration": 87,
       "recovery": 78,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-04T12:33:00.270Z",
+      "avgHr": 94,
+      "maxHr": 132,
+      "pctRecorded": 0.99966854
     },
     {
       "id": "whoop-api-72d96b39-e2e2-4e06-833d-bfa4d5d99adf",
@@ -1519,7 +2197,11 @@
       "type": "doubles",
       "duration": 61,
       "recovery": 96,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-05T12:22:00.030Z",
+      "avgHr": 104,
+      "maxHr": 127,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-4f282c9c-c9ae-4c14-a40c-8b24c46b03a4",
@@ -1528,16 +2210,11 @@
       "type": "singles",
       "duration": 76,
       "recovery": 59,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-b21badef-5ebf-4c74-80d9-16025844a766",
-      "date": "2026-08-07",
-      "strain": 8.8,
-      "type": "singles",
-      "duration": 58,
-      "recovery": 64,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-06T14:10:00.800Z",
+      "avgHr": 117,
+      "maxHr": 145,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-a289f5c7-52eb-4c8f-b7ff-baa6ed55763d",
@@ -1546,7 +2223,24 @@
       "type": "doubles",
       "duration": 62,
       "recovery": 64,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-07T11:50:00.000Z",
+      "avgHr": 84,
+      "maxHr": 112,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-b21badef-5ebf-4c74-80d9-16025844a766",
+      "date": "2026-08-07",
+      "strain": 8.8,
+      "type": "singles",
+      "duration": 58,
+      "recovery": 64,
+      "source": "whoop-api",
+      "start": "2026-08-07T13:00:00.000Z",
+      "avgHr": 99,
+      "maxHr": 138,
+      "pctRecorded": 0.999925
     },
     {
       "id": "whoop-api-26497e62-18a6-4560-af6d-48cd0122bf44",
@@ -1555,7 +2249,11 @@
       "type": "doubles",
       "duration": 111,
       "recovery": 67,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-09T12:10:00.000Z",
+      "avgHr": 88,
+      "maxHr": 129,
+      "pctRecorded": 0.98903906
     },
     {
       "id": "whoop-api-78931bf5-d1d0-443a-a333-b96d59cb52c6",
@@ -1564,7 +2262,11 @@
       "type": "doubles",
       "duration": 90,
       "recovery": 67,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-10T11:50:00.000Z",
+      "avgHr": 94,
+      "maxHr": 130,
+      "pctRecorded": 0.99987197
     },
     {
       "id": "whoop-api-47ff10a6-173a-4a17-8c96-570bfed9fdf4",
@@ -1573,7 +2275,11 @@
       "type": "singles",
       "duration": 85,
       "recovery": 71,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-11T11:42:00.530Z",
+      "avgHr": 110,
+      "maxHr": 154,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-15e58170-f664-4e32-af60-55268dcf428c",
@@ -1582,7 +2288,11 @@
       "type": "doubles",
       "duration": 97,
       "recovery": 84,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-12T11:50:00.000Z",
+      "avgHr": 101,
+      "maxHr": 141,
+      "pctRecorded": 0.99985397
     },
     {
       "id": "whoop-api-1d8d87a1-0dc4-444a-841a-26eca65006bb",
@@ -1591,16 +2301,25 @@
       "type": "doubles",
       "duration": 71,
       "recovery": 43,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-13T12:15:00.000Z",
+      "avgHr": 89,
+      "maxHr": 119,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-e84ef595-c453-4d92-b11f-c77b306a3696",
       "date": "2026-08-14",
       "strain": 6.4,
-      "type": "doubles",
+      "type": "singles",
       "duration": 48,
       "recovery": 70,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-14T13:12:00.460Z",
+      "avgHr": 87,
+      "maxHr": 138,
+      "pctRecorded": 1,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-372a521d-089b-485f-8cc5-fbd6380a0397",
@@ -1609,7 +2328,11 @@
       "type": "doubles",
       "duration": 59,
       "recovery": 70,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-14T14:02:00.000Z",
+      "avgHr": 96,
+      "maxHr": 138,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-05006a22-9ff9-4c5c-8a09-095155ddd56e",
@@ -1618,7 +2341,11 @@
       "type": "singles",
       "duration": 80,
       "recovery": 53,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-15T11:46:00.020Z",
+      "avgHr": 107,
+      "maxHr": 152,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-9ee01f32-0a27-4cef-98aa-015d2c42223e",
@@ -1627,7 +2354,11 @@
       "type": "singles",
       "duration": 99,
       "recovery": 61,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-16T13:39:00.160Z",
+      "avgHr": 101,
+      "maxHr": 135,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-0949ed92-2bc0-456e-b6e0-025c0298d6b6",
@@ -1636,7 +2367,11 @@
       "type": "doubles",
       "duration": 99,
       "recovery": 96,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-17T11:50:00.000Z",
+      "avgHr": 89,
+      "maxHr": 129,
+      "pctRecorded": 0.9999697
     },
     {
       "id": "whoop-api-f1fec122-1241-4344-98e2-c8fc5448aafa",
@@ -1645,7 +2380,11 @@
       "type": "doubles",
       "duration": 75,
       "recovery": 96,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-18T12:45:00.000Z",
+      "avgHr": 98,
+      "maxHr": 133,
+      "pctRecorded": 0.99982667
     },
     {
       "id": "whoop-api-eb41bbf7-3dd7-4644-b220-387e109966c5",
@@ -1654,7 +2393,11 @@
       "type": "doubles",
       "duration": 98,
       "recovery": 47,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-19T11:47:00.000Z",
+      "avgHr": 87,
+      "maxHr": 128,
+      "pctRecorded": 0.9999643
     },
     {
       "id": "whoop-api-1c552255-36f5-44d5-acc1-c2760939d9fa",
@@ -1663,7 +2406,11 @@
       "type": "doubles",
       "duration": 61,
       "recovery": 92,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-20T13:03:00.310Z",
+      "avgHr": 98,
+      "maxHr": 128,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-9097386a-b6d0-4b55-96f7-4958d7645395",
@@ -1672,16 +2419,11 @@
       "type": "singles",
       "duration": 83,
       "recovery": 37,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-ea07812e-29d8-480d-a2a7-1512d50abdb1",
-      "date": "2026-08-22",
-      "strain": 8.4,
-      "type": "singles",
-      "duration": 51,
-      "recovery": 60,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-21T13:07:00.000Z",
+      "avgHr": 102,
+      "maxHr": 142,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-8030dfd2-2176-4dea-a2db-a0c6a786a7e8",
@@ -1690,7 +2432,24 @@
       "type": "singles",
       "duration": 66,
       "recovery": 60,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-22T11:57:00.040Z",
+      "avgHr": 105,
+      "maxHr": 139,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-ea07812e-29d8-480d-a2a7-1512d50abdb1",
+      "date": "2026-08-22",
+      "strain": 8.4,
+      "type": "singles",
+      "duration": 51,
+      "recovery": 60,
+      "source": "whoop-api",
+      "start": "2026-08-22T13:10:00.000Z",
+      "avgHr": 103,
+      "maxHr": 134,
+      "pctRecorded": 0.9997222
     },
     {
       "id": "whoop-api-8db06c0b-16a7-47d0-b28e-d13b7c8ec889",
@@ -1699,7 +2458,11 @@
       "type": "singles",
       "duration": 107,
       "recovery": 67,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-25T11:51:00.770Z",
+      "avgHr": 107,
+      "maxHr": 142,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-ab7d481d-57ed-4d0d-a9d6-ddb4d5ebe546",
@@ -1708,7 +2471,11 @@
       "type": "doubles",
       "duration": 80,
       "recovery": 55,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-26T12:09:00.830Z",
+      "avgHr": 104,
+      "maxHr": 145,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-407a68a6-9755-42a0-8d72-422fe0d6e944",
@@ -1717,7 +2484,11 @@
       "type": "singles",
       "duration": 76,
       "recovery": 53,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-27T12:05:00.000Z",
+      "avgHr": 108,
+      "maxHr": 144,
+      "pctRecorded": 0.9999364
     },
     {
       "id": "whoop-api-d173fe93-0a51-460f-8c37-2e32992da013",
@@ -1726,7 +2497,11 @@
       "type": "singles",
       "duration": 60,
       "recovery": 42,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-28T13:02:00.000Z",
+      "avgHr": 96,
+      "maxHr": 143,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-e931389f-baae-4d45-90b9-a2428c49da5e",
@@ -1735,7 +2510,11 @@
       "type": "singles",
       "duration": 59,
       "recovery": 42,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-28T14:03:00.000Z",
+      "avgHr": 115,
+      "maxHr": 139,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-5b5b339f-039b-475f-bac0-f86c8bd99d8b",
@@ -1744,7 +2523,11 @@
       "type": "singles",
       "duration": 76,
       "recovery": 55,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-30T12:05:00.000Z",
+      "avgHr": 111,
+      "maxHr": 149,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-35dae12b-881f-49fa-bd5e-eda3263cbd25",
@@ -1753,7 +2536,11 @@
       "type": "doubles",
       "duration": 97,
       "recovery": 51,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-08-31T11:50:00.000Z",
+      "avgHr": 93,
+      "maxHr": 133,
+      "pctRecorded": 0.99982816
     },
     {
       "id": "whoop-api-67b59a2e-136f-44dd-9e49-52434191ef6c",
@@ -1762,7 +2549,11 @@
       "type": "singles",
       "duration": 144,
       "recovery": 73,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-09-01T11:41:00.720Z",
+      "avgHr": 100,
+      "maxHr": 135,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-0106a66c-dcf0-431a-930e-b5c7a7248f65",
@@ -1771,7 +2562,11 @@
       "type": "doubles",
       "duration": 20,
       "recovery": 45,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-09-02T13:14:00.020Z",
+      "avgHr": 115,
+      "maxHr": 139,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-e80fa2b7-a41f-44cb-a7d6-9fc9964fa9be",
@@ -1780,7 +2575,11 @@
       "type": "singles",
       "duration": 106,
       "recovery": 56,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-09-03T12:01:00.680Z",
+      "avgHr": 111,
+      "maxHr": 148,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-a59c0d0d-72e4-4441-a113-458dfb4f4efd",
@@ -1789,7 +2588,11 @@
       "type": "singles",
       "duration": 58,
       "recovery": 63,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-09-04T13:05:00.000Z",
+      "avgHr": 102,
+      "maxHr": 156,
+      "pctRecorded": 0.9999109
     },
     {
       "id": "whoop-api-e74dd063-c27b-40aa-ad21-152a5d0599ba",
@@ -1798,7 +2601,11 @@
       "type": "doubles",
       "duration": 60,
       "recovery": 63,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-09-04T14:30:00.000Z",
+      "avgHr": 80,
+      "maxHr": 121,
+      "pctRecorded": 0.9999472
     },
     {
       "id": "whoop-api-9f80c4e2-3dc5-45dc-b9e6-67a92a534c17",
@@ -1807,7 +2614,11 @@
       "type": "doubles",
       "duration": 80,
       "recovery": 49,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-09-05T12:40:00.000Z",
+      "avgHr": 89,
+      "maxHr": 133,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-baa756f3-f149-4a4e-a895-7654f56d5393",
@@ -1816,7 +2627,11 @@
       "type": "singles",
       "duration": 93,
       "recovery": 94,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-09-08T12:05:00.000Z",
+      "avgHr": 100,
+      "maxHr": 144,
+      "pctRecorded": 0.99954474
     },
     {
       "id": "whoop-api-135b0391-4edf-4fb8-bfbd-61868e09e0eb",
@@ -1825,16 +2640,11 @@
       "type": "doubles",
       "duration": 97,
       "recovery": 85,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-513055f8-53ec-45d4-bdb5-4970e28bdc99",
-      "date": "2026-09-11",
-      "strain": 11.4,
-      "type": "singles",
-      "duration": 67,
-      "recovery": 59,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-09-09T11:50:00.000Z",
+      "avgHr": 85,
+      "maxHr": 126,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-7780e41c-0d77-4b38-bf0b-aead91462152",
@@ -1843,7 +2653,24 @@
       "type": "doubles",
       "duration": 60,
       "recovery": 59,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-09-11T14:00:00.000Z",
+      "avgHr": 91,
+      "maxHr": 124,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-513055f8-53ec-45d4-bdb5-4970e28bdc99",
+      "date": "2026-09-11",
+      "strain": 11.4,
+      "type": "singles",
+      "duration": 67,
+      "recovery": 59,
+      "source": "whoop-api",
+      "start": "2026-09-11T15:03:00.000Z",
+      "avgHr": 110,
+      "maxHr": 148,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-49f37bfa-5bfc-435c-8055-0c4a383f0885",
@@ -1852,7 +2679,11 @@
       "type": "singles",
       "duration": 78,
       "recovery": 59,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-09-12T11:47:00.120Z",
+      "avgHr": 107,
+      "maxHr": 142,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-c289404f-52e9-428a-9394-e913c8bc1c48",
@@ -1861,16 +2692,11 @@
       "type": "singles",
       "duration": 60,
       "recovery": 70,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-79c7fae5-074a-4080-8dd3-8dbbc3b46075",
-      "date": "2026-09-24",
-      "strain": 8.3,
-      "type": "doubles",
-      "duration": 49,
-      "recovery": 61,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-09-23T16:05:00.000Z",
+      "avgHr": 102,
+      "maxHr": 148,
+      "pctRecorded": 0.9999861
     },
     {
       "id": "whoop-api-b5733ef6-bea1-454f-96cf-3bd46e64199d",
@@ -1879,7 +2705,24 @@
       "type": "singles",
       "duration": 59,
       "recovery": 61,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-09-24T12:04:00.000Z",
+      "avgHr": 103,
+      "maxHr": 147,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-79c7fae5-074a-4080-8dd3-8dbbc3b46075",
+      "date": "2026-09-24",
+      "strain": 8.3,
+      "type": "doubles",
+      "duration": 49,
+      "recovery": 61,
+      "source": "whoop-api",
+      "start": "2026-09-24T13:10:00.000Z",
+      "avgHr": 106,
+      "maxHr": 128,
+      "pctRecorded": 0.9887755
     },
     {
       "id": "whoop-api-fbc9fdf1-5db5-4633-9ae5-c789c0fe06c1",
@@ -1888,7 +2731,11 @@
       "type": "singles",
       "duration": 98,
       "recovery": 55,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-09-25T11:49:00.000Z",
+      "avgHr": 106,
+      "maxHr": 148,
+      "pctRecorded": 0.9999133
     },
     {
       "id": "whoop-api-54688e31-94f9-441c-a2da-4cd7ff8055e3",
@@ -1897,7 +2744,11 @@
       "type": "doubles",
       "duration": 126,
       "recovery": 48,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-09-26T12:05:00.760Z",
+      "avgHr": 98,
+      "maxHr": 135,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-8e05704b-549a-4ac9-82cc-fc15e0dc3cd2",
@@ -1906,7 +2757,11 @@
       "type": "doubles",
       "duration": 105,
       "recovery": 90,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-09-27T11:51:00.720Z",
+      "avgHr": 97,
+      "maxHr": 129,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-d4684ede-9823-4102-a825-d332a2dd4b65",
@@ -1915,7 +2770,11 @@
       "type": "doubles",
       "duration": 90,
       "recovery": 75,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-09-29T12:30:00.000Z",
+      "avgHr": 82,
+      "maxHr": 120,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-9d92a29d-887a-4045-a804-9eacbf416144",
@@ -1924,7 +2783,11 @@
       "type": "doubles",
       "duration": 78,
       "recovery": 88,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-09-30T11:50:00.000Z",
+      "avgHr": 92,
+      "maxHr": 120,
+      "pctRecorded": 0.99957263
     },
     {
       "id": "whoop-api-472afec0-5ddc-40ac-929c-bdfa0e559ea2",
@@ -1933,7 +2796,11 @@
       "type": "doubles",
       "duration": 97,
       "recovery": 88,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-09-30T18:00:00.430Z",
+      "avgHr": 120,
+      "maxHr": 153,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-b2f5c881-9ade-4b26-a6cb-8056884fc92a",
@@ -1942,7 +2809,11 @@
       "type": "singles",
       "duration": 115,
       "recovery": 58,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-10-01T12:05:00.000Z",
+      "avgHr": 90,
+      "maxHr": 138,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-6ac8b6ce-fd08-4e06-8d8c-7e9b3c2d57be",
@@ -1951,7 +2822,11 @@
       "type": "doubles",
       "duration": 109,
       "recovery": 44,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-10-02T11:52:00.760Z",
+      "avgHr": 113,
+      "maxHr": 143,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-1bb7c9bc-a00e-400f-9d93-02b2d96fd3f3",
@@ -1960,7 +2835,11 @@
       "type": "doubles",
       "duration": 144,
       "recovery": 46,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-10-04T13:05:00.000Z",
+      "avgHr": 106,
+      "maxHr": 151,
+      "pctRecorded": 0.9999352
     },
     {
       "id": "whoop-api-ae3b871e-64c3-4bfc-b5cc-7cd407e4998a",
@@ -1969,7 +2848,11 @@
       "type": "doubles",
       "duration": 90,
       "recovery": 62,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-10-06T12:30:00.000Z",
+      "avgHr": 87,
+      "maxHr": 126,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-4d57d548-4edc-4a04-8d6f-72bd204a56f9",
@@ -1978,7 +2861,11 @@
       "type": "doubles",
       "duration": 82,
       "recovery": 54,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-10-07T11:50:00.000Z",
+      "avgHr": 98,
+      "maxHr": 122,
+      "pctRecorded": 0.9999024
     },
     {
       "id": "whoop-api-157c59a2-6307-4e1d-92ce-4f9ee141eb63",
@@ -1987,25 +2874,38 @@
       "type": "singles",
       "duration": 56,
       "recovery": 62,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-10-08T12:05:00.000Z",
+      "avgHr": 102,
+      "maxHr": 144,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-a7aeca1d-fa27-44c8-87f4-b0bee509838b",
-      "date": "2026-10-09",
+      "date": "2026-10-08",
       "strain": 8,
       "type": "singles",
       "duration": 55,
       "recovery": 62,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-10-08T13:05:00.000Z",
+      "avgHr": 102,
+      "maxHr": 124,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-506953ff-9cfc-4c5c-b74d-8380720c8ad0",
       "date": "2026-10-09",
       "strain": 9.1,
-      "type": "singles",
+      "type": "doubles",
       "duration": 71,
       "recovery": 52,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-10-09T12:09:00.350Z",
+      "avgHr": 103,
+      "maxHr": 132,
+      "pctRecorded": 1,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-e2f2b7c9-6844-4501-8ebb-e1e476462966",
@@ -2014,16 +2914,11 @@
       "type": "doubles",
       "duration": 88,
       "recovery": 89,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-18608a95-887d-4f65-8fa3-e4fe121244d2",
-      "date": "2026-10-15",
-      "strain": 8.4,
-      "type": "doubles",
-      "duration": 63,
-      "recovery": 39,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-10-14T18:06:32.759Z",
+      "avgHr": 109,
+      "maxHr": 143,
+      "pctRecorded": 0.9999376
     },
     {
       "id": "whoop-api-806f9fcb-4fa5-47d9-a5a6-64ada23d82ca",
@@ -2032,7 +2927,24 @@
       "type": "singles",
       "duration": 64,
       "recovery": 39,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-10-15T12:00:00.000Z",
+      "avgHr": 94,
+      "maxHr": 143,
+      "pctRecorded": 0.99984115
+    },
+    {
+      "id": "whoop-api-18608a95-887d-4f65-8fa3-e4fe121244d2",
+      "date": "2026-10-15",
+      "strain": 8.4,
+      "type": "doubles",
+      "duration": 63,
+      "recovery": 39,
+      "source": "whoop-api",
+      "start": "2026-10-15T13:05:00.000Z",
+      "avgHr": 100,
+      "maxHr": 128,
+      "pctRecorded": 0.99985975
     },
     {
       "id": "whoop-api-bb6523d0-3fff-4a87-a0f2-57a1784c44b0",
@@ -2041,7 +2953,11 @@
       "type": "doubles",
       "duration": 105,
       "recovery": 78,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-10-16T12:05:00.000Z",
+      "avgHr": 91,
+      "maxHr": 121,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-2532fa51-d5ad-443c-98d5-d8ee2734f37e",
@@ -2050,7 +2966,11 @@
       "type": "doubles",
       "duration": 80,
       "recovery": 40,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-10-17T12:40:00.000Z",
+      "avgHr": 84,
+      "maxHr": 116,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-b515fc6b-755a-44b8-b089-25a1b8ab2fb8",
@@ -2059,7 +2979,11 @@
       "type": "singles",
       "duration": 60,
       "recovery": 40,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-10-17T18:05:00.000Z",
+      "avgHr": 103,
+      "maxHr": 144,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-1a32696c-390a-452f-b8e4-19a2af83243f",
@@ -2068,25 +2992,39 @@
       "type": "doubles",
       "duration": 85,
       "recovery": 60,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-10-20T18:05:00.000Z",
+      "avgHr": 94,
+      "maxHr": 143,
+      "pctRecorded": 0.9999549
     },
     {
       "id": "whoop-api-feebe344-7088-459d-9d31-102aa3f6ca11",
       "date": "2026-10-21",
       "strain": 7.5,
-      "type": null,
+      "type": "doubles",
       "duration": 107,
       "recovery": 84,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-10-21T11:50:00.000Z",
+      "avgHr": 87,
+      "maxHr": 119,
+      "pctRecorded": 0.99995947,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-6e7cfda7-c279-452e-8d86-42915cafb3fb",
       "date": "2026-10-22",
       "strain": 7.4,
-      "type": "doubles",
+      "type": "singles",
       "duration": 50,
       "recovery": 42,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-10-22T12:10:00.210Z",
+      "avgHr": 94,
+      "maxHr": 147,
+      "pctRecorded": 1,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-65d2a8b9-b545-45eb-a82f-5a3106b5ac48",
@@ -2095,7 +3033,11 @@
       "type": "doubles",
       "duration": 149,
       "recovery": 42,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-10-22T17:45:00.830Z",
+      "avgHr": 103,
+      "maxHr": 134,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-35062806-6903-4f90-aa03-5c6fde68aacd",
@@ -2104,34 +3046,53 @@
       "type": "doubles",
       "duration": 118,
       "recovery": 55,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-10-23T11:50:00.110Z",
+      "avgHr": 104,
+      "maxHr": 133,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-e5a67d78-ebe9-4a97-a323-ca71ab7153fa",
       "date": "2026-10-24",
       "strain": 4.9,
-      "type": null,
+      "type": "skip",
       "duration": 26,
       "recovery": 63,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-10-24T12:51:00.400Z",
+      "avgHr": 88,
+      "maxHr": 111,
+      "pctRecorded": 1,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-c017ab2b-7623-47b5-8081-e27981797468",
       "date": "2026-10-25",
       "strain": 5.3,
-      "type": null,
+      "type": "skip",
       "duration": 35,
       "recovery": 63,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-10-25T13:32:00.480Z",
+      "avgHr": 89,
+      "maxHr": 134,
+      "pctRecorded": 1,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-b02de964-7582-49ee-9faa-5267c58c0ae7",
       "date": "2026-10-31",
       "strain": 6.7,
-      "type": null,
+      "type": "singles",
       "duration": 61,
       "recovery": 89,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-10-31T16:00:00.000Z",
+      "avgHr": 87,
+      "maxHr": 139,
+      "pctRecorded": 1,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-3a223808-967f-4c36-b222-fb6f2d613944",
@@ -2140,16 +3101,11 @@
       "type": "doubles",
       "duration": 95,
       "recovery": 58,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-a4a1a244-a55b-4b77-a486-d28ec72c44dc",
-      "date": "2026-11-05",
-      "strain": 12.8,
-      "type": null,
-      "duration": 72,
-      "recovery": 49,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-04T18:46:00.600Z",
+      "avgHr": 113,
+      "maxHr": 154,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-04035e9f-f700-4d52-a145-3153bb1de68f",
@@ -2158,7 +3114,25 @@
       "type": "singles",
       "duration": 37,
       "recovery": 49,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-05T13:20:00.280Z",
+      "avgHr": 104,
+      "maxHr": 134,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-a4a1a244-a55b-4b77-a486-d28ec72c44dc",
+      "date": "2026-11-05",
+      "strain": 12.8,
+      "type": "doubles",
+      "duration": 72,
+      "recovery": 49,
+      "source": "whoop-api",
+      "start": "2026-11-05T19:15:00.870Z",
+      "avgHr": 115,
+      "maxHr": 145,
+      "pctRecorded": 1,
+      "tagSource": "calendar"
     },
     {
       "id": "whoop-api-cdcb6657-42e2-431c-86b3-9e0e1622c18d",
@@ -2167,16 +3141,11 @@
       "type": "doubles",
       "duration": 91,
       "recovery": 60,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-f1bd403f-4409-48e2-b4e6-0f8de4c9496c",
-      "date": "2026-11-07",
-      "strain": 5.4,
-      "type": null,
-      "duration": 28,
-      "recovery": 68,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-06T12:56:00.190Z",
+      "avgHr": 107,
+      "maxHr": 133,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-84d86e9c-9c62-49cd-9e12-8bc35b6b7cee",
@@ -2185,7 +3154,25 @@
       "type": "doubles",
       "duration": 92,
       "recovery": 68,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-07T13:41:00.300Z",
+      "avgHr": 103,
+      "maxHr": 145,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-f1bd403f-4409-48e2-b4e6-0f8de4c9496c",
+      "date": "2026-11-07",
+      "strain": 5.4,
+      "type": "doubles",
+      "duration": 28,
+      "recovery": 68,
+      "source": "whoop-api",
+      "start": "2026-11-07T15:45:00.140Z",
+      "avgHr": 94,
+      "maxHr": 127,
+      "pctRecorded": 1,
+      "tagSource": "calendar"
     },
     {
       "id": "whoop-api-b7bb68a9-24e0-45a0-b260-19dde0104c91",
@@ -2194,16 +3181,11 @@
       "type": "singles",
       "duration": 108,
       "recovery": 72,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-1e9701f8-82c1-4c4a-8f43-cd080fc49394",
-      "date": "2026-11-10",
-      "strain": 11.1,
-      "type": "doubles",
-      "duration": 91,
-      "recovery": 49,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-08T14:00:00.000Z",
+      "avgHr": 85,
+      "maxHr": 127,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-724d4649-73b4-4eb2-bea4-bdc14f5cbd84",
@@ -2212,34 +3194,48 @@
       "type": "singles",
       "duration": 66,
       "recovery": 49,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-10T13:25:00.850Z",
+      "avgHr": 107,
+      "maxHr": 138,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-1e9701f8-82c1-4c4a-8f43-cd080fc49394",
+      "date": "2026-11-10",
+      "strain": 11.1,
+      "type": "doubles",
+      "duration": 91,
+      "recovery": 49,
+      "source": "whoop-api",
+      "start": "2026-11-10T19:05:00.000Z",
+      "avgHr": 103,
+      "maxHr": 134,
+      "pctRecorded": 0.9999356
     },
     {
       "id": "whoop-api-b7173032-dfae-4816-92b7-6bcc8ac7a7f2",
       "date": "2026-11-11",
       "strain": 6.7,
-      "type": null,
+      "type": "doubles",
       "duration": 101,
       "recovery": 53,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-c7a10f1c-8abd-4fac-931b-cbf66b470635",
-      "date": "2026-11-12",
-      "strain": 10,
-      "type": null,
-      "duration": 101,
-      "recovery": 93,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-11T12:50:00.000Z",
+      "avgHr": 83,
+      "maxHr": 115,
+      "pctRecorded": 1,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-5f7310ca-57d9-48e3-a736-76b11b1c359a",
       "date": "2026-11-12",
       "strain": 4.7,
-      "type": null,
+      "type": "doubles",
       "duration": 15,
       "recovery": 93,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-3466d178-2a63-4e7e-bb17-43a7674fb781",
@@ -2248,295 +3244,465 @@
       "type": "singles",
       "duration": 68,
       "recovery": 93,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-12T13:59:00.660Z",
+      "avgHr": 104,
+      "maxHr": 132,
+      "pctRecorded": 0.9998774
+    },
+    {
+      "id": "whoop-api-c7a10f1c-8abd-4fac-931b-cbf66b470635",
+      "date": "2026-11-12",
+      "strain": 10,
+      "type": "singles",
+      "duration": 101,
+      "recovery": 93,
+      "source": "whoop-api",
+      "start": "2026-11-12T18:40:00.000Z",
+      "avgHr": 97,
+      "maxHr": 135,
+      "pctRecorded": 0.9998812,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-307d90a1-8e05-4461-96a1-8d3e1ce89d6b",
       "date": "2026-11-13",
       "strain": 10.9,
-      "type": null,
+      "type": "doubles",
       "duration": 82,
       "recovery": 40,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-de66155a-17b8-4134-b3c4-6011e2d0ed23",
-      "date": "2026-11-14",
-      "strain": 8.8,
-      "type": null,
-      "duration": 61,
-      "recovery": 68,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-13T13:13:00.160Z",
+      "avgHr": 105,
+      "maxHr": 150,
+      "pctRecorded": 1,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-63083ef0-620f-483e-a09e-8aab5203242e",
       "date": "2026-11-14",
       "strain": 6.2,
-      "type": null,
+      "type": "doubles",
       "duration": 68,
       "recovery": 68,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-14T14:53:00.390Z",
+      "avgHr": 84,
+      "maxHr": 140,
+      "pctRecorded": 1,
+      "tagSource": "you"
+    },
+    {
+      "id": "whoop-api-de66155a-17b8-4134-b3c4-6011e2d0ed23",
+      "date": "2026-11-14",
+      "strain": 8.8,
+      "type": "singles",
+      "duration": 61,
+      "recovery": 68,
+      "source": "whoop-api",
+      "start": "2026-11-14T16:05:00.340Z",
+      "avgHr": 104,
+      "maxHr": 129,
+      "pctRecorded": 1,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-f3d51b25-d6f3-48ac-b883-3b58b78805b7",
       "date": "2026-11-15",
       "strain": 7,
-      "type": null,
+      "type": "doubles",
       "duration": 89,
       "recovery": 64,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-15T15:10:00.000Z",
+      "avgHr": 84,
+      "maxHr": 118,
+      "pctRecorded": 1,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-b353a739-51cc-43f5-917d-c1b70bf3609e",
       "date": "2026-11-16",
       "strain": 10.2,
-      "type": null,
+      "type": "doubles",
       "duration": 128,
       "recovery": 83,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-5692bdc7-4593-45f0-826f-b51a610bf31a",
-      "date": "2026-11-17",
-      "strain": 8.6,
-      "type": null,
-      "duration": 70,
-      "recovery": 93,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-16T12:50:00.000Z",
+      "avgHr": 93,
+      "maxHr": 135,
+      "pctRecorded": 0.9999193,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-ef1d03a2-ad0c-4835-956d-7c8203414cd3",
       "date": "2026-11-17",
       "strain": 11,
-      "type": null,
+      "type": "singles",
       "duration": 62,
       "recovery": 93,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-17T16:03:00.000Z",
+      "avgHr": 100,
+      "maxHr": 161,
+      "pctRecorded": 0.9999005,
+      "tagSource": "you"
+    },
+    {
+      "id": "whoop-api-5692bdc7-4593-45f0-826f-b51a610bf31a",
+      "date": "2026-11-17",
+      "strain": 8.6,
+      "type": "doubles",
+      "duration": 70,
+      "recovery": 93,
+      "source": "whoop-api",
+      "start": "2026-11-17T19:21:00.180Z",
+      "avgHr": 99,
+      "maxHr": 131,
+      "pctRecorded": 1,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-9d5968c7-ecd9-48a1-9f35-79373a450e1e",
       "date": "2026-11-18",
       "strain": 5.5,
-      "type": null,
+      "type": "doubles",
       "duration": 83,
       "recovery": 68,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-18T12:50:00.000Z",
+      "avgHr": 81,
+      "maxHr": 110,
+      "pctRecorded": 0.9998293,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-42c40391-e583-4f39-9464-1ab7181dcb19",
       "date": "2026-11-19",
       "strain": 6.6,
-      "type": null,
+      "type": "singles",
       "duration": 61,
       "recovery": 52,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-19T13:03:00.000Z",
+      "avgHr": 89,
+      "maxHr": 139,
+      "pctRecorded": 0.98955244,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-f1dc6f0a-c27a-4b26-8c6e-ac895b603885",
       "date": "2026-11-20",
-      "strain": 8.8,
-      "type": null,
-      "duration": 57,
+      "strain": 9.8,
+      "type": "doubles",
+      "duration": 86,
       "recovery": 77,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-20T12:45:00.000Z",
+      "avgHr": 100,
+      "maxHr": 136,
+      "pctRecorded": 0.9957905,
+      "tagSource": "calendar"
     },
     {
       "id": "whoop-api-ef15e199-2415-405d-bbbd-9b610df6abe7",
       "date": "2026-11-23",
       "strain": 5.2,
-      "type": null,
+      "type": "doubles",
       "duration": 17,
       "recovery": 40,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-23T13:00:00.790Z",
+      "avgHr": 101,
+      "maxHr": 124,
+      "pctRecorded": 1,
+      "tagSource": "calendar"
     },
     {
       "id": "whoop-api-53a04d79-f6a6-4542-b7f3-eaaf5d7fc592",
       "date": "2026-11-24",
       "strain": 4.9,
-      "type": null,
+      "type": "singles",
       "duration": 17,
       "recovery": 77,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-bbd67c21-fb3b-4d00-92cb-0ce7c086e7df",
-      "date": "2026-11-24",
-      "strain": 5.6,
-      "type": null,
-      "duration": 60,
-      "recovery": 77,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "tagSource": "calendar"
     },
     {
       "id": "whoop-api-b48b8603-0e9c-455c-a23f-f9005ab10bdd",
       "date": "2026-11-24",
       "strain": 11.6,
-      "type": null,
+      "type": "doubles",
       "duration": 85,
       "recovery": 77,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-24T19:06:00.960Z",
+      "avgHr": 103,
+      "maxHr": 146,
+      "pctRecorded": 1,
+      "tagSource": "you"
+    },
+    {
+      "id": "whoop-api-bbd67c21-fb3b-4d00-92cb-0ce7c086e7df",
+      "date": "2026-11-24",
+      "strain": 5.6,
+      "type": "singles",
+      "duration": 60,
+      "recovery": 77,
+      "source": "whoop-api",
+      "start": "2026-11-24T20:35:00.000Z",
+      "avgHr": 82,
+      "maxHr": 118,
+      "pctRecorded": 1,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-bcd391a0-bebf-4fff-ab18-0cc0204f0020",
       "date": "2026-11-27",
       "strain": 10.3,
-      "type": null,
+      "type": "doubles",
       "duration": 78,
       "recovery": 53,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-27T13:11:00.830Z",
+      "avgHr": 102,
+      "maxHr": 139,
+      "pctRecorded": 1,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-645bdcc6-3d03-42ce-9c94-fdd930110fc2",
       "date": "2026-11-27",
       "strain": 8.8,
-      "type": null,
+      "type": "singles",
       "duration": 40,
       "recovery": 53,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-73badf71-6a7d-4920-a829-22e4b488adef",
-      "date": "2026-11-28",
-      "strain": 7.5,
-      "type": null,
-      "duration": 44,
-      "recovery": 39,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-eee6fc42-82e7-4534-89dd-ed721e57d304",
-      "date": "2026-11-28",
-      "strain": 6.1,
-      "type": null,
-      "duration": 63,
-      "recovery": 39,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-27T21:21:00.120Z",
+      "avgHr": 110,
+      "maxHr": 150,
+      "pctRecorded": 1,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-da6fa9ff-e849-4e9a-99aa-6994aba75d27",
       "date": "2026-11-28",
       "strain": 8.4,
-      "type": null,
+      "type": "doubles",
       "duration": 109,
       "recovery": 39,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-28T13:05:00.000Z",
+      "avgHr": 91,
+      "maxHr": 137,
+      "pctRecorded": 0.9999235,
+      "tagSource": "you"
+    },
+    {
+      "id": "whoop-api-eee6fc42-82e7-4534-89dd-ed721e57d304",
+      "date": "2026-11-28",
+      "strain": 6.1,
+      "type": "singles",
+      "duration": 63,
+      "recovery": 39,
+      "source": "whoop-api",
+      "start": "2026-11-28T17:05:00.000Z",
+      "avgHr": 86,
+      "maxHr": 120,
+      "pctRecorded": 0.9999365,
+      "tagSource": "you"
+    },
+    {
+      "id": "whoop-api-73badf71-6a7d-4920-a829-22e4b488adef",
+      "date": "2026-11-28",
+      "strain": 7.5,
+      "type": "singles",
+      "duration": 44,
+      "recovery": 39,
+      "source": "whoop-api",
+      "start": "2026-11-28T21:48:00.820Z",
+      "avgHr": 102,
+      "maxHr": 143,
+      "pctRecorded": 1,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-d0667a1b-db75-4dc0-804d-b9b6a26f8ad6",
       "date": "2026-11-29",
-      "strain": 6.7,
-      "type": null,
-      "duration": 62,
+      "strain": 7.9,
+      "type": "singles",
+      "duration": 130,
       "recovery": 52,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-11-29T14:00:00.000Z",
+      "avgHr": 84,
+      "maxHr": 121,
+      "pctRecorded": 0.9999333,
+      "tagSource": "calendar"
     },
     {
       "id": "whoop-api-fca10d46-b897-4f58-933a-8027aec69cb9",
       "date": "2026-12-05",
       "strain": 8,
-      "type": null,
+      "type": "doubles",
       "duration": 64,
       "recovery": 63,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-12-05T18:10:00.670Z",
+      "avgHr": 97,
+      "maxHr": 129,
+      "pctRecorded": 1,
+      "tagSource": "calendar"
     },
     {
       "id": "whoop-api-c0f7a0bf-86a0-4997-b862-4c723b8b4196",
       "date": "2026-12-06",
       "strain": 5.1,
-      "type": null,
+      "type": "singles",
       "duration": 77,
       "recovery": 43,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-12-06T15:18:00.430Z",
+      "avgHr": 78,
+      "maxHr": 102,
+      "pctRecorded": 1,
+      "tagSource": "calendar"
     },
     {
       "id": "whoop-api-ff5f15fa-929b-4421-87b8-6837b347c73c",
       "date": "2026-12-08",
       "strain": 8,
-      "type": null,
+      "type": "singles",
       "duration": 67,
       "recovery": 92,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-12-08T15:46:00.550Z",
+      "avgHr": 99,
+      "maxHr": 138,
+      "pctRecorded": 1,
+      "tagSource": "calendar"
     },
     {
       "id": "whoop-api-1ed0fbc4-d3ea-4d9a-a45c-7d48efcfacde",
       "date": "2026-12-09",
       "strain": 8,
-      "type": null,
+      "type": "singles",
       "duration": 88,
       "recovery": 46,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-12-09T15:35:00.000Z",
+      "avgHr": 93,
+      "maxHr": 123,
+      "pctRecorded": 0.9998939,
+      "tagSource": "calendar"
     },
     {
       "id": "whoop-api-b29cb669-b34b-420f-8766-a2f97e82ef93",
       "date": "2026-12-10",
       "strain": 4.8,
-      "type": null,
+      "type": "doubles",
       "duration": 14,
       "recovery": 64,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "tagSource": "calendar"
     },
     {
       "id": "whoop-api-951b54eb-d03e-4ec7-8322-a9c98eb2e445",
       "date": "2026-12-10",
       "strain": 6.2,
-      "type": null,
+      "type": "doubles",
       "duration": 176,
       "recovery": 64,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-1f102b4a-c856-4944-90f6-df06a040bafd",
-      "date": "2026-12-11",
-      "strain": 4.7,
-      "type": null,
-      "duration": 115,
-      "recovery": 85,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-12-10T21:30:00.000Z",
+      "avgHr": 73,
+      "maxHr": 133,
+      "pctRecorded": 0.9998106,
+      "tagSource": "calendar"
     },
     {
       "id": "whoop-api-57f58eb4-0769-4e10-8837-30937a79fe69",
       "date": "2026-12-11",
       "strain": 5.6,
-      "type": null,
+      "type": "doubles",
       "duration": 180,
       "recovery": 85,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-12-11T17:01:00.370Z",
+      "avgHr": 70,
+      "maxHr": 141,
+      "pctRecorded": 1,
+      "tagSource": "calendar"
+    },
+    {
+      "id": "whoop-api-1f102b4a-c856-4944-90f6-df06a040bafd",
+      "date": "2026-12-11",
+      "strain": 4.7,
+      "type": "doubles",
+      "duration": 115,
+      "recovery": 85,
+      "source": "whoop-api",
+      "start": "2026-12-11T21:05:00.000Z",
+      "avgHr": 68,
+      "maxHr": 129,
+      "pctRecorded": 1,
+      "tagSource": "calendar"
     },
     {
       "id": "whoop-api-c948b2ab-5486-471f-8975-01535c74310f",
       "date": "2026-12-12",
       "strain": 5.3,
-      "type": null,
+      "type": "doubles",
       "duration": 231,
       "recovery": 53,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-12-12T17:10:00.000Z",
+      "avgHr": 67,
+      "maxHr": 125,
+      "pctRecorded": 0.9999278,
+      "tagSource": "calendar"
     },
     {
       "id": "whoop-api-403990f4-0780-4604-8aca-288667dcad97",
       "date": "2026-12-13",
       "strain": 7.2,
-      "type": null,
+      "type": "doubles",
       "duration": 169,
       "recovery": 44,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-d1fff8d7-247f-4c07-959d-cc69b410acd9",
-      "date": "2026-12-15",
-      "strain": 7,
-      "type": null,
-      "duration": 68,
-      "recovery": 73,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-12-13T16:07:00.180Z",
+      "avgHr": 76,
+      "maxHr": 135,
+      "pctRecorded": 1,
+      "tagSource": "calendar"
     },
     {
       "id": "whoop-api-a9231296-1618-4ce9-b5cc-c4d8673cff18",
       "date": "2026-12-15",
       "strain": 5.5,
-      "type": null,
+      "type": "singles",
       "duration": 63,
       "recovery": 73,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-12-15T16:00:00.000Z",
+      "avgHr": 79,
+      "maxHr": 125,
+      "pctRecorded": 1,
+      "tagSource": "calendar"
+    },
+    {
+      "id": "whoop-api-d1fff8d7-247f-4c07-959d-cc69b410acd9",
+      "date": "2026-12-15",
+      "strain": 7,
+      "type": "doubles",
+      "duration": 68,
+      "recovery": 73,
+      "source": "whoop-api",
+      "start": "2026-12-15T19:00:00.000Z",
+      "avgHr": 87,
+      "maxHr": 131,
+      "pctRecorded": 0.99982595,
+      "tagSource": "calendar"
     },
     {
       "id": "whoop-api-5b60f39a-fef2-44bf-acb8-ca906538594b",
@@ -2545,7 +3711,11 @@
       "type": "doubles",
       "duration": 95,
       "recovery": 89,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-12-16T12:50:00.000Z",
+      "avgHr": 90,
+      "maxHr": 121,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-318e9518-e420-4b80-b82b-584a3d53cedc",
@@ -2554,25 +3724,35 @@
       "type": "singles",
       "duration": 66,
       "recovery": 71,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-12-17T20:43:00.320Z",
+      "avgHr": 91,
+      "maxHr": 134,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-580c61a0-c847-4b88-a202-91ee6421275b",
       "date": "2026-12-18",
       "strain": 5,
-      "type": null,
+      "type": "doubles",
       "duration": 20,
       "recovery": 77,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "tagSource": "calendar"
     },
     {
       "id": "whoop-api-60ef5b60-8112-4906-95ea-f14b892aeb18",
       "date": "2026-12-18",
       "strain": 6.6,
-      "type": null,
+      "type": "doubles",
       "duration": 91,
       "recovery": 77,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-12-18T14:00:00.000Z",
+      "avgHr": 85,
+      "maxHr": 112,
+      "pctRecorded": 1,
+      "tagSource": "calendar"
     },
     {
       "id": "whoop-api-f0d5ae14-1dcd-4a70-b16e-3334301af28d",
@@ -2581,7 +3761,11 @@
       "type": "singles",
       "duration": 59,
       "recovery": 76,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-12-19T17:05:00.000Z",
+      "avgHr": 95,
+      "maxHr": 143,
+      "pctRecorded": 0.9998531
     },
     {
       "id": "whoop-api-378fae46-d0eb-49b1-bffc-396252bb943f",
@@ -2590,7 +3774,25 @@
       "type": "doubles",
       "duration": 86,
       "recovery": 76,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-12-19T19:40:00.000Z",
+      "avgHr": 103,
+      "maxHr": 135,
+      "pctRecorded": 0.99994767
+    },
+    {
+      "id": "whoop-api-8f029769-b275-48e3-8445-900f6569bc23",
+      "date": "2026-12-21",
+      "strain": 8,
+      "type": "doubles",
+      "duration": 107,
+      "recovery": 59,
+      "source": "whoop-api",
+      "start": "2026-12-21T12:45:40.000Z",
+      "avgHr": 88,
+      "maxHr": 120,
+      "pctRecorded": 1,
+      "tagSource": "calendar"
     },
     {
       "id": "whoop-api-15be712b-ffa4-49ed-af8c-78d1c2ec4004",
@@ -2599,25 +3801,25 @@
       "type": "singles",
       "duration": 51,
       "recovery": 59,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-8f029769-b275-48e3-8445-900f6569bc23",
-      "date": "2026-12-21",
-      "strain": 8,
-      "type": null,
-      "duration": 107,
-      "recovery": 59,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-12-21T14:35:00.000Z",
+      "avgHr": 81,
+      "maxHr": 111,
+      "pctRecorded": 0.99976957
     },
     {
       "id": "whoop-api-4b1acdfd-f06b-411a-85ca-6f5ab440dba9",
       "date": "2026-12-22",
       "strain": 10.5,
-      "type": null,
+      "type": "doubles",
       "duration": 89,
       "recovery": 41,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-12-22T19:00:00.000Z",
+      "avgHr": 98,
+      "maxHr": 140,
+      "pctRecorded": 0.9999326,
+      "tagSource": "calendar"
     },
     {
       "id": "whoop-api-aedb89b8-ef83-42af-8a63-22870e067123",
@@ -2626,7 +3828,11 @@
       "type": "singles",
       "duration": 79,
       "recovery": 51,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-12-27T13:05:00.000Z",
+      "avgHr": 100,
+      "maxHr": 144,
+      "pctRecorded": 0.9998671
     },
     {
       "id": "whoop-api-fbb357d7-fb92-44f5-b81f-4843632d3f11",
@@ -2635,16 +3841,11 @@
       "type": "doubles",
       "duration": 102,
       "recovery": 44,
-      "source": "whoop-api"
-    },
-    {
-      "id": "whoop-api-15dc1cdd-7a71-4cc3-a73d-11b9bf2cda4b",
-      "date": "2026-12-29",
-      "strain": 6.5,
-      "type": "doubles",
-      "duration": 86,
-      "recovery": 55,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-12-28T12:56:00.780Z",
+      "avgHr": 92,
+      "maxHr": 126,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-b1c78760-30d3-41b4-be23-bcc0eb9cc144",
@@ -2653,7 +3854,24 @@
       "type": "doubles",
       "duration": 80,
       "recovery": 55,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-12-29T13:40:00.000Z",
+      "avgHr": 92,
+      "maxHr": 135,
+      "pctRecorded": 1
+    },
+    {
+      "id": "whoop-api-15dc1cdd-7a71-4cc3-a73d-11b9bf2cda4b",
+      "date": "2026-12-29",
+      "strain": 6.5,
+      "type": "doubles",
+      "duration": 86,
+      "recovery": 55,
+      "source": "whoop-api",
+      "start": "2026-12-29T19:05:00.000Z",
+      "avgHr": 86,
+      "maxHr": 124,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-1205c406-65a7-4558-8425-a64c5987d6cf",
@@ -2662,7 +3880,11 @@
       "type": "doubles",
       "duration": 75,
       "recovery": 82,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-12-30T12:55:00.000Z",
+      "avgHr": 77,
+      "maxHr": 106,
+      "pctRecorded": 1
     },
     {
       "id": "whoop-api-4ef2888a-503f-49a4-8442-78bb921777fe",
@@ -2671,14 +3893,18 @@
       "type": "singles",
       "duration": 115,
       "recovery": 93,
-      "source": "whoop-api"
+      "source": "whoop-api",
+      "start": "2026-12-31T19:33:00.370Z",
+      "avgHr": 106,
+      "maxHr": 137,
+      "pctRecorded": 1
     }
   ],
-  "lastSync": "2027-01-01T18:30:43.142Z",
+  "lastSync": "2027-01-01T19:02:23.103Z",
   "syncStats": {
     "added": 0,
     "preserved": 293,
-    "updated": 9,
+    "updated": 2,
     "total": 297
   }
 }
