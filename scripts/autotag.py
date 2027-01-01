@@ -104,6 +104,9 @@ def main():
         skipped.add(sid) if d == "skip" else skipped.discard(sid)
         if current[sid] != d:
             tags[sid] = d
+    # The sync stores a start time for every session WHOOP still has. One without it was deleted in WHOOP.
+    timed = any(s.get("start") for s in sessions)
+    sessions = [s for s in sessions if s.get("start") or s.get("source") != "whoop-api" or not timed]
     limits = read("settings.json", {"all": 10, "singles": 11, "doubles": 9.5})
     new, left, rows = 0, [], []
     for s in sessions:
@@ -120,7 +123,7 @@ def main():
         if a.audit and manual and manual != "skip" and e and e["kind"] != manual:
             print("CHECK", day_of(s), s["strain"], f'{s.get("duration")}m', "tagged", manual, "| calendar:", e["title"][:70])
         rows.append({"id": sid, "date": day_of(s), "strain": s["strain"], "minutes": s.get("duration"), "recovery": s.get("recovery"),
-                     "avg_hr": s.get("avgHr"), "max_hr": s.get("maxHr"), "pct_recorded": s.get("pctRecorded"),
+                     "avg_hr": s.get("avgHr"), "max_hr": s.get("maxHr"), "pct_recorded": None if s.get("pctRecorded") is None else round(s["pctRecorded"] * 100),
                      "type": kind or "", "tagged_by": "you" if manual else "calendar" if kind else "",
                      "event": e["title"][:60] if sure and (not kind or e["kind"] == kind) else "",
                      "limit_all": limits["all"], "limit_singles": limits["singles"], "limit_doubles": limits["doubles"]})

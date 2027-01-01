@@ -141,6 +141,7 @@ jobs:
             console.log('Fetching tennis workouts (sport_id=' + TENNIS_SPORT_ID + ')...');
             const cutoff = new Date('2026-01-01T00:00:00Z');
             let allWorkouts = [];
+            let oldestFetched = null;
             let nextToken = null;
             let pages = 0;
 
@@ -164,6 +165,7 @@ jobs:
               pages++;
 
               const oldest = records[records.length - 1];
+              if (oldest && oldest.start) oldestFetched = oldest.start;
               if (oldest && new Date(oldest.start || oldest.created_at || '') < cutoff) break;
               if (pages > 20) break;
             } while (nextToken);
@@ -301,6 +303,15 @@ jobs:
                 added++;
               }
             });
+
+            // Drop sessions deleted in WHOOP: inside the days just fetched, but no longer in the answer.
+            const inWhoop = new Set(sessions.map(s => s.id));
+            const since = oldestFetched ? new Date(new Date(oldestFetched).getTime() + 864e5).toISOString().split('T')[0] : '9999';
+            let removed = 0;
+            existingMap.forEach((s, id) => {
+              if (s.source === 'whoop-api' && !inWhoop.has(id) && s.date >= since) { existingMap.delete(id); removed++; }
+            });
+            if (removed) console.log('Removed ' + removed + ' sessions deleted in WHOOP.');
 
             const merged = Array.from(existingMap.values()).map(s => {
               if (tags[s.id]) return { ...s, type: tags[s.id], tagSource: 'you' };
