@@ -3659,7 +3659,7 @@
       "id": "whoop-api-403990f4-0780-4604-8aca-288667dcad97",
       "date": "2026-12-13",
       "strain": 7.2,
-      "type": "doubles",
+      "type": "skip",
       "duration": 169,
       "recovery": 44,
       "source": "whoop-api",
@@ -3667,7 +3667,7 @@
       "avgHr": 76,
       "maxHr": 135,
       "pctRecorded": 1,
-      "tagSource": "calendar"
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-a9231296-1618-4ce9-b5cc-c4d8673cff18",
@@ -3885,7 +3885,7 @@
       "pctRecorded": 1
     }
   ],
-  "lastSync": "2027-01-01T20:52:16.527Z",
+  "lastSync": "2027-01-01T23:09:41.063Z",
   "syncStats": {
     "added": 0,
     "preserved": 292,
