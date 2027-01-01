@@ -6,9 +6,9 @@
 <title>Tennis Strain Monitor — Brian Keil</title>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-  /* Same palette as the WHOOP dashboard and Day Ahead: navy, teal, gold, warm paper. Singles teal, doubles gold, red only for flags. */
+  /* Same palette as the WHOOP dashboard and Day Ahead: navy, teal, gold, warm paper. Singles teal, doubles gold, purple lessons. */
   :root {
-    --navy: #0f2742; --teal: #2bb3a3; --gold: #e0a32e;
+    --navy: #0f2742; --teal: #2bb3a3; --gold: #e0a32e; --lesson: #7a5fb0;
     --bg: #ffffff; --bg-secondary: #faf7f0; --bg-tertiary: #faf7f0;
     --text: #16202c; --text-secondary: #5d6b7a;
     --border: #e7e0d4; --border-md: #d8cfbf;
@@ -48,6 +48,7 @@
   .pill { cursor: pointer; padding: 5px 14px; border-radius: 20px; font-size: 12px; font-weight: 500; border: 1px solid var(--border-md); color: var(--text-secondary); background: none; font-family: inherit; }
   .pill.s.active { border-color: var(--blue); color: var(--blue); background: var(--blue-light); }
   .pill.d.active { border-color: var(--green); color: var(--green); background: var(--green-light); }
+  .pill.l.active { border-color: var(--lesson); color: var(--text); background: rgba(122,95,176,0.14); }
   .pill.a.active { border-color: var(--text-secondary); color: var(--text); background: var(--bg-secondary); }
   .label { font-size: 11px; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 5px; display: block; }
   input[type="text"],input[type="number"],input[type="date"],input[type="password"] { width: 100%; padding: 8px 12px; font-size: 13px; border-radius: var(--radius-md); border: 1px solid var(--border-md); background: var(--bg); color: var(--text); font-family: inherit; outline: none; }
@@ -74,9 +75,6 @@
   .notice { background: var(--amber-bg); border: 1px solid var(--amber-border); border-radius: var(--radius-md); padding: 10px 14px; font-size: 12px; color: var(--amber); display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 16px; }
   .drop-zone { border: 2px dashed var(--border-md); border-radius: var(--radius-lg); padding: 40px 20px; text-align: center; cursor: pointer; margin-bottom: 14px; }
   .drop-zone:hover { border-color: var(--blue); }
-  .threshold-wrap { margin-left: auto; display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--text-secondary); }
-  .threshold-wrap { white-space: nowrap; }
-  input[type="number"].threshold-inp { width: 68px; padding: 4px 8px; font-size: 13px; border-radius: 6px; border: 1px solid var(--border-md); background: var(--bg); color: var(--text); text-align: center; font-family: var(--font-mono); }
   .info-row { display: flex; gap: 10px; font-size: 12px; padding: 7px 0; border-top: 1px solid var(--border); }
   .info-key { font-family: var(--font-mono); color: var(--blue); min-width: 160px; }
   .info-val { color: var(--text-secondary); }
@@ -125,11 +123,10 @@
   .dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; }
   .chart-wrap svg { display: block; max-width: 100%; touch-action: pan-y; }
   .chart-wrap text { font-size: 12px; fill: var(--text-secondary); font-family: inherit; font-variant-numeric: tabular-nums; }
-  .chart-wrap text.strong { fill: var(--text); font-weight: 600; } .chart-wrap text.over { fill: var(--red); font-weight: 600; }
-  .grid { stroke: var(--border); stroke-width: 1; } .limit { stroke: var(--red); stroke-width: 1.5; stroke-dasharray: 5 4; }
+  .chart-wrap text.strong { fill: var(--text); font-weight: 600; } 
+  .grid { stroke: var(--border); stroke-width: 1; } .goal { stroke: var(--heading); stroke-width: 1.5; stroke-dasharray: 5 4; }
   .avgline { fill: none; stroke: var(--heading); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; } .avgdot { fill: var(--heading); stroke: var(--bg); stroke-width: 2; }
   .rest { stroke: var(--border-md); stroke-width: 1; } .today { stroke: var(--text); stroke-width: 2; } .restbox { background: var(--bg-secondary); border: 1px solid var(--border-md); }
-  .over-key { color: var(--red); font-weight: 600; } .overtag { font-size: 11px; font-weight: 400; }
   .an-stat-row { display: grid; grid-template-columns: repeat(4,1fr); gap: 10px; margin-bottom: 12px; }
   .an-stat { background: var(--bg-secondary); border-radius: var(--radius-md); padding: 10px 12px; }
   .an-stat-label { font-size: 11px; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 3px; }
@@ -184,17 +181,14 @@
       <button class="pill a active" id="pill-all" onclick="setType('all')">All</button>
       <button class="pill s" id="pill-singles" onclick="setType('singles')">Singles</button>
       <button class="pill d" id="pill-doubles" onclick="setType('doubles')">Doubles</button>
-      <div class="threshold-wrap">
-        <label for="threshold-inp">Your strain limit</label>
-        <input type="number" class="threshold-inp" id="threshold-inp" value="15" min="1" max="21" step="0.5" oninput="saveThreshold();renderDash()">
-      </div>
+      <button class="pill l" id="pill-lesson" onclick="setType('lesson')">Lessons</button>
     </div>
     <p class="lede" id="s-lede"></p>
     <div class="stats-grid">
       <div class="stat-card"><div class="stat-label">Average, last 30 days</div><div class="stat-val" id="s-mtd">—</div><div class="stat-sub" id="s-mtd-count"></div></div>
       <div class="stat-card"><div class="stat-label">Average, all sessions</div><div class="stat-val" id="s-avg">—</div><div class="stat-sub" id="s-count"></div></div>
       <div class="stat-card"><div class="stat-label">Highest strain</div><div class="stat-val" id="s-peak">—</div><div class="stat-sub" id="s-peak-sub"></div></div>
-      <div class="stat-card"><div class="stat-label">Over your limit</div><div class="stat-val text-red" id="s-flags">0</div><div class="stat-sub" id="s-flags-sub"></div></div>
+      <div class="stat-card"><div class="stat-label">Hard sessions, last 7 days</div><div class="stat-val" id="s-flags">0</div><div class="stat-sub" id="s-flags-sub"></div></div>
     </div>
     <div class="card mb-16">
       <h2 class="an-title" id="bar-title">Strain in your last 30 sessions</h2>
@@ -202,7 +196,8 @@
       <div class="legend">
         <div class="legend-item"><span class="legend-box" style="background:var(--teal)"></span>Singles</div>
         <div class="legend-item"><span class="legend-box" style="background:var(--gold)"></span>Doubles</div>
-        <div class="legend-item"><span class="over-key">12.6</span>Over your limit</div>
+        <div class="legend-item lesson-key hidden"><span class="legend-box" style="background:var(--lesson)"></span>Lessons</div>
+        <div class="legend-item"><strong style="color:var(--text)">12.6</strong>Hard session, 11 or more</div><div class="legend-item goal-key"><svg width="18" height="4"><line x1="0" x2="18" y1="2" y2="2" class="goal"/></svg>Goal for your average</div>
       </div>
     </div>
     <div class="card mb-16">
@@ -306,7 +301,7 @@ function updateStatus(err) {
   if (!el) return;
   if (err) { dot.style.background='#dc2626'; el.textContent='Storage error'; return; }
   const kept = sessions.filter(s=>s.type!=='skip');
-  const tagged = kept.filter(s=>s.type==='singles'||s.type==='doubles').length;
+  const tagged = kept.filter(isTagged).length;
   dot.style.background = '#3B6D11';
   el.textContent = kept.length+' sessions · '+tagged+' tagged'+(kept.length<sessions.length?' · '+(sessions.length-kept.length)+' skipped':'');
 }
@@ -369,8 +364,8 @@ function setType(t) {
   document.getElementById('pill-all').className = 'pill a'+(t==='all'?' active':'');
   document.getElementById('pill-singles').className = 'pill s'+(t==='singles'?' active':'');
   document.getElementById('pill-doubles').className = 'pill d'+(t==='doubles'?' active':'');
-  const thr = loadThreshold();
-  renderDash(thr);
+  document.getElementById('pill-lesson').className = 'pill l'+(t==='lesson'?' active':'');
+  renderDash();
 }
 
 function setManualType(t) {
@@ -380,8 +375,8 @@ function setManualType(t) {
 }
 
 // ── Charts ──────────────────────────────────────────────────────────────
-// Drawn as SVG at the card's real width, so text stays readable. Teal is always singles, gold always doubles, red only "over your limit".
-const TYPE_FILL = { singles: 'var(--teal)', doubles: 'var(--gold)' };
+// Drawn as SVG at the card's real width, so text stays readable. Teal is always singles, gold always doubles, purple lessons.
+const TYPE_FILL = { singles: 'var(--teal)', doubles: 'var(--gold)', lesson: 'var(--lesson)' };
 const mean = a => a.length ? a.reduce((x,y)=>x+y,0)/a.length : null;
 const one = v => v==null ? '—' : v.toFixed(1);
 const noon = ds => new Date(ds+'T12:00:00');
@@ -392,9 +387,9 @@ const shortDate = ds => noon(ds).toLocaleDateString('en-US',{month:'short',day:'
 const longDate = ds => noon(ds).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',year:'numeric'});
 const plural = (n,w) => n+' '+w+(n===1?'':'s');
 const cap = t => t.charAt(0).toUpperCase()+t.slice(1);
+const isTagged = s => !!TYPE_FILL[s.type]; // lessons count as days played, but stay out of every average
 const counted = () => sessions.filter(s=>s.type==='singles'||s.type==='doubles');
 const text = (x,y,s,o='') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
-const limitIn = () => parseFloat(document.getElementById('threshold-inp').value)||15;
 
 // Puts an SVG in a box. draw(width) returns [height, markup]; anything with data-tip gets a tooltip on hover or tap.
 function chart(id, label, draw) {
@@ -421,30 +416,30 @@ function yAxis(top, P, W, H) {
   for(let v=0;v<=top;v+=5) g+=`<line x1="${P.l}" x2="${W-P.r}" y1="${y(v)}" y2="${y(v)}" class="grid"/>`+text(P.l-8,y(v)+4,v,'text-anchor="end"');
   return [y,g];
 }
-const limitLine = (y,lim,P,W) => `<line x1="${P.l}" x2="${W-P.r}" y1="${y(lim)}" y2="${y(lim)}" class="limit"/>`+text(W-P.r+6,y(lim)+4,'Limit '+lim,'class="over"');
+const goalLine = (y,goal,P,W) => goal?`<line x1="${P.l}" x2="${W-P.r}" y1="${y(goal)}" y2="${y(goal)}" class="goal"/>`+text(W-P.r+6,y(goal)+4,'Goal '+goal):'';
 const bar = (x,y,w,base,fill) => { const h=Math.max(1,base-y), r=Math.min(4,w/2,h); return `<path d="M${x},${base}V${y+r}q0,${-r} ${r},${-r}h${w-2*r}q${r},0 ${r},${r}V${base}z" fill="${fill}"/>`; };
 
-function drawSessions(typed, lim) {
+function drawSessions(typed, goal) {
   const v=typed.slice(-30), P={l:28,r:60,t:20,b:26};
   chart('bar-chart','Strain of the last '+v.length+' sessions',W=>{
     const H=230; if(!v.length) return [60,text(W/2,34,'No sessions yet','text-anchor="middle"')];
-    const top=Math.max(15,Math.ceil(Math.max(...v.map(s=>s.strain),lim)/5)*5), [y,grid]=yAxis(top,P,W,H);
+    const top=Math.max(15,Math.ceil(Math.max(...v.map(s=>s.strain))/5)*5), [y,grid]=yAxis(top,P,W,H);
     const step=(W-P.l-P.r)/v.length, w=Math.min(26,step-2), every=Math.ceil(48/step);
     let g=grid;
     v.forEach((s,i)=>{
-      const x=P.l+step*i+(step-w)/2, mid=x+w/2, over=s.strain>lim;
+      const x=P.l+step*i+(step-w)/2, mid=x+w/2, hard=s.strain>=goals.hard_from;
       g+=bar(x,y(s.strain),w,y(0),TYPE_FILL[s.type]||'var(--border-md)');
-      if(over&&step>=27) g+=text(mid,y(s.strain)-5,one(s.strain),'text-anchor="middle" class="over"');
+      if(hard&&step>=27) g+=text(mid,y(s.strain)-5,one(s.strain),'text-anchor="middle" class="strong"');
       if((v.length-1-i)%every===0) g+=text(mid,H-8,noon(s.date).toLocaleDateString('en-US',{month:'numeric',day:'numeric'}),'text-anchor="middle"');
     });
-    g+=limitLine(y,lim,P,W);
-    v.forEach((s,i)=>{g+=`<rect x="${P.l+step*i}" y="${P.t}" width="${step}" height="${H-P.t-P.b}" fill="transparent" data-tip="<strong>${longDate(s.date)}</strong><br>${s.type?cap(s.type):'Untagged'} · strain ${one(s.strain)}${s.duration?' · '+s.duration+' min':''}${s.strain>lim?'<br>Over your limit of '+lim:''}"/>`;});
+    g+=goalLine(y,goal,P,W);
+    v.forEach((s,i)=>{g+=`<rect x="${P.l+step*i}" y="${P.t}" width="${step}" height="${H-P.t-P.b}" fill="transparent" data-tip="<strong>${longDate(s.date)}</strong><br>${s.type?cap(s.type):'Untagged'} · strain ${one(s.strain)}${s.duration?' · '+s.duration+' min':''}"/>`;});
     return [H,g];
   });
 }
 
 // Every session as a dot, with the average of the 30 days up to each date.
-function drawTrend(typed, lim) {
+function drawTrend(typed, goal) {
   const P={l:28,r:60,t:14,b:26};
   chart('line-chart','Strain over time with a 30-day average',W=>{
     const H=250; if(!typed.length) return [60,text(W/2,34,'No sessions yet','text-anchor="middle"')];
@@ -459,10 +454,10 @@ function drawTrend(typed, lim) {
     typed.forEach(s=>{g+=`<circle cx="${x(s.date)}" cy="${y(s.strain)}" r="3" fill="${TYPE_FILL[s.type]||'var(--border-md)'}" opacity="0.5"/>`;});
     const avgAt=ds=>{const from=addDays(ds,-29);return mean(typed.filter(s=>s.date<=ds&&s.date>=from).map(s=>s.strain));};
     const pts=[...new Set(typed.map(s=>s.date))].map(ds=>[ds,avgAt(ds)]), end=pts[pts.length-1];
-    g+=`<line x1="${P.l}" x2="${W-P.r}" y1="${y(lim)}" y2="${y(lim)}" class="limit"/>`;
+    if(goal) g+=`<line x1="${P.l}" x2="${W-P.r}" y1="${y(goal)}" y2="${y(goal)}" class="goal"/>`;
     g+=`<path d="M${pts.map(p=>x(p[0]).toFixed(1)+','+y(p[1]).toFixed(1)).join('L')}" class="avgline"/><circle cx="${x(end[0])}" cy="${y(end[1])}" r="5" class="avgdot"/>`;
-    const ly=y(lim), ey=y(end[1]), push=Math.abs(ly-ey)<16?(ey>=ly?ly+16:ly-16):ey;
-    g+=text(W-P.r+6,ly+4,'Limit '+lim,'class="over"')+text(W-P.r+6,push+4,'Avg '+one(end[1]),'class="strong"');
+    const ly=goal?y(goal):-99, ey=y(end[1]), push=Math.abs(ly-ey)<16?(ey>=ly?ly+16:ly-16):ey;
+    g+=(goal?text(W-P.r+6,ly+4,'Goal '+goal):'')+text(W-P.r+6,push+4,'Avg '+one(end[1]),'class="strong"');
     pts.forEach(([ds,m],i)=>{
       const l=i?(x(pts[i-1][0])+x(ds))/2:P.l, r=i<pts.length-1?(x(ds)+x(pts[i+1][0]))/2:W-P.r;
       const day=typed.filter(s=>s.date===ds).map(s=>(s.type?cap(s.type):'Untagged')+' '+one(s.strain)).join(', ');
@@ -472,40 +467,44 @@ function drawTrend(typed, lim) {
   });
 }
 
-function renderDash(forcedThr) {
-  const thr=forcedThr||limitIn();
+function renderDash() {
+  const G=goalNow(), goal=G[activeType];
   const typed=sessions
-    .filter(s=>s.type!=='skip'&&(activeType==='all'||s.type===activeType))
+    .filter(s=>s.type!=='skip'&&(activeType==='all'?s.type!=='lesson':s.type===activeType))
     .sort((a,b)=>(a.start||a.date)<(b.start||b.date)?-1:1);
   const today=ymd(new Date()), from=n=>addDays(today,-n);
   const last=typed.filter(s=>s.date>from(30)), before=typed.filter(s=>s.date>from(60)&&s.date<=from(30));
   const m=mean(typed.map(s=>s.strain)), m1=mean(last.map(s=>s.strain)), m0=mean(before.map(s=>s.strain));
   const peak=typed.reduce((p,s)=>!p||s.strain>p.strain?s:p,null);
   const set=(id,t)=>{document.getElementById(id).textContent=t;};
-  const kind=activeType==='all'?'strain':activeType+' strain';
+  const kind=activeType==='all'?'strain':(activeType==='lesson'?'lesson':activeType)+' strain';
   const diff=m1!=null&&m0!=null?m1-m0:null;
   set('s-lede', m1==null?'No sessions in the last 30 days.':
-    'Your average '+kind+' over the last 30 days is '+one(m1)+(diff==null?'.':Math.abs(diff)<0.25?', about the same as the 30 days before ('+one(m0)+').':', '+(diff<0?'down':'up')+' from '+one(m0)+' the 30 days before.'));
+    'Your average '+kind+' over the last 30 days is '+one(m1)+(diff==null?'.':Math.abs(diff)<0.25?', about the same as the 30 days before ('+one(m0)+').':', '+(diff<0?'down':'up')+' from '+one(m0)+' the 30 days before.')+
+    (goal?(+one(m1)>=goal?' That meets your goal of '+goal+' by '+shortDate(G.by)+'.':' Your goal is '+goal+' by '+shortDate(G.by)+', '+(goal-one(m1)).toFixed(1)+' more.'):''));
   set('s-mtd',one(m1)); set('s-mtd-count',plural(last.length,'session'));
-  set('s-avg',one(m)); set('s-count',plural(typed.length,'session'));
+  set('s-avg',one(m)); set('s-count',plural(typed.length,'session')+(activeType==='all'?', lessons left out':''));
   set('s-peak',peak?one(peak.strain):'—'); set('s-peak-sub',peak?shortDate(peak.date):'');
-  set('s-flags',typed.filter(s=>s.strain>thr).length);
-  set('s-flags-sub','above '+thr+', '+last.filter(s=>s.strain>thr).length+' in the last 30 days');
+  const hard=counted().filter(s=>s.date>from(7)&&s.strain>=goals.hard_from).length;
+  set('s-flags',hard+(G.hard_per_week?' of '+G.hard_per_week:''));
+  set('s-flags-sub',goals.hard_from+' strain or more, lessons left out');
   set('bar-title','Strain in your last '+plural(Math.min(30,typed.length),'session'));
-  drawSessions(typed,thr); drawTrend(typed,thr);
+  drawSessions(typed,goal); drawTrend(typed,goal);
+  document.querySelectorAll('.goal-key').forEach(e=>e.classList.toggle('hidden',!goal));
+  document.querySelectorAll('.lesson-key').forEach(e=>e.classList.toggle('hidden',activeType!=='lesson'));
   const list=document.getElementById('session-list');
-  const recent=[...typed].reverse().slice(0,20);
+  const recent=(activeType==='all'?sessions.filter(s=>s.type!=='skip').sort((a,b)=>(a.start||a.date)<(b.start||b.date)?-1:1):[...typed]).reverse().slice(0,20);
   if(!recent.length){
     list.innerHTML='<div style="font-size:13px;color:var(--text-secondary);padding:20px 0;text-align:center;">No sessions yet.</div>';
   } else {
     const SRC={'whoop-api':'WHOOP','whoop-csv':'CSV file'};
     list.innerHTML='<div class="session-grid session-header"><span>Date</span><span>Strain</span><span class="min">Minutes</span><span>Type</span><span class="src">Source</span><span></span></div>'+
     recent.map(s=>{
-      const flagged=s.strain>thr, dateStr=noon(s.date).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',...(s.date<from(330)?{year:'numeric'}:{})});
+      const dateStr=noon(s.date).toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',...(s.date<from(330)?{year:'numeric'}:{})});
       const typeLabel=s.type?'<i class="dot" style="background:'+TYPE_FILL[s.type]+'"></i>'+cap(s.type):'<span style="color:var(--amber)">Untagged</span>';
       return '<div class="session-grid session-row">'+
-        '<span>'+dateStr+(s.strain<LOW_STRAIN&&!checkedIds.has(s.id)?'<span class="check">Check'+(s.avgHr?' · avg HR '+s.avgHr:'')+(s.pctRecorded!=null?' · '+Math.round(s.pctRecorded*100)+'% recorded':'')+'</span>':'')+'</span>'+
-        '<span class="mono" style="font-weight:600;'+(flagged?'color:var(--red);':'')+'">'+s.strain.toFixed(1)+(flagged?' <span class="overtag">over</span>':'')+'</span>'+
+        '<span>'+dateStr+(s.strain<LOW_STRAIN&&s.type!=='lesson'&&!checkedIds.has(s.id)?'<span class="check">Check'+(s.avgHr?' · avg HR '+s.avgHr:'')+(s.pctRecorded!=null?' · '+Math.round(s.pctRecorded*100)+'% recorded':'')+'</span>':'')+'</span>'+
+        '<span class="mono" style="font-weight:600;">'+s.strain.toFixed(1)+'</span>'+
         '<span class="mono text-secondary min">'+(s.duration||'—')+'</span>'+
         '<span>'+typeLabel+'</span>'+
         '<span class="text-secondary src">'+(SRC[s.source]||'By hand')+'</span>'+
@@ -513,7 +512,7 @@ function renderDash(forcedThr) {
         '</div>';
     }).join('');
   }
-  const untagged=sessions.filter(s=>s.type!=='singles'&&s.type!=='doubles'&&s.type!=='skip');
+  const untagged=sessions.filter(s=>!isTagged(s)&&s.type!=='skip');
   const notice=document.getElementById('untagged-notice');
   if(untagged.length){
     notice.classList.remove('hidden');
@@ -531,7 +530,7 @@ function renderSkipped() {
 
 function renderTagQueue() {
   renderSkipped();
-  const queue=sessions.filter(s=>s.type!=='singles'&&s.type!=='doubles'&&s.type!=='skip');
+  const queue=sessions.filter(s=>!isTagged(s)&&s.type!=='skip');
   const el=document.getElementById('tag-queue');
   const desc=document.getElementById('tag-queue-desc');
   if(!queue.length){
@@ -644,41 +643,12 @@ function handleCSV(input){
 let _resize; window.addEventListener('resize',()=>{clearTimeout(_resize);_resize=setTimeout(()=>{renderDash();if(!document.getElementById('tab-analytics').classList.contains('hidden')) renderAnalytics();},120);});
 
 const WORKER_URL = 'https://tennis-tag-proxy.bjk1968.workers.dev/';
-let _thresholds = { all: 10, singles: 11, doubles: 9.5 };
-
-async function loadThresholdsFromServer() {
-  try {
-    const resp = await fetch(WORKER_URL + 'settings', { cache: 'no-store' });
-    if (resp.ok) {
-      const data = await resp.json();
-      if (data.all !== undefined) _thresholds.all = data.all;
-      if (data.singles !== undefined) _thresholds.singles = data.singles;
-      if (data.doubles !== undefined) _thresholds.doubles = data.doubles;
-    }
-  } catch(e) {}
-  const el = document.getElementById('threshold-inp');
-  if (el) el.value = _thresholds[activeType] || 15;
-  renderDash();
+// What the 30-day average should reach, by date. The stage in force is the first one whose date has not passed.
+let goals = { hard_from: 11, stages: [] };
+async function loadGoals() {
+  try { const r = await fetch('goals.json?t='+Date.now(), { cache: 'no-store' }); if (r.ok) { goals = await r.json(); renderDash(); } } catch(e) {}
 }
-
-function saveThreshold() {
-  const val = parseFloat(document.getElementById('threshold-inp').value) || 15;
-  _thresholds[activeType] = val;
-  try { localStorage.setItem('bk-threshold-' + activeType, val); } catch(e) {}
-  fetch(WORKER_URL + 'settings', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify(_thresholds)
-  }).catch(e => console.warn('Could not save threshold:', e));
-}
-
-function loadThreshold() {
-  const val = _thresholds[activeType] ||
-    parseFloat(localStorage.getItem('bk-threshold-' + activeType)) || 15;
-  const el = document.getElementById('threshold-inp');
-  if (el) el.value = val;
-  return val;
-}
+const goalNow = () => goals.stages.find(g=>g.by>=ymd(new Date())) || goals.stages[goals.stages.length-1] || {};
 
 let _recoveryFilter = 'both';
 function setRecoveryFilter(type) {
@@ -691,24 +661,24 @@ const LEGEND = '<div class="legend"><div class="legend-item"><span class="legend
 
 function renderAnalytics() {
   const container=document.getElementById('analytics-content'); if(!container) return;
-  const all=counted().sort((a,b)=>a.date<b.date?-1:1);
+  const all=counted().sort((a,b)=>a.date<b.date?-1:1), played=sessions.filter(isTagged).sort((a,b)=>a.date<b.date?-1:1);
   if(!all.length){container.innerHTML='<div class="an-card full">No tagged sessions yet.</div>';return;}
-  const S=all.filter(s=>s.type==='singles'), D=all.filter(s=>s.type==='doubles');
+  const S=all.filter(s=>s.type==='singles'), D=all.filter(s=>s.type==='doubles'), L=played.filter(s=>s.type==='lesson');
   const avgOf=(a,k='strain')=>mean(a.filter(s=>s[k]).map(s=>s[k]));
-  const today=ymd(new Date()), days=[...new Set(all.map(s=>s.date))].sort(), played=new Set(days);
+  const today=ymd(new Date()), days=[...new Set(played.map(s=>s.date))].sort(), onDay=new Set(days);
 
   // A streak still counts today when yesterday was played and today has no session yet.
-  let current=0; for(let d=played.has(today)?today:addDays(today,-1);played.has(d);d=addDays(d,-1)) current++;
+  let current=0; for(let d=onDay.has(today)?today:addDays(today,-1);onDay.has(d);d=addDays(d,-1)) current++;
   let longest=0, run=0; days.forEach((d,i)=>{run=i&&daysBetween(days[i-1],d)===1?run+1:1; longest=Math.max(longest,run);});
-  const totalDays=daysBetween(all[0].date,today)+(played.has(today)?1:0)||1, rest=totalDays-days.length;
+  const totalDays=daysBetween(played[0].date,today)+(onDay.has(today)?1:0)||1, rest=totalDays-days.length;
   const weekOf=ds=>addDays(ds,-noon(ds).getDay()), perWeek={};
-  all.forEach(s=>{const w=weekOf(s.date);perWeek[w]=(perWeek[w]||0)+1;});
+  played.forEach(s=>{const w=weekOf(s.date);perWeek[w]=(perWeek[w]||0)+1;});
   const best=Object.entries(perWeek).sort((a,b)=>b[1]-a[1])[0];
 
   const gap=avgOf(S)!=null&&avgOf(D)!=null?avgOf(S)-avgOf(D):null, dg=avgOf(S,'duration')&&avgOf(D,'duration')?Math.round(avgOf(D,'duration')-avgOf(S,'duration')):null;
   const gapText=gap==null?'':(Math.abs(gap)<0.05?'Singles and doubles average the same strain':(gap>0?'Singles':'Doubles')+' average '+Math.abs(gap).toFixed(1)+' more strain')+
     (dg?', and '+(dg>0?'doubles':'singles')+' run '+Math.abs(dg)+' minutes longer.':'.');
-  const row=(l,a,b)=>`<tr><th scope="row">${l}</th><td>${a}</td><td>${b}</td></tr>`;
+  const row=(l,f)=>`<tr><th scope="row">${l}</th>${[S,D,L].map(a=>`<td>${a.length?f(a):'—'}</td>`).join('')}</tr>`;
   const stat=(l,v,s)=>`<div class="an-stat"><div class="an-stat-label">${l}</div><div class="an-stat-val">${v}</div><div class="an-stat-sub">${s}</div></div>`;
 
   container.innerHTML=`
@@ -717,18 +687,18 @@ function renderAnalytics() {
       <div class="chart-wrap" id="month-chart"></div>${LEGEND}</div>
     </div>
     <div class="an-card">
-      <h2 class="an-title">Singles vs doubles</h2>
+      <h2 class="an-title">Singles, doubles and lessons</h2>
       <p class="an-lede">${gapText}</p>
-      <table class="comp"><thead><tr><td></td><th scope="col"><i class="dot" style="background:var(--teal)"></i>Singles</th><th scope="col"><i class="dot" style="background:var(--gold)"></i>Doubles</th></tr></thead><tbody>
-      ${row('Average strain',one(avgOf(S)),one(avgOf(D)))}
-      ${row('Highest strain',S.length?one(Math.max(...S.map(s=>s.strain))):'—',D.length?one(Math.max(...D.map(s=>s.strain))):'—')}
-      ${row('Average minutes',Math.round(avgOf(S,'duration'))||'—',Math.round(avgOf(D,'duration'))||'—')}
-      ${row('Sessions',S.length,D.length)}</tbody></table>
+      <table class="comp"><thead><tr><td></td><th scope="col"><i class="dot" style="background:var(--teal)"></i>Singles</th><th scope="col"><i class="dot" style="background:var(--gold)"></i>Doubles</th><th scope="col"><i class="dot" style="background:var(--lesson)"></i>Lessons</th></tr></thead><tbody>
+      ${row('Average strain',a=>one(avgOf(a)))}
+      ${row('Highest strain',a=>one(Math.max(...a.map(s=>s.strain))))}
+      ${row('Average minutes',a=>Math.round(avgOf(a,'duration'))||'—')}
+      ${row('Sessions',a=>a.length)}</tbody></table>
     </div>
     <div class="an-card">
       <h2 class="an-title">Sessions per week</h2>
-      <p class="an-lede">You average ${(all.length/(totalDays/7)).toFixed(1)} sessions a week. Your busiest was the week of ${shortDate(best[0])}, with ${best[1]}.</p>
-      <div class="chart-wrap" id="freq-chart"></div>${LEGEND}<div class="legend-item">Each bar is a week, starting Sunday</div></div>
+      <p class="an-lede">You average ${(played.length/(totalDays/7)).toFixed(1)} sessions a week. Your busiest was the week of ${shortDate(best[0])}, with ${best[1]}.</p>
+      <div class="chart-wrap" id="freq-chart"></div>${LEGEND}<div class="legend-item"><span class="legend-box" style="background:var(--lesson)"></span>Lessons</div><div class="legend-item">Each bar is a week, starting Sunday</div></div>
     </div>
     <div class="an-card full">
       <h2 class="an-title">Days played and rest days</h2>
@@ -737,7 +707,7 @@ function renderAnalytics() {
         ${stat('Longest streak',longest,'days in a row')}
         ${stat('Rest days',Math.round(rest/totalDays*100)+'%',rest+' of '+totalDays+' days')}
       </div>
-      <div class="chart-wrap" id="cal-chart"></div>${LEGEND}<div class="legend-item"><span class="legend-box" style="background:linear-gradient(135deg,var(--teal) 50%,var(--gold) 50%)"></span>Both</div><div class="legend-item"><span class="legend-box restbox"></span>Rest day</div></div>
+      <div class="chart-wrap" id="cal-chart"></div>${LEGEND}<div class="legend-item"><span class="legend-box" style="background:var(--lesson)"></span>Lessons</div><div class="legend-item"><span class="legend-box" style="background:linear-gradient(135deg,var(--teal) 50%,var(--gold) 50%)"></span>Two kinds in a day</div><div class="legend-item"><span class="legend-box restbox"></span>Rest day</div></div>
     </div>
     <div class="an-card full">
       <h2 class="an-title">Strain by recovery that morning</h2>
@@ -746,7 +716,7 @@ function renderAnalytics() {
       <div class="chart-wrap" id="recovery-chart"></div>${LEGEND}<div class="legend-item"><span class="legend-line" style="background:var(--heading);height:3px"></span>Average for that recovery zone</div></div>
     </div>`;
 
-  drawMonths(all); drawWeeks(all,weekOf(today)); drawCalendar(all,today); drawRecovery();
+  drawMonths(all); drawWeeks(played,weekOf(today)); drawCalendar(played,today); drawRecovery();
 }
 
 function drawMonths(all) {
@@ -769,17 +739,17 @@ function drawMonths(all) {
 }
 
 function drawWeeks(all, thisWeek) {
-  const N=13, weeks=[...Array(N)].map((_,i)=>{const a=addDays(thisWeek,-7*(N-1-i)),b=addDays(a,6),v=all.filter(s=>s.date>=a&&s.date<=b);return {a,b,s:v.filter(s=>s.type==='singles').length,d:v.filter(s=>s.type==='doubles').length};});
+  const N=13, weeks=[...Array(N)].map((_,i)=>{const a=addDays(thisWeek,-7*(N-1-i)),b=addDays(a,6),v=all.filter(s=>s.date>=a&&s.date<=b);return {a,b,s:v.filter(s=>s.type==='singles').length,d:v.filter(s=>s.type==='doubles').length,l:v.filter(s=>s.type==='lesson').length};});
   chart('freq-chart','Sessions per week for the last 13 weeks',W=>{
-    const H=170, T=20, B=H-26, top=Math.max(1,...weeks.map(w=>w.s+w.d)), u=(B-T)/top, step=(W-12)/N, w=Math.min(30,step-6), every=Math.ceil(44/step);
+    const H=170, T=20, B=H-26, top=Math.max(1,...weeks.map(w=>w.s+w.d+w.l)), u=(B-T)/top, step=(W-12)/N, w=Math.min(30,step-6), every=Math.ceil(44/step);
     let g=`<line x1="0" x2="${W}" y1="${B}" y2="${B}" class="grid"/>`;
     weeks.forEach((k,i)=>{
-      const c=6+step*(i+0.5), n=k.s+k.d, x=c-w/2, split=k.s&&k.d?2:0;
-      if(k.d) g+=k.s?`<rect x="${x}" y="${B-k.d*u}" width="${w}" height="${k.d*u}" fill="var(--gold)"/>`:bar(x,B-k.d*u,w,B,'var(--gold)');
-      if(k.s) g+=bar(x,B-n*u,w,B-k.d*u-split,'var(--teal)');
+      const c=6+step*(i+0.5), n=k.s+k.d+k.l, x=c-w/2, parts=[['lesson',k.l],['doubles',k.d],['singles',k.s]].filter(p=>p[1]);
+      let at=B;
+      parts.forEach(([t,m],j)=>{const lo=at-(j?2:0), hi=at-m*u; g+=j===parts.length-1?bar(x,hi,w,lo,TYPE_FILL[t]):`<rect x="${x}" y="${hi}" width="${w}" height="${lo-hi}" fill="${TYPE_FILL[t]}"/>`; at=hi;});
       g+=text(c,B-n*u-6,n,'text-anchor="middle" class="strong"');
       if((N-1-i)%every===0) g+=text(c,H-8,noon(k.a).toLocaleDateString('en-US',{month:'numeric',day:'numeric'}),'text-anchor="middle"');
-      g+=`<rect x="${c-step/2}" y="0" width="${step}" height="${H}" fill="transparent" data-tip="<strong>${i===N-1?'This week so far':shortDate(k.a)+' to '+shortDate(k.b)}</strong><br>${plural(n,'session')}: ${k.s} singles, ${k.d} doubles"/>`;
+      g+=`<rect x="${c-step/2}" y="0" width="${step}" height="${H}" fill="transparent" data-tip="<strong>${i===N-1?'This week so far':shortDate(k.a)+' to '+shortDate(k.b)}</strong><br>${plural(n,'session')}: ${k.s} singles, ${k.d} doubles, ${plural(k.l,'lesson')}"/>`;
     });
     return [H,g];
   });
@@ -791,7 +761,7 @@ function drawCalendar(all, today) {
   chart('cal-chart','Calendar of days played',W=>{
     const L=34, T=20, cell=Math.max(17,Math.min(21,(W-L)/53)), n=Math.min(53,Math.floor((W-L)/cell)), sz=cell-3;
     const start=addDays(today,-noon(today).getDay()-7*(n-1)), first=all[0].date;
-    let g='<defs><linearGradient id="both" x1="0" y1="0" x2="1" y2="1"><stop offset="50%" stop-color="var(--teal)"/><stop offset="50%" stop-color="var(--gold)"/></linearGradient></defs>', last=-99;
+    let g='<defs>'+[['singles','doubles'],['lesson','doubles'],['lesson','singles']].map(([a,b])=>`<linearGradient id="${a}-${b}" x1="0" y1="0" x2="1" y2="1"><stop offset="50%" stop-color="${TYPE_FILL[a]}"/><stop offset="50%" stop-color="${TYPE_FILL[b]}"/></linearGradient>`).join('')+'</defs>', last=-99;
     ['Mon','Wed','Fri'].forEach((d,i)=>{g+=text(0,T+cell*(1+2*i)+sz/2+4,d);});
     for(let w=0;w<n;w++) for(let r=0;r<7;r++){
       const ds=addDays(start,w*7+r), x=L+w*cell, y=T+r*cell;
@@ -801,7 +771,7 @@ function drawCalendar(all, today) {
       }
       if(ds>today||ds<first) continue;
       const v=by[ds]||[], kinds=new Set(v.map(s=>s.type));
-      const fill=!v.length?'var(--bg-secondary)':kinds.size>1?'url(#both)':TYPE_FILL[v[0].type];
+      const fill=!v.length?'var(--bg-secondary)':kinds.size>1?'url(#'+['lesson','singles','doubles'].filter(t=>kinds.has(t)).slice(0,2).join('-')+')':TYPE_FILL[v[0].type];
       g+=`<rect x="${x}" y="${y}" width="${sz}" height="${sz}" rx="3" fill="${fill}" class="${v.length?'':'rest'}${ds===today?' today':''}" data-tip="<strong>${longDate(ds)}</strong><br>${v.length?v.map(s=>cap(s.type)+' · strain '+one(s.strain)).join('<br>'):ds===today?'Nothing yet today':'Rest day'}"/>`;
     }
     return [T+7*cell,g];
@@ -835,11 +805,10 @@ function drawRecovery() {
 
 // Boot
 load();
-loadThreshold();
 updateStatus();
 renderDash();
 fetchDataJson();
-loadThresholdsFromServer();
+loadGoals();
 </script>
 </body>
 </html>

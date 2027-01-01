@@ -1,0 +1,7 @@
+{
+ "hard_from": 11,
+ "stages": [
+  { "by": "2027-03-31", "all": 9.5, "singles": 11, "doubles": 9, "hard_per_week": 2 },
+  { "by": "2027-06-27", "all": 10.5, "singles": 12, "doubles": 10, "hard_per_week": 3 }
+ ]
+}
