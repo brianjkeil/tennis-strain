@@ -216,7 +216,11 @@ jobs:
 
             const sessions = allWorkouts.map(w => {
               const d = new Date(w.start || w.created_at);
-              const dateStr = d.toISOString().split('T')[0];
+              // Use the day where the session was played, so evening sessions don't land on the next UTC day.
+              const off = /^([+-])(\d\d):(\d\d)$/.exec(w.timezone_offset || '');
+              const offMs = off ? (off[1] === '-' ? -1 : 1) * (Number(off[2]) * 60 + Number(off[3])) * 60000 : 0;
+              const dateStr = new Date(d.getTime() + offMs).toISOString().split('T')[0];
+              const score = w.score || {};
               const strain = w.score && w.score.strain ? Math.round(w.score.strain * 10) / 10 : 0;
               let duration = null;
               if (w.end && w.start) {
@@ -226,9 +230,14 @@ jobs:
               return {
                 id: 'whoop-api-' + (w.id || w.workout_id),
                 date: dateStr,
+                start: w.start || null,
                 strain,
                 type: null,
                 duration,
+                // How well WHOOP captured the session, to check low strain scores.
+                avgHr: score.average_heart_rate ?? null,
+                maxHr: score.max_heart_rate ?? null,
+                pctRecorded: score.percent_recorded ?? null,
                 recovery,
                 source: 'whoop-api'
               };
@@ -247,6 +256,19 @@ jobs:
               console.log('Found tags.json with ' + Object.keys(tags).length + ' tags.');
             } catch(e) { console.log('No tags.json found.'); }
 
+            // Singles/doubles worked out from the calendar (scripts/autotag.py). Only fills sessions with no tag.
+            let autoTags = {};
+            try { autoTags = JSON.parse(fs.readFileSync('auto-tags.json', 'utf8')); }
+            catch(e) { console.log('No auto-tags.json found.'); }
+
+            // Sessions skipped for good: kept in data.json as type "skip" so a sync can't bring them back.
+            let skipped = [];
+            try { skipped = JSON.parse(fs.readFileSync('skipped.json', 'utf8')); }
+            catch(e) { console.log('No skipped.json found.'); }
+            const skipSet = new Set(skipped);
+            // A newer tag changes the list: "skip" adds a session, singles or doubles brings it back.
+            Object.entries(tags).forEach(([id, type]) => { if (type === 'skip') skipSet.add(id); else skipSet.delete(id); });
+
             const existingMap = new Map((existingData.sessions || []).map(s => [s.id, s]));
             let added = 0, preserved = 0, updated = 0;
             sessions.forEach(s => {
@@ -257,6 +279,11 @@ jobs:
                 // Only 'type' (user-assigned tag) is preserved from existing data.
                 const refreshed = {
                   ...existing,
+                  date: s.date,
+                  start: s.start,
+                  avgHr: s.avgHr,
+                  maxHr: s.maxHr,
+                  pctRecorded: s.pctRecorded,
                   strain: s.strain,
                   duration: s.duration,
                   recovery: s.recovery !== null && s.recovery !== undefined ? s.recovery : existing.recovery
@@ -276,10 +303,13 @@ jobs:
             });
 
             const merged = Array.from(existingMap.values()).map(s => {
-              if (tags[s.id]) return { ...s, type: tags[s.id] };
+              if (tags[s.id]) return { ...s, type: tags[s.id], tagSource: 'you' };
+              if (skipSet.has(s.id)) return { ...s, type: 'skip', tagSource: 'you' };
+              if (autoTags[s.id] && (!s.type || s.tagSource === 'calendar')) return { ...s, type: autoTags[s.id], tagSource: 'calendar' };
               return s;
-            }).sort((a, b) => new Date(a.date) - new Date(b.date));
+            }).sort((a, b) => new Date(a.start || a.date) - new Date(b.start || b.date));
 
+            fs.writeFileSync('skipped.json', JSON.stringify([...skipSet].sort(), null, 1) + '\n');
             fs.writeFileSync('data.json', JSON.stringify({
               sessions: merged,
               lastSync: new Date().toISOString(),
@@ -300,6 +330,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data.json tags.json whoop_token.txt 2>/dev/null || true
+          git add data.json tags.json skipped.json whoop_token.txt 2>/dev/null || true
           git diff --staged --quiet || git commit -m "chore: sync WHOOP tennis data $(date -u '+%Y-%m-%d')"
           git push
