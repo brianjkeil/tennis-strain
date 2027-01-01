@@ -1944,19 +1944,6 @@
       "pctRecorded": 1
     },
     {
-      "id": "whoop-api-35be1abf-3109-4ef1-9628-d9047e365c91",
-      "date": "2026-07-09",
-      "strain": 6.2,
-      "type": "doubles",
-      "duration": 19,
-      "recovery": 89,
-      "source": "whoop-api",
-      "start": "2026-07-09T13:42:00.140Z",
-      "avgHr": 109,
-      "maxHr": 131,
-      "pctRecorded": 1
-    },
-    {
       "id": "whoop-api-157efb76-1c20-45cd-97ba-2eb9d8d28787",
       "date": "2026-07-10",
       "strain": 10.6,
@@ -2220,14 +2207,15 @@
       "id": "whoop-api-a289f5c7-52eb-4c8f-b7ff-baa6ed55763d",
       "date": "2026-08-07",
       "strain": 5.6,
-      "type": "doubles",
+      "type": "skip",
       "duration": 62,
       "recovery": 64,
       "source": "whoop-api",
       "start": "2026-08-07T11:50:00.000Z",
       "avgHr": 84,
       "maxHr": 112,
-      "pctRecorded": 1
+      "pctRecorded": 1,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-b21badef-5ebf-4c74-80d9-16025844a766",
@@ -2598,14 +2586,15 @@
       "id": "whoop-api-e74dd063-c27b-40aa-ad21-152a5d0599ba",
       "date": "2026-09-04",
       "strain": 5.1,
-      "type": "doubles",
+      "type": "skip",
       "duration": 60,
       "recovery": 63,
       "source": "whoop-api",
       "start": "2026-09-04T14:30:00.000Z",
       "avgHr": 80,
       "maxHr": 121,
-      "pctRecorded": 0.9999472
+      "pctRecorded": 0.9999472,
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-9f80c4e2-3dc5-45dc-b9e6-67a92a534c17",
@@ -3228,16 +3217,6 @@
       "tagSource": "you"
     },
     {
-      "id": "whoop-api-5f7310ca-57d9-48e3-a736-76b11b1c359a",
-      "date": "2026-11-12",
-      "strain": 4.7,
-      "type": "doubles",
-      "duration": 15,
-      "recovery": 93,
-      "source": "whoop-api",
-      "tagSource": "you"
-    },
-    {
       "id": "whoop-api-3466d178-2a63-4e7e-bb17-43a7674fb781",
       "date": "2026-11-12",
       "strain": 9.5,
@@ -3408,7 +3387,7 @@
       "id": "whoop-api-ef15e199-2415-405d-bbbd-9b610df6abe7",
       "date": "2026-11-23",
       "strain": 7,
-      "type": "doubles",
+      "type": "skip",
       "duration": 92,
       "recovery": 40,
       "source": "whoop-api",
@@ -3416,17 +3395,7 @@
       "avgHr": 87,
       "maxHr": 124,
       "pctRecorded": 1,
-      "tagSource": "calendar"
-    },
-    {
-      "id": "whoop-api-53a04d79-f6a6-4542-b7f3-eaaf5d7fc592",
-      "date": "2026-11-24",
-      "strain": 4.9,
-      "type": "singles",
-      "duration": 17,
-      "recovery": 77,
-      "source": "whoop-api",
-      "tagSource": "calendar"
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-b48b8603-0e9c-455c-a23f-f9005ab10bdd",
@@ -3558,7 +3527,7 @@
       "id": "whoop-api-c0f7a0bf-86a0-4997-b862-4c723b8b4196",
       "date": "2026-12-06",
       "strain": 5.1,
-      "type": "singles",
+      "type": "skip",
       "duration": 77,
       "recovery": 43,
       "source": "whoop-api",
@@ -3566,7 +3535,7 @@
       "avgHr": 78,
       "maxHr": 102,
       "pctRecorded": 1,
-      "tagSource": "calendar"
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-ff5f15fa-929b-4421-87b8-6837b347c73c",
@@ -3594,16 +3563,6 @@
       "avgHr": 93,
       "maxHr": 123,
       "pctRecorded": 0.9998939,
-      "tagSource": "calendar"
-    },
-    {
-      "id": "whoop-api-b29cb669-b34b-420f-8766-a2f97e82ef93",
-      "date": "2026-12-10",
-      "strain": 4.8,
-      "type": "doubles",
-      "duration": 14,
-      "recovery": 64,
-      "source": "whoop-api",
       "tagSource": "calendar"
     },
     {
@@ -3729,16 +3688,6 @@
       "avgHr": 91,
       "maxHr": 134,
       "pctRecorded": 1
-    },
-    {
-      "id": "whoop-api-580c61a0-c847-4b88-a202-91ee6421275b",
-      "date": "2026-12-18",
-      "strain": 5,
-      "type": "doubles",
-      "duration": 20,
-      "recovery": 77,
-      "source": "whoop-api",
-      "tagSource": "calendar"
     },
     {
       "id": "whoop-api-60ef5b60-8112-4906-95ea-f14b892aeb18",
@@ -3900,11 +3849,11 @@
       "pctRecorded": 1
     }
   ],
-  "lastSync": "2027-01-01T19:23:49.374Z",
+  "lastSync": "2027-01-01T19:28:35.762Z",
   "syncStats": {
     "added": 0,
     "preserved": 292,
-    "updated": 3,
-    "total": 297
+    "updated": 0,
+    "total": 292
   }
 }
