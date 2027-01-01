@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Tag WHOOP tennis sessions as singles or doubles from Google Calendar events.
+"""Tag WHOOP tennis sessions as singles, doubles or lesson from Google Calendar events.
 
   autotag.py --calendar events.json [more.json ...] [--audit] [--rows rows.json]
 
-Reads data.json, tags.json, settings.json and auto-tags.json from the repository
+Reads data.json, tags.json, goals.json and auto-tags.json from the repository
 root. Each calendar file is a Google Calendar event list ({"events": [...]}).
 Writes auto-tags.json, which the sync workflow applies to sessions that have no
 tag yet. --decisions takes what was pressed on the dashboard ({id: "singles" |
-"doubles" | "skip"}) and puts it in tags.json and skipped.json. This repository is public, so auto-tags.json holds only session ids and
+"doubles" | "lesson" | "skip"}) and puts it in tags.json and skipped.json. This repository is public, so auto-tags.json holds only session ids and
 the tag or skip, never anything from the calendar. --rows writes the private dashboard
 file, which does include event titles, so keep that file out of the repository.
 A tag set by hand always wins.
@@ -22,16 +22,19 @@ ET = ZoneInfo("America/New_York")
 MIN_OVERLAP = timedelta(minutes=10)
 
 IGNORE = re.compile(r"^tonal|activities reservation|birthday|discussion|court report|book .*court|golf|celebration|massage|dinner|\bstay\b", re.I)
-SINGLES = re.compile(r"\bsingles\b|\blesson\b|serve practice|ball machine|pongbot|tennis plan", re.I)
+LESSON = re.compile(r"\blesson\b", re.I)
+SINGLES = re.compile(r"\bsingles\b|serve practice|ball machine|pongbot|tennis plan", re.I)
 DOUBLES = re.compile(r"\bdubs\b|\bdoubles\b|robin|clinic|circuit|live ball|live tennis|pb cup|\bmatch\b|social|tennis events?", re.I)
 PARTNERS = re.compile(r"\btennis\s+(?:w/?|with)\s+(.+)", re.I)
 
 
 def classify(title):
-    """'singles', 'doubles' or None when the title says nothing about tennis format."""
+    """'singles', 'doubles', 'lesson' or None when the title says nothing about tennis format."""
     t = (title or "").strip()
     if not t or IGNORE.search(t):
         return None
+    if LESSON.search(t):
+        return "lesson"
     if SINGLES.search(t):
         return "singles"
     if DOUBLES.search(t):
@@ -99,7 +102,7 @@ def main():
     skipped = set(read("skipped.json", []))
     current = {s["id"]: s.get("type") for s in sessions}
     for sid, d in (json.loads(Path(a.decisions).read_text()) if a.decisions else {}).items():
-        if sid not in current or d not in ("singles", "doubles", "skip"):
+        if sid not in current or d not in ("singles", "doubles", "lesson", "skip"):
             continue
         skipped.add(sid) if d == "skip" else skipped.discard(sid)
         if current[sid] != d:
@@ -107,7 +110,9 @@ def main():
     # The sync stores a start time for every session WHOOP still has. One without it was deleted in WHOOP.
     timed = any(s.get("start") for s in sessions)
     sessions = [s for s in sessions if s.get("start") or s.get("source") != "whoop-api" or not timed]
-    limits = read("settings.json", {"all": 10, "singles": 11, "doubles": 9.5})
+    goals = read("goals.json", {"hard_from": 11, "stages": []})
+    today = datetime.now(ET).date().isoformat()
+    goal = next((g for g in goals["stages"] if g["by"] >= today), goals["stages"][-1] if goals["stages"] else {})
     new, left, rows = 0, [], []
     for s in sessions:
         e, sid = match(s, events), s["id"]
@@ -126,7 +131,8 @@ def main():
                      "avg_hr": s.get("avgHr"), "max_hr": s.get("maxHr"), "pct_recorded": None if s.get("pctRecorded") is None else round(s["pctRecorded"] * 100),
                      "type": kind or "", "tagged_by": "you" if manual else "calendar" if kind else "",
                      "event": e["title"][:60] if sure and (not kind or e["kind"] == kind) else "",
-                     "limit_all": limits["all"], "limit_singles": limits["singles"], "limit_doubles": limits["doubles"]})
+                     "goal_by": goal.get("by"), "goal_all": goal.get("all"), "goal_singles": goal.get("singles"), "goal_doubles": goal.get("doubles"),
+                     "hard_from": goals["hard_from"], "hard_per_week": goal.get("hard_per_week")})
     (ROOT / "auto-tags.json").write_text(json.dumps(dict(sorted(auto.items())), indent=1) + "\n")
     (ROOT / "skipped.json").write_text(json.dumps(sorted(skipped), indent=1) + "\n")
     if a.decisions:
