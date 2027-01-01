@@ -121,7 +121,7 @@
       "id": "whoop-api-bf4f99d7-116b-43f7-8a27-f71a6f28d2a6",
       "date": "2026-01-10",
       "strain": 12.7,
-      "type": "lesson",
+      "type": "doubles",
       "duration": 56,
       "recovery": 73,
       "source": "whoop-api",
@@ -3885,7 +3885,7 @@
       "pctRecorded": 1
     }
   ],
-  "lastSync": "2027-01-01T20:47:55.751Z",
+  "lastSync": "2027-01-01T20:51:26.849Z",
   "syncStats": {
     "added": 0,
     "preserved": 292,
