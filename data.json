@@ -1606,7 +1606,7 @@
       "id": "whoop-api-372a521d-089b-485f-8cc5-fbd6380a0397",
       "date": "2026-08-14",
       "strain": 7.4,
-      "type": null,
+      "type": "doubles",
       "duration": 59,
       "recovery": 70,
       "source": "whoop-api"
@@ -1732,7 +1732,7 @@
       "id": "whoop-api-e931389f-baae-4d45-90b9-a2428c49da5e",
       "date": "2026-08-28",
       "strain": 11.5,
-      "type": null,
+      "type": "singles",
       "duration": 59,
       "recovery": 42,
       "source": "whoop-api"
@@ -2065,7 +2065,7 @@
       "id": "whoop-api-1a32696c-390a-452f-b8e4-19a2af83243f",
       "date": "2026-10-20",
       "strain": 8.6,
-      "type": null,
+      "type": "doubles",
       "duration": 85,
       "recovery": 60,
       "source": "whoop-api"
@@ -2073,9 +2073,9 @@
     {
       "id": "whoop-api-feebe344-7088-459d-9d31-102aa3f6ca11",
       "date": "2026-10-21",
-      "strain": 5.4,
+      "strain": 7.5,
       "type": null,
-      "duration": 36,
+      "duration": 107,
       "recovery": 84,
       "source": "whoop-api"
     },
@@ -2083,7 +2083,7 @@
       "id": "whoop-api-6e7cfda7-c279-452e-8d86-42915cafb3fb",
       "date": "2026-10-22",
       "strain": 7.4,
-      "type": null,
+      "type": "doubles",
       "duration": 50,
       "recovery": 42,
       "source": "whoop-api"
@@ -2092,7 +2092,7 @@
       "id": "whoop-api-65d2a8b9-b545-45eb-a82f-5a3106b5ac48",
       "date": "2026-10-22",
       "strain": 13.2,
-      "type": null,
+      "type": "doubles",
       "duration": 149,
       "recovery": 42,
       "source": "whoop-api"
@@ -2101,7 +2101,7 @@
       "id": "whoop-api-35062806-6903-4f90-aa03-5c6fde68aacd",
       "date": "2026-10-23",
       "strain": 12.4,
-      "type": null,
+      "type": "doubles",
       "duration": 118,
       "recovery": 55,
       "source": "whoop-api"
@@ -2127,9 +2127,9 @@
     {
       "id": "whoop-api-b02de964-7582-49ee-9faa-5267c58c0ae7",
       "date": "2026-10-31",
-      "strain": 5.3,
+      "strain": 6.7,
       "type": null,
-      "duration": 15,
+      "duration": 61,
       "recovery": 89,
       "source": "whoop-api"
     },
@@ -2137,7 +2137,7 @@
       "id": "whoop-api-3a223808-967f-4c36-b222-fb6f2d613944",
       "date": "2026-11-04",
       "strain": 14,
-      "type": null,
+      "type": "doubles",
       "duration": 95,
       "recovery": 58,
       "source": "whoop-api"
@@ -2155,7 +2155,7 @@
       "id": "whoop-api-04035e9f-f700-4d52-a145-3153bb1de68f",
       "date": "2026-11-05",
       "strain": 7.5,
-      "type": null,
+      "type": "singles",
       "duration": 37,
       "recovery": 49,
       "source": "whoop-api"
@@ -2164,7 +2164,7 @@
       "id": "whoop-api-cdcb6657-42e2-431c-86b3-9e0e1622c18d",
       "date": "2026-11-06",
       "strain": 11.9,
-      "type": null,
+      "type": "doubles",
       "duration": 91,
       "recovery": 60,
       "source": "whoop-api"
@@ -2182,7 +2182,7 @@
       "id": "whoop-api-84d86e9c-9c62-49cd-9e12-8bc35b6b7cee",
       "date": "2026-11-07",
       "strain": 11.1,
-      "type": null,
+      "type": "doubles",
       "duration": 92,
       "recovery": 68,
       "source": "whoop-api"
@@ -2191,7 +2191,7 @@
       "id": "whoop-api-b7bb68a9-24e0-45a0-b260-19dde0104c91",
       "date": "2026-11-08",
       "strain": 7.9,
-      "type": null,
+      "type": "singles",
       "duration": 108,
       "recovery": 72,
       "source": "whoop-api"
@@ -2200,7 +2200,7 @@
       "id": "whoop-api-1e9701f8-82c1-4c4a-8f43-cd080fc49394",
       "date": "2026-11-10",
       "strain": 11.1,
-      "type": null,
+      "type": "doubles",
       "duration": 91,
       "recovery": 49,
       "source": "whoop-api"
@@ -2209,7 +2209,7 @@
       "id": "whoop-api-724d4649-73b4-4eb2-bea4-bdc14f5cbd84",
       "date": "2026-11-10",
       "strain": 10.6,
-      "type": null,
+      "type": "singles",
       "duration": 66,
       "recovery": 49,
       "source": "whoop-api"
@@ -2217,18 +2217,18 @@
     {
       "id": "whoop-api-b7173032-dfae-4816-92b7-6bcc8ac7a7f2",
       "date": "2026-11-11",
-      "strain": 4.6,
+      "strain": 6.7,
       "type": null,
-      "duration": 15,
+      "duration": 101,
       "recovery": 53,
       "source": "whoop-api"
     },
     {
       "id": "whoop-api-c7a10f1c-8abd-4fac-931b-cbf66b470635",
       "date": "2026-11-12",
-      "strain": 9.1,
+      "strain": 10,
       "type": null,
-      "duration": 59,
+      "duration": 101,
       "recovery": 93,
       "source": "whoop-api"
     },
@@ -2245,7 +2245,7 @@
       "id": "whoop-api-3466d178-2a63-4e7e-bb17-43a7674fb781",
       "date": "2026-11-12",
       "strain": 9.5,
-      "type": null,
+      "type": "singles",
       "duration": 68,
       "recovery": 93,
       "source": "whoop-api"
@@ -2523,18 +2523,18 @@
     {
       "id": "whoop-api-d1fff8d7-247f-4c07-959d-cc69b410acd9",
       "date": "2026-12-15",
-      "strain": 6.2,
+      "strain": 7,
       "type": null,
-      "duration": 21,
+      "duration": 68,
       "recovery": 73,
       "source": "whoop-api"
     },
     {
       "id": "whoop-api-a9231296-1618-4ce9-b5cc-c4d8673cff18",
       "date": "2026-12-15",
-      "strain": 5.1,
+      "strain": 5.5,
       "type": null,
-      "duration": 27,
+      "duration": 63,
       "recovery": 73,
       "source": "whoop-api"
     },
@@ -2542,7 +2542,7 @@
       "id": "whoop-api-5b60f39a-fef2-44bf-acb8-ca906538594b",
       "date": "2026-12-16",
       "strain": 7.6,
-      "type": null,
+      "type": "doubles",
       "duration": 95,
       "recovery": 89,
       "source": "whoop-api"
@@ -2551,7 +2551,7 @@
       "id": "whoop-api-318e9518-e420-4b80-b82b-584a3d53cedc",
       "date": "2026-12-17",
       "strain": 7.8,
-      "type": null,
+      "type": "singles",
       "duration": 66,
       "recovery": 71,
       "source": "whoop-api"
@@ -2568,9 +2568,9 @@
     {
       "id": "whoop-api-60ef5b60-8112-4906-95ea-f14b892aeb18",
       "date": "2026-12-18",
-      "strain": 6.2,
+      "strain": 6.6,
       "type": null,
-      "duration": 62,
+      "duration": 91,
       "recovery": 77,
       "source": "whoop-api"
     },
@@ -2578,7 +2578,7 @@
       "id": "whoop-api-f0d5ae14-1dcd-4a70-b16e-3334301af28d",
       "date": "2026-12-19",
       "strain": 7.8,
-      "type": null,
+      "type": "singles",
       "duration": 59,
       "recovery": 76,
       "source": "whoop-api"
@@ -2587,7 +2587,7 @@
       "id": "whoop-api-378fae46-d0eb-49b1-bffc-396252bb943f",
       "date": "2026-12-19",
       "strain": 11.1,
-      "type": null,
+      "type": "doubles",
       "duration": 86,
       "recovery": 76,
       "source": "whoop-api"
@@ -2596,7 +2596,7 @@
       "id": "whoop-api-15be712b-ffa4-49ed-af8c-78d1c2ec4004",
       "date": "2026-12-21",
       "strain": 5.1,
-      "type": null,
+      "type": "singles",
       "duration": 51,
       "recovery": 59,
       "source": "whoop-api"
@@ -2604,18 +2604,18 @@
     {
       "id": "whoop-api-8f029769-b275-48e3-8445-900f6569bc23",
       "date": "2026-12-21",
-      "strain": 7.3,
+      "strain": 8,
       "type": null,
-      "duration": 64,
+      "duration": 107,
       "recovery": 59,
       "source": "whoop-api"
     },
     {
       "id": "whoop-api-4b1acdfd-f06b-411a-85ca-6f5ab440dba9",
       "date": "2026-12-22",
-      "strain": 10.1,
+      "strain": 10.5,
       "type": null,
-      "duration": 58,
+      "duration": 89,
       "recovery": 41,
       "source": "whoop-api"
     },
@@ -2623,7 +2623,7 @@
       "id": "whoop-api-aedb89b8-ef83-42af-8a63-22870e067123",
       "date": "2026-12-27",
       "strain": 10.2,
-      "type": null,
+      "type": "singles",
       "duration": 79,
       "recovery": 51,
       "source": "whoop-api"
@@ -2632,7 +2632,7 @@
       "id": "whoop-api-fbb357d7-fb92-44f5-b81f-4843632d3f11",
       "date": "2026-12-28",
       "strain": 8.7,
-      "type": null,
+      "type": "doubles",
       "duration": 102,
       "recovery": 44,
       "source": "whoop-api"
@@ -2641,7 +2641,7 @@
       "id": "whoop-api-15dc1cdd-7a71-4cc3-a73d-11b9bf2cda4b",
       "date": "2026-12-29",
       "strain": 6.5,
-      "type": null,
+      "type": "doubles",
       "duration": 86,
       "recovery": 55,
       "source": "whoop-api"
@@ -2650,7 +2650,7 @@
       "id": "whoop-api-b1c78760-30d3-41b4-be23-bcc0eb9cc144",
       "date": "2026-12-29",
       "strain": 7.8,
-      "type": null,
+      "type": "doubles",
       "duration": 80,
       "recovery": 55,
       "source": "whoop-api"
@@ -2659,7 +2659,7 @@
       "id": "whoop-api-1205c406-65a7-4558-8425-a64c5987d6cf",
       "date": "2026-12-30",
       "strain": 4.6,
-      "type": null,
+      "type": "doubles",
       "duration": 75,
       "recovery": 82,
       "source": "whoop-api"
@@ -2668,17 +2668,17 @@
       "id": "whoop-api-4ef2888a-503f-49a4-8442-78bb921777fe",
       "date": "2026-12-31",
       "strain": 12.6,
-      "type": null,
+      "type": "singles",
       "duration": 115,
       "recovery": 93,
       "source": "whoop-api"
     }
   ],
-  "lastSync": "2027-01-01T18:14:31.008Z",
+  "lastSync": "2027-01-01T18:30:43.142Z",
   "syncStats": {
     "added": 0,
-    "preserved": 294,
-    "updated": 1,
+    "preserved": 293,
+    "updated": 9,
     "total": 297
   }
 }
