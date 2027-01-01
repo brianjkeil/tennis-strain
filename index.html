@@ -344,7 +344,7 @@ async function fetchDataJson() {
       return fresh ? { ...s, type: local.type, pendingAt: local.pendingAt } : { ...s, type: s.type || local.type || null };
     });
     const remoteIds = new Set(data.sessions.map(s=>s.id));
-    sessions.filter(s=>!remoteIds.has(s.id)).forEach(s=>merged.push(s));
+    sessions.filter(s=>!remoteIds.has(s.id) && !String(s.id).startsWith('whoop-')).forEach(s=>merged.push(s));
     sessions = merged.sort((a,b)=>new Date(a.date)-new Date(b.date));
     save();
     if (data.lastSync) {
