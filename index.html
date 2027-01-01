@@ -6,41 +6,44 @@
 <title>Tennis Strain Monitor — Brian Keil</title>
 <style>
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  /* Same palette as the WHOOP dashboard and Day Ahead: navy, teal, gold, warm paper. Singles teal, doubles gold, red only for flags. */
   :root {
-    --bg: #ffffff; --bg-secondary: #f7f7f5; --bg-tertiary: #efefec;
-    --text: #1a1a1a; --text-secondary: #6b7280;
-    --border: rgba(0,0,0,0.10); --border-md: rgba(0,0,0,0.18);
+    --navy: #0f2742; --teal: #2bb3a3; --gold: #e0a32e;
+    --bg: #ffffff; --bg-secondary: #faf7f0; --bg-tertiary: #faf7f0;
+    --text: #16202c; --text-secondary: #5d6b7a;
+    --border: #e7e0d4; --border-md: #d8cfbf;
     --radius-md: 8px; --radius-lg: 12px;
-    --blue: #185FA5; --blue-light: #E6F1FB;
-    --green: #3B6D11; --green-light: #EAF3DE;
-    --red: #A32D2D; --amber: #633806;
-    --amber-bg: #FAEEDA; --amber-border: #EF9F27;
-    --font-mono: 'SF Mono','Fira Code','Consolas',monospace;
+    --blue: #0b6b5f; --blue-light: #e1f5f2;
+    --green: #85590b; --green-light: #fdf3dc;
+    --red: #c0312f; --amber: #6b4705; --ok: #16a34a;
+    --amber-bg: #fff8e6; --amber-border: #f0dca8;
+    --heading: #0f2742; --font-serif: Georgia, 'Times New Roman', serif;
+    --font-mono: inherit;
   }
   @media (prefers-color-scheme: dark) {
     :root {
-      --bg: #0d1117; --bg-secondary: #161b22; --bg-tertiary: #21262d;
-      --text: #e2e8f0; --text-secondary: #8b949e;
-      --border: rgba(255,255,255,0.08); --border-md: rgba(255,255,255,0.14);
-      --blue: #63b3ed; --blue-light: rgba(99,179,237,0.12);
-      --green: #68d391; --green-light: rgba(104,211,145,0.12);
-      --red: #fc8181; --amber: #f6ad55;
-      --amber-bg: rgba(246,173,85,0.08); --amber-border: rgba(246,173,85,0.3);
+      --bg: #17222f; --bg-secondary: #1e2b3a; --bg-tertiary: #0e1620;
+      --text: #ece7dc; --text-secondary: #a3b0be;
+      --border: #2b3a4b; --border-md: #3a4b5e;
+      --blue: #5fd0c2; --blue-light: rgba(43,179,163,0.16);
+      --green: #f0c262; --green-light: rgba(224,163,46,0.16);
+      --red: #f2827c; --amber: #f0c262;
+      --amber-bg: rgba(224,163,46,0.10); --amber-border: rgba(224,163,46,0.35);
+      --heading: #ece7dc;
     }
   }
   body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; background: var(--bg-tertiary); color: var(--text); min-height: 100vh; font-size: 14px; line-height: 1.5; }
-  .app-shell { max-width: 980px; margin: 0 auto; padding: 0 20px 60px; }
-  .header { padding: 24px 0 0; border-bottom: 1px solid var(--border); margin-bottom: 24px; }
+  .app-shell { max-width: 1240px; margin: 0 auto; padding: 0 22px 60px; }
+  .header { padding: 24px 0 0; margin-bottom: 20px; }
   .header-top { display: flex; align-items: flex-end; justify-content: space-between; padding-bottom: 12px; flex-wrap: wrap; gap: 10px; }
   .header-eyebrow { font-size: 11px; color: var(--text-secondary); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 4px; }
-  .header-title { font-size: 22px; font-weight: 600; letter-spacing: -0.02em; }
+  .header-title { font-family: var(--font-serif); font-size: clamp(28px,4vw,40px); font-weight: 400; line-height: 1.1; color: var(--heading); }
   .header-right { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
   .status-pill { display: flex; align-items: center; gap: 6px; font-size: 11px; padding: 4px 10px; border-radius: 20px; border: 1px solid var(--border-md); color: var(--text-secondary); background: var(--bg); }
   .status-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--green); }
-  .tab-bar { display: flex; gap: 2px; }
-  .tab { background: none; border: none; border-bottom: 2px solid transparent; cursor: pointer; padding: 8px 16px; font-size: 13px; font-weight: 500; color: var(--text-secondary); margin-bottom: -1px; font-family: inherit; }
-  .tab:hover { color: var(--text); }
-  .tab.active { color: var(--text); border-bottom-color: var(--text); }
+  .tab-bar { display: flex; gap: 4px; padding: 4px; border-radius: 12px; background: var(--bg); border: 1px solid var(--border); width: max-content; max-width: 100%; overflow-x: auto; }
+  .tab { background: none; border: 0; border-radius: 9px; cursor: pointer; min-height: 44px; padding: 6px 18px; font-size: 15px; color: var(--text); font-family: inherit; white-space: nowrap; }
+  .tab.active { background: var(--navy); color: #fff; font-weight: 600; }
   .card { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 16px 18px; }
   .pill { cursor: pointer; padding: 5px 14px; border-radius: 20px; font-size: 12px; font-weight: 500; border: 1px solid var(--border-md); color: var(--text-secondary); background: none; font-family: inherit; }
   .pill.s.active { border-color: var(--blue); color: var(--blue); background: var(--blue-light); }
@@ -51,12 +54,12 @@
   input:focus { border-color: var(--blue); }
   .btn { padding: 8px 16px; border-radius: var(--radius-md); font-size: 13px; font-weight: 500; cursor: pointer; border: 1px solid var(--border-md); background: var(--bg-secondary); color: var(--text); font-family: inherit; }
   .btn:hover { background: var(--bg-tertiary); }
-  .btn.primary { background: var(--blue); color: #fff; border-color: var(--blue); }
+  .btn.primary { background: var(--navy); color: #fff; border-color: var(--navy); }
   .btn.primary:hover { opacity: 0.9; }
   .stats-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 10px; margin-bottom: 20px; }
   .stat-card { background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 14px 16px; }
   .stat-label { font-size: 11px; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 4px; }
-  .stat-val { font-size: 28px; font-weight: 600; font-family: var(--font-mono); line-height: 1; margin-bottom: 4px; }
+  .stat-val { font-size: 36px; font-weight: 400; font-family: var(--font-serif); font-variant-numeric: tabular-nums; line-height: 1; margin-bottom: 4px; }
   .stat-sub { font-size: 12px; color: var(--text-secondary); }
   .charts-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 16px; }
   .legend { display: flex; gap: 14px; margin-top: 8px; flex-wrap: wrap; }
@@ -72,7 +75,8 @@
   .drop-zone { border: 2px dashed var(--border-md); border-radius: var(--radius-lg); padding: 40px 20px; text-align: center; cursor: pointer; margin-bottom: 14px; }
   .drop-zone:hover { border-color: var(--blue); }
   .threshold-wrap { margin-left: auto; display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--text-secondary); }
-  .threshold-inp { width: 58px; padding: 4px 8px; font-size: 13px; border-radius: 6px; border: 1px solid var(--border-md); background: var(--bg); color: var(--text); text-align: center; font-family: var(--font-mono); }
+  .threshold-wrap { white-space: nowrap; }
+  input[type="number"].threshold-inp { width: 68px; padding: 4px 8px; font-size: 13px; border-radius: 6px; border: 1px solid var(--border-md); background: var(--bg); color: var(--text); text-align: center; font-family: var(--font-mono); }
   .info-row { display: flex; gap: 10px; font-size: 12px; padding: 7px 0; border-top: 1px solid var(--border); }
   .info-key { font-family: var(--font-mono); color: var(--blue); min-width: 160px; }
   .info-val { color: var(--text-secondary); }
@@ -87,7 +91,9 @@
   .mb-8 { margin-bottom: 8px; } .mb-12 { margin-bottom: 12px; } .mb-16 { margin-bottom: 16px; } .mb-20 { margin-bottom: 20px; }
   .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
   .col-form { display: flex; flex-direction: column; gap: 12px; }
-  .mono { font-family: var(--font-mono); } .text-secondary { color: var(--text-secondary); }
+  .check { display: inline-block; margin-left: 6px; padding: 1px 7px; border-radius: 99px; font-size: 11px; background: var(--amber-bg); border: 1px solid var(--amber-border); color: var(--amber); }
+  .row-btn { background: none; border: 0; cursor: pointer; color: var(--text-secondary); font: inherit; font-size: 12px; padding: 4px 0; text-decoration: underline; }
+  .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; } .text-secondary { color: var(--text-secondary); }
   .text-red { color: var(--red); } .text-blue { color: var(--blue); } .text-green { color: var(--green); }
   .hidden { display: none !important; }
   .section-title { font-size: 14px; font-weight: 600; margin-bottom: 16px; }
@@ -130,14 +136,14 @@
   .zone-stat { font-size: 11px; color: var(--text-secondary); }
   .streak-grid { display: flex; gap: 3px; flex-wrap: wrap; margin-top: 8px; }
   .streak-sq { width: 20px; height: 20px; border-radius: 3px; cursor: pointer; }
-  .streak-sq.s { background: #bfdbfe; }
-  .streak-sq.d { background: #bbf7d0; }
+  .streak-sq.s { background: #2bb3a3; }
+  .streak-sq.d { background: #e0a32e; }
   .streak-sq.r { background: var(--bg-secondary); }
   .streak-sq.today { outline: 2px solid var(--text); outline-offset: 1px; }
   .an-stat-row { display: grid; grid-template-columns: repeat(4,1fr); gap: 10px; margin-bottom: 12px; }
   .an-stat { background: var(--bg-secondary); border-radius: var(--radius-md); padding: 10px 12px; }
   .an-stat-label { font-size: 10px; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.07em; margin-bottom: 3px; }
-  .an-stat-val { font-size: 22px; font-weight: 600; font-family: var(--font-mono); line-height: 1; }
+  .an-stat-val { font-size: 28px; font-weight: 400; font-family: var(--font-serif); line-height: 1; }
   .an-stat-sub { font-size: 11px; color: var(--text-secondary); margin-top: 2px; }
   .diff-note { font-size: 12px; color: var(--text-secondary); padding: 8px 12px; background: var(--bg-secondary); border-radius: var(--radius-md); margin-top: 10px; line-height: 1.5; }
   @media (max-width: 680px) { .an-grid { grid-template-columns: 1fr; } .an-stat-row { grid-template-columns: repeat(2,1fr); } }
@@ -146,7 +152,9 @@
     .stats-grid { grid-template-columns: repeat(2,1fr); }
     .charts-grid { grid-template-columns: 1fr; }
     .two-col { grid-template-columns: 1fr; }
-    .tab { padding: 8px 10px; font-size: 12px; }
+    .tab { padding: 6px 12px; font-size: 14px; }
+    .session-grid { grid-template-columns: 1fr 52px 48px 64px 28px; }
+    .session-grid .src { display: none; }
   }
 </style>
 </head>
@@ -177,6 +185,8 @@
     </div>
   </div>
 
+  <div id="skip-msg" role="status" style="font-size:13px;color:var(--red);"></div>
+
   <!-- DASHBOARD -->
   <div id="tab-dashboard">
     <div class="flex gap-8 mb-20" style="align-items:center;flex-wrap:wrap;">
@@ -199,17 +209,17 @@
         <div class="label mb-8">Strain per session</div>
         <div class="chart-wrap"><canvas id="bar-chart" style="width:100%;display:block;"></canvas><div class="chart-tooltip" id="bar-tooltip"></div></div>
         <div class="legend">
-          <div class="legend-item"><span class="legend-box" style="background:#378ADD;"></span> Normal</div>
-          <div class="legend-item"><span class="legend-box" style="background:#E24B4A;"></span> Above threshold</div>
+          <div class="legend-item"><span class="legend-box" style="background:#2bb3a3;"></span> Normal</div>
+          <div class="legend-item"><span class="legend-box" style="background:#dc2626;"></span> Above threshold</div>
         </div>
       </div>
       <div class="card">
         <div class="label mb-8">Rolling averages</div>
         <div class="chart-wrap"><canvas id="line-chart" style="width:100%;display:block;"></canvas><div class="chart-tooltip" id="line-tooltip"></div></div>
         <div class="legend">
-          <div class="legend-item"><span class="legend-line" style="background:#378ADD;opacity:0.4;"></span> Sessions</div>
-          <div class="legend-item"><span class="legend-line" style="background:#EF9F27;"></span> 7-day avg</div>
-          <div class="legend-item"><span class="legend-line" style="background:#7F77DD;"></span> 30-day avg</div>
+          <div class="legend-item"><span class="legend-line" style="background:#2bb3a3;opacity:0.4;"></span> Sessions</div>
+          <div class="legend-item"><span class="legend-line" style="background:#e0a32e;"></span> 7-day avg</div>
+          <div class="legend-item"><span class="legend-line" style="background:#3d6a9e;"></span> 30-day avg</div>
         </div>
       </div>
     </div>
@@ -219,7 +229,7 @@
     </div>
     <div id="untagged-notice" class="notice hidden">
       <span id="untagged-text"></span>
-      <button class="btn" style="font-size:12px;white-space:nowrap;" onclick="showTab('log',document.querySelectorAll('.tab')[1])">Tag now →</button>
+      <button class="btn" style="font-size:12px;white-space:nowrap;" onclick="showTab('log',document.querySelectorAll('.tab')[2])">Tag now →</button>
     </div>
   </div>
 
@@ -247,6 +257,7 @@
         <div class="section-title">Tag imported sessions</div>
         <div class="small-title" id="tag-queue-desc">Sessions from WHOOP need to be classified as Singles or Doubles.</div>
         <div id="tag-queue"></div>
+        <div id="skipped-list"></div>
       </div>
     </div>
   </div>
@@ -279,6 +290,7 @@
 </div>
 
 <script>
+const LOW_STRAIN = 7; // below this, check that WHOOP captured the session
 const STORAGE_KEY = 'bk-tennis-strain-PERMANENT';
 let sessions = [];
 let activeType = 'all';
@@ -300,10 +312,11 @@ function updateStatus(err) {
   const dot = document.getElementById('storage-dot');
   const el = document.getElementById('storage-status');
   if (!el) return;
-  if (err) { dot.style.background='#E24B4A'; el.textContent='Storage error'; return; }
-  const tagged = sessions.filter(s=>s.type==='singles'||s.type==='doubles').length;
+  if (err) { dot.style.background='#dc2626'; el.textContent='Storage error'; return; }
+  const kept = sessions.filter(s=>s.type!=='skip');
+  const tagged = kept.filter(s=>s.type==='singles'||s.type==='doubles').length;
   dot.style.background = '#3B6D11';
-  el.textContent = sessions.length+' sessions · '+tagged+' tagged';
+  el.textContent = kept.length+' sessions · '+tagged+' tagged'+(kept.length<sessions.length?' · '+(sessions.length-kept.length)+' skipped':'');
 }
 
 async function writeTagToGitHub(id, type) {
@@ -313,11 +326,9 @@ async function writeTagToGitHub(id, type) {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ id, type })
     });
-    if (!resp.ok) {
-      const err = await resp.json();
-      console.warn('Tag write failed:', err);
-    }
-  } catch(e) { console.warn('Could not write tag to GitHub:', e); }
+    if (!resp.ok) throw new Error('HTTP ' + resp.status);
+    return true;
+  } catch(e) { console.warn('Could not write tag to GitHub:', e); return false; }
 }
 
 async function fetchDataJson() {
@@ -328,8 +339,9 @@ async function fetchDataJson() {
     if (!data.sessions || !data.sessions.length) return;
     const localMap = new Map(sessions.map(s=>[s.id,s]));
     const merged = data.sessions.map(s => {
-      const local = localMap.get(s.id);
-      return { ...s, type: (local && (local.type==='singles'||local.type==='doubles')) ? local.type : (s.type||null) };
+      const local = localMap.get(s.id) || {};
+      const fresh = local.type && local.pendingAt && Date.now() - local.pendingAt < 2*864e5 && local.type !== s.type;
+      return fresh ? { ...s, type: local.type, pendingAt: local.pendingAt } : { ...s, type: s.type || local.type || null };
     });
     const remoteIds = new Set(data.sessions.map(s=>s.id));
     sessions.filter(s=>!remoteIds.has(s.id)).forEach(s=>merged.push(s));
@@ -401,11 +413,11 @@ function drawBar(id, data, threshold) {
   ctx.fillText('Strain',0,0); ctx.restore();
   ctx.strokeStyle='rgba(0,0,0,0.12)'; ctx.lineWidth=0.5;
   ctx.beginPath(); ctx.moveTo(PAD_L,PAD_T); ctx.lineTo(PAD_L,PAD_T+cH); ctx.stroke();
-  const bw=Math.max(2,(cW/data.length)-1.5);
+  const step=cW/data.length, bw=Math.max(0.8,step-Math.min(1.5,step*0.3)); // every session fits, newest at the right edge
   data.forEach((d,i)=>{
     const bh=Math.max(2,(d.y/max)*cH);
-    const x=PAD_L+i*(bw+1.5), y=PAD_T+cH-bh;
-    ctx.fillStyle=(threshold&&d.y>threshold)?'#E24B4A':'#378ADD'; ctx.globalAlpha=0.82;
+    const x=PAD_L+i*step, y=PAD_T+cH-bh;
+    ctx.fillStyle=(threshold&&d.y>threshold)?'#dc2626':'#2bb3a3'; ctx.globalAlpha=0.82;
     ctx.beginPath();
     if(ctx.roundRect) ctx.roundRect(x,y,bw,bh,1.5); else ctx.rect(x,y,bw,bh);
     ctx.fill();
@@ -413,7 +425,7 @@ function drawBar(id, data, threshold) {
   ctx.globalAlpha=1;
   if(threshold){
     const ty=PAD_T+cH-(threshold/max)*cH;
-    ctx.strokeStyle='#E24B4A'; ctx.lineWidth=1; ctx.setLineDash([5,4]);
+    ctx.strokeStyle='#dc2626'; ctx.lineWidth=1; ctx.setLineDash([5,4]);
     ctx.beginPath(); ctx.moveTo(PAD_L,ty); ctx.lineTo(W-PAD_R,ty); ctx.stroke(); ctx.setLineDash([]);
   }
 }
@@ -458,7 +470,7 @@ function drawLine(id, datasets) {
 function renderDash(forcedThr) {
   const thr=forcedThr||parseFloat(document.getElementById('threshold-inp').value)||15;
   const typed=sessions
-    .filter(s=>activeType==='all'||s.type===activeType)
+    .filter(s=>s.type!=='skip'&&(activeType==='all'||s.type===activeType))
     .sort((a,b)=>new Date(a.date)-new Date(b.date));
   const strains=typed.map(s=>s.strain);
   const avg=strains.length?(strains.reduce((a,b)=>a+b,0)/strains.length).toFixed(1):'—';
@@ -479,9 +491,9 @@ function renderDash(forcedThr) {
     drawBar('bar-chart',chartData,thr);
     const r7=rolling(strains,7),r30=rolling(strains,30);
     drawLine('line-chart',[
-      {data:chartData,color:'#378ADD',width:0.8,alpha:0.35},
-      {data:r7.map((v,i)=>({x:i,y:+v.toFixed(2)})),color:'#EF9F27',width:2},
-      {data:r30.map((v,i)=>({x:i,y:+v.toFixed(2)})),color:'#7F77DD',width:2},
+      {data:chartData,color:'#2bb3a3',width:0.8,alpha:0.35},
+      {data:r7.map((v,i)=>({x:i,y:+v.toFixed(2)})),color:'#e0a32e',width:2},
+      {data:r30.map((v,i)=>({x:i,y:+v.toFixed(2)})),color:'#3d6a9e',width:2},
     ]);
     setupBarTooltip('bar-chart','bar-tooltip',chartData,thr);
     setupLineTooltip('line-chart','line-tooltip',chartData,r7,r30);
@@ -491,23 +503,23 @@ function renderDash(forcedThr) {
   if(!recent.length){
     list.innerHTML='<div style="font-size:13px;color:var(--text-secondary);padding:20px 0;text-align:center;">No sessions yet.</div>';
   } else {
-    list.innerHTML='<div class="session-grid session-header"><span>Date</span><span>Strain</span><span>Duration</span><span>Type</span><span>Source</span><span></span></div>'+
+    list.innerHTML='<div class="session-grid session-header"><span>Date</span><span>Strain</span><span>Mins</span><span>Type</span><span class="src">Source</span><span></span></div>'+
     recent.map(s=>{
       const flagged=s.strain>thr;
       const d=new Date(s.date+'T12:00:00');
       const dateStr=d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
       const typeLabel=s.type?s.type.charAt(0).toUpperCase()+s.type.slice(1):'<span style="color:var(--amber)">Untagged</span>';
       return '<div class="session-grid session-row">'+
-        '<span class="text-secondary">'+dateStr+'</span>'+
+        '<span class="text-secondary">'+dateStr+(s.strain<LOW_STRAIN?'<span class="check">Check'+(s.avgHr?' · avg HR '+s.avgHr:'')+(s.pctRecorded!=null?' · '+Math.round(s.pctRecorded)+'% recorded':'')+'</span>':'')+'</span>'+
         '<span class="mono" style="font-weight:600;color:'+(flagged?'var(--red)':'var(--blue)')+';">'+s.strain.toFixed(1)+'</span>'+
         '<span class="mono text-secondary">'+(s.duration?s.duration+'m':'—')+'</span>'+
         '<span style="font-size:12px;">'+typeLabel+'</span>'+
-        '<span class="text-secondary" style="font-size:11px;text-transform:uppercase;">'+(s.source||'manual')+'</span>'+
-        '<button onclick="deleteSession(\''+s.id+'\')" style="background:none;border:none;cursor:pointer;color:var(--text-secondary);font-size:14px;padding:0;">✕</button>'+
+        '<span class="text-secondary src" style="font-size:11px;text-transform:uppercase;">'+(s.source||'manual')+'</span>'+
+        '<button class="row-btn" aria-label="Skip the '+dateStr+' session for good" onclick="skipSession(\''+s.id+'\')">Skip</button>'+
         '</div>';
     }).join('');
   }
-  const untagged=sessions.filter(s=>s.type!=='singles'&&s.type!=='doubles');
+  const untagged=sessions.filter(s=>s.type!=='singles'&&s.type!=='doubles'&&s.type!=='skip');
   const notice=document.getElementById('untagged-notice');
   if(untagged.length){
     notice.classList.remove('hidden');
@@ -515,10 +527,17 @@ function renderDash(forcedThr) {
   } else notice.classList.add('hidden');
 }
 
-function deleteSession(id){sessions=sessions.filter(s=>s.id!==id);save();renderDash();}
+
+function renderSkipped() {
+  const el=document.getElementById('skipped-list'), list=sessions.filter(s=>s.type==='skip').reverse();
+  el.innerHTML=!list.length?'':'<div class="section-title" style="margin:20px 0 4px;">Skipped for good</div><div class="small-title">Left out of every chart and average. Tag one to bring it back.</div>'+list.map(s=>
+    '<div class="tag-card"><span>'+new Date(s.date+'T12:00:00').toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})+' · strain '+s.strain.toFixed(1)+'</span><span class="flex gap-8">'+
+    '<button class="btn" onclick="tagSession(\''+s.id+'\',\'singles\')">Singles</button><button class="btn" onclick="tagSession(\''+s.id+'\',\'doubles\')">Doubles</button></span></div>').join('');
+}
 
 function renderTagQueue() {
-  const queue=sessions.filter(s=>s.type!=='singles'&&s.type!=='doubles');
+  renderSkipped();
+  const queue=sessions.filter(s=>s.type!=='singles'&&s.type!=='doubles'&&s.type!=='skip');
   const el=document.getElementById('tag-queue');
   const desc=document.getElementById('tag-queue-desc');
   if(!queue.length){
@@ -545,14 +564,21 @@ function renderTagQueue() {
 }
 
 function tagSession(id, type) {
-  sessions=sessions.map(s=>s.id===id?{...s,type}:s);
+  sessions=sessions.map(s=>s.id===id?{...s,type,pendingAt:Date.now()}:s);
   save(); renderTagQueue(); updateStatus(); renderDash();
   const savingEl = document.getElementById('saving-'+id);
   if(savingEl) savingEl.classList.remove('hidden');
   writeTagToGitHub(id, type).finally(()=>{ if(savingEl) savingEl.classList.add('hidden'); });
 }
 
-function skipSession(id){sessions=sessions.filter(s=>s.id!==id);save();renderTagQueue();}
+// Skip for good: the session stays in the file as "skip", so a sync can't bring it back into the numbers.
+async function skipSession(id){
+  sessions=sessions.map(s=>s.id===id?{...s,type:'skip',pendingAt:Date.now()}:s);
+  save();renderTagQueue();renderDash();
+  const ok=await writeTagToGitHub(id,'skip');
+  const el=document.getElementById('skip-msg');
+  if(el) el.textContent=ok?'':'That skip is saved on this device only, because the tag service did not accept it. Skip it in Day Ahead to make it stick everywhere.';
+}
 
 function addManual(){
   const date=document.getElementById('m-date').value;
@@ -637,15 +663,14 @@ function setupBarTooltip(canvasId, tooltipId, data, threshold) {
     const rect = canvas.getBoundingClientRect();
     const W = rect.width;
     const cW = W - PAD_L - PAD_R;
-    const bw = Math.max(2, (cW / data.length) - 1.5);
-    const idx = Math.floor((e.offsetX - PAD_L) / (bw + 1.5));
+    const idx = Math.floor((e.offsetX - PAD_L) / (cW / data.length));
     if (idx < 0 || idx >= data.length) { tooltip.style.opacity=0; return; }
     const s = data[idx];
     const typeLabel = s.type ? s.type.charAt(0).toUpperCase()+s.type.slice(1) : 'Untagged';
     const flagged = threshold && s.y > threshold;
     tooltip.innerHTML =
       '<strong>'+formatTooltipDate(s.date)+'</strong><br>'+
-      'Strain: <strong style="color:'+(flagged?'#fc8181':'#63b3ed')+'">'+s.y.toFixed(1)+'</strong>'+(flagged?' <span style="font-size:10px;color:#fc8181;">above threshold</span>':'')+'<br>'+
+      'Strain: <strong style="color:'+(flagged?'#fc8181':'#5fd0c2')+'">'+s.y.toFixed(1)+'</strong>'+(flagged?' <span style="font-size:10px;color:#fc8181;">above threshold</span>':'')+'<br>'+
       'Type: '+typeLabel;
     const tx = e.offsetX + 12;
     const ty = e.offsetY - 50;
@@ -672,8 +697,8 @@ function setupLineTooltip(canvasId, tooltipId, data, r7, r30) {
     const avg30 = r30[idx] ? r30[idx].toFixed(1) : '—';
     tooltip.innerHTML =
       '<strong>'+formatTooltipDate(s.date)+'</strong><br>'+
-      '7-day avg: <strong style="color:#EF9F27">'+avg7+'</strong><br>'+
-      '30-day avg: <strong style="color:#7F77DD">'+avg30+'</strong>';
+      '7-day avg: <strong style="color:#e0a32e">'+avg7+'</strong><br>'+
+      '30-day avg: <strong style="color:#3d6a9e">'+avg30+'</strong>';
     const tx = e.offsetX + 12;
     const ty = e.offsetY - 50;
     tooltip.style.left = (tx + 130 > W ? tx - 150 : tx) + 'px';
@@ -742,7 +767,7 @@ function renderAnalytics() {
   const months = {};
   all.forEach(s => {
     const d = new Date(s.date+'T12:00:00');
-    const key = d.getFullYear()+'-'+(d.getMonth()+1);
+    const key = d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0');
     const label = d.toLocaleDateString('en-US',{month:'short',year:'2-digit'});
     if (!months[key]) months[key] = {label, singles:[], doubles:[], all:[]};
     months[key].all.push(s.strain);
@@ -861,8 +886,8 @@ function renderAnalytics() {
       <div class="an-title">Monthly Strain Average</div>
       <div class="chart-wrap">${momHtml}</div>
       <div style="display:flex;gap:12px;font-size:11px;color:var(--text-secondary);margin-top:6px;">
-        <span style="display:flex;align-items:center;gap:4px;"><span style="width:10px;height:10px;border-radius:2px;background:#BFDBFE;display:inline-block;"></span>Singles</span>
-        <span style="display:flex;align-items:center;gap:4px;"><span style="width:10px;height:10px;border-radius:2px;background:#BBF7D0;display:inline-block;"></span>Doubles</span>
+        <span style="display:flex;align-items:center;gap:4px;"><span style="width:10px;height:10px;border-radius:2px;background:#2bb3a3;display:inline-block;"></span>Singles</span>
+        <span style="display:flex;align-items:center;gap:4px;"><span style="width:10px;height:10px;border-radius:2px;background:#e0a32e;display:inline-block;"></span>Doubles</span>
       </div>
     </div>
 
@@ -890,7 +915,7 @@ function renderAnalytics() {
         ${avg(sStrains) > avg(dStrains) 
           ? 'Singles push <strong>+' + (avg(sStrains)-avg(dStrains)).toFixed(1) + '</strong> harder on strain'
           : 'Doubles push <strong>+' + (avg(dStrains)-avg(sStrains)).toFixed(1) + '</strong> harder on strain'}.
-        Doubles run <strong>+${dDur.length&&sDur.length?Math.abs(Math.round(avg(dDur))-Math.round(avg(sDur)))+'m':' — '}m</strong> longer on average.
+        Doubles run <strong>+${dDur.length&&sDur.length?Math.abs(Math.round(avg(dDur))-Math.round(avg(sDur)))+'m':' — '}</strong> longer on average.
       </div>
     </div>
 
@@ -912,15 +937,15 @@ function renderAnalytics() {
       <div class="an-eyebrow">Consistency</div>
       <div class="an-title">Streak & Rest Tracking</div>
       <div class="an-stat-row" style="grid-template-columns:repeat(3,1fr);margin-bottom:16px;">
-        <div class="an-stat"><div class="an-stat-label">Current streak</div><div class="an-stat-val" style="color:#ea580c;">${currentStreak}</div><div class="an-stat-sub">days</div></div>
+        <div class="an-stat"><div class="an-stat-label">Current streak</div><div class="an-stat-val" style="">${currentStreak}</div><div class="an-stat-sub">days</div></div>
         <div class="an-stat"><div class="an-stat-label">Longest streak</div><div class="an-stat-val text-blue">${longestStreak}</div><div class="an-stat-sub">days</div></div>
         <div class="an-stat"><div class="an-stat-label">Rest days</div><div class="an-stat-val text-green">${restPct}%</div><div class="an-stat-sub">of days</div></div>
       </div>
       <div style="font-size:11px;color:var(--text-secondary);margin-bottom:6px;">Last 90 days</div>
       <div class="streak-grid">${streakHtml}</div>
       <div style="display:flex;gap:12px;margin-top:8px;font-size:11px;color:var(--text-secondary);">
-        <span style="display:flex;align-items:center;gap:4px;"><span style="width:10px;height:10px;border-radius:2px;background:#bfdbfe;display:inline-block;"></span>Singles</span>
-        <span style="display:flex;align-items:center;gap:4px;"><span style="width:10px;height:10px;border-radius:2px;background:#bbf7d0;display:inline-block;"></span>Doubles</span>
+        <span style="display:flex;align-items:center;gap:4px;"><span style="width:10px;height:10px;border-radius:2px;background:#2bb3a3;display:inline-block;"></span>Singles</span>
+        <span style="display:flex;align-items:center;gap:4px;"><span style="width:10px;height:10px;border-radius:2px;background:#e0a32e;display:inline-block;"></span>Doubles</span>
         <span style="display:flex;align-items:center;gap:4px;"><span style="width:10px;height:10px;border-radius:2px;background:var(--bg-secondary);display:inline-block;"></span>Rest</span>
       </div>
     </div>
@@ -971,7 +996,7 @@ function renderAnalytics() {
           const bh = (sAvg / maxMonthAvg) * barAreaH;
           const x = cx - barPair/2;
           const y = PAD_T + barAreaH - bh;
-          mc.fillStyle = '#BFDBFE';
+          mc.fillStyle = '#2bb3a3';
           mc.beginPath();
           if (mc.roundRect) mc.roundRect(x, y, barW, bh, [2,2,0,0]);
           else mc.rect(x, y, barW, bh);
@@ -982,7 +1007,7 @@ function renderAnalytics() {
           const bh = (dAvg / maxMonthAvg) * barAreaH;
           const x = cx + 1;
           const y = PAD_T + barAreaH - bh;
-          mc.fillStyle = '#BBF7D0';
+          mc.fillStyle = '#e0a32e';
           mc.beginPath();
           if (mc.roundRect) mc.roundRect(x, y, barW, bh, [2,2,0,0]);
           else mc.rect(x, y, barW, bh);
@@ -1012,8 +1037,8 @@ function renderAnalytics() {
           const dAvg = m.doubles.length ? avg(m.doubles).toFixed(1) : '—';
           mTip.innerHTML =
             '<strong>' + m.label + '</strong><br>' +
-            '<span style="color:#63b3ed">Singles avg: ' + sAvg + '</span> · ' + m.singles.length + ' sess<br>' +
-            '<span style="color:#4ade80">Doubles avg: ' + dAvg + '</span> · ' + m.doubles.length + ' sess';
+            '<span style="color:#5fd0c2">Singles avg: ' + sAvg + '</span> · ' + m.singles.length + ' sess<br>' +
+            '<span style="color:#f0c262">Doubles avg: ' + dAvg + '</span> · ' + m.doubles.length + ' sess';
           const tx = e.offsetX + 12;
           const ty = e.offsetY - 60;
           mTip.style.left = (tx + 160 > W ? tx - 170 : tx) + 'px';
@@ -1069,7 +1094,7 @@ function renderAnalytics() {
         const bh = Math.max(3, (w.count / maxW) * (barAreaH - 4));
         const x = i * totalBarW + (W - NUM_WEEKS * totalBarW) / 2;
         const y = barAreaH - bh;
-        fc.fillStyle = w.count >= 5 ? '#185FA5' : w.count >= 3 ? '#60a5fa' : '#bfdbfe';
+        fc.fillStyle = w.count >= 5 ? '#0f2742' : w.count >= 3 ? '#2bb3a3' : '#bfe9e3';
         fc.globalAlpha = 0.85;
         fc.beginPath();
         if (fc.roundRect) fc.roundRect(x, y, bw, bh, 2); else fc.rect(x, y, bw, bh);
@@ -1095,8 +1120,8 @@ function renderAnalytics() {
           const lbl = weeksAgo === 0 ? 'This week' : weeksAgo === 1 ? 'Last week' : weeksAgo + ' weeks ago';
           fTip.innerHTML =
             '<strong>' + lbl + '</strong><br>' +
-            'Sessions: <strong style="color:#63b3ed">' + w.count + '</strong><br>' +
-            '<span style="color:#63b3ed">Singles: ' + w.singles_c + '</span> · <span style="color:#4ade80">Doubles: ' + w.doubles_c + '</span>';
+            'Sessions: <strong style="color:#5fd0c2">' + w.count + '</strong><br>' +
+            '<span style="color:#5fd0c2">Singles: ' + w.singles_c + '</span> · <span style="color:#f0c262">Doubles: ' + w.doubles_c + '</span>';
           const tx = e.offsetX + 12;
           const ty = e.offsetY - 60;
           fTip.style.left = (tx + 160 > W ? tx - 170 : tx) + 'px';
@@ -1190,7 +1215,7 @@ function drawRecoveryScatter() {
   dots.forEach(d => {
     ctx.beginPath();
     ctx.arc(d.x, d.y, 5, 0, Math.PI*2);
-    ctx.fillStyle = d.s.type === 'singles' ? 'rgba(37,99,235,0.65)' : 'rgba(22,163,74,0.65)';
+    ctx.fillStyle = d.s.type === 'singles' ? 'rgba(43,179,163,0.75)' : 'rgba(224,163,46,0.8)';
     ctx.fill();
   });
 
@@ -1214,8 +1239,8 @@ function drawRecoveryScatter() {
       tip.innerHTML =
         '<strong>' + dateLabel + '</strong><br>' +
         'Type: ' + typeLabel + '<br>' +
-        'Strain: <strong style="color:#63b3ed">' + s.strain.toFixed(1) + '</strong><br>' +
-        'Recovery: <strong style="color:#4ade80">' + s.recovery + '%</strong>';
+        'Strain: <strong style="color:#5fd0c2">' + s.strain.toFixed(1) + '</strong><br>' +
+        'Recovery: <strong style="color:#f0c262">' + s.recovery + '%</strong>';
       const tx = closest.x + 12;
       const ty = closest.y - 64;
       tip.style.left = (tx + 160 > W ? closest.x - 170 : tx) + 'px';
