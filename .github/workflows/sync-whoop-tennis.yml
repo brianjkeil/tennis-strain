@@ -5,6 +5,10 @@ on:
     - cron: '0 */6 * * *'
   workflow_dispatch:
 
+concurrency:
+  group: whoop-sync # two runs at once would spend the same token
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
@@ -14,6 +18,7 @@ jobs:
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
+        with: { ref: main } # newest commit, so a queued run never uses an old token
 
       - name: Fetch WHOOP data and write data.json
         id: fetch
@@ -28,12 +33,33 @@ jobs:
           const CLIENT_ID     = process.env.WHOOP_CLIENT_ID;
           const CLIENT_SECRET = process.env.WHOOP_CLIENT_SECRET;
 
-          // Read refresh token from repo file instead of secret
+          // The refresh token changes on every run, so it is kept in the repository, encrypted (AES-256-GCM) with a
+          // key made from the WHOOP client secret. To start over, commit a fresh token as plain whoop_token.txt:
+          // the next run uses it once, encrypts the new one and removes that file.
+          const crypto = require('crypto');
+          const PLAIN = 'whoop_token.txt', SEALED = 'whoop_token.enc';
+          const key = () => crypto.createHash('sha256').update('tennis-strain:' + CLIENT_SECRET).digest();
+          function loadToken() {
+            if (fs.existsSync(PLAIN)) return fs.readFileSync(PLAIN, 'utf8').trim();
+            const b = Buffer.from(fs.readFileSync(SEALED, 'utf8'), 'base64');
+            const d = crypto.createDecipheriv('aes-256-gcm', key(), b.subarray(0, 12));
+            d.setAuthTag(b.subarray(12, 28));
+            return Buffer.concat([d.update(b.subarray(28)), d.final()]).toString('utf8');
+          }
+          function saveToken(token) {
+            const iv = crypto.randomBytes(12), c = crypto.createCipheriv('aes-256-gcm', key(), iv);
+            const body = Buffer.concat([c.update(token, 'utf8'), c.final()]);
+            fs.writeFileSync(SEALED, Buffer.concat([iv, c.getAuthTag(), body]).toString('base64') + '\n');
+            fs.rmSync(PLAIN, { force: true });
+            if (loadToken() !== token) throw new Error('The saved WHOOP token could not be read back.');
+          }
+
           let REFRESH_TOKEN = '';
           try {
-            REFRESH_TOKEN = fs.readFileSync('whoop_token.txt', 'utf8').trim();
+            if (!CLIENT_SECRET) throw new Error('WHOOP_CLIENT_SECRET is not set');
+            REFRESH_TOKEN = loadToken();
           } catch(e) {
-            console.error('Could not read whoop_token.txt — file missing from repo.');
+            console.error('Could not read the WHOOP token: ' + e.message);
             process.exit(1);
           }
 
@@ -111,7 +137,6 @@ jobs:
 
           async function run() {
             console.log('Refreshing WHOOP access token...');
-            console.log('Token preview:', REFRESH_TOKEN.substring(0,20) + '...' + REFRESH_TOKEN.slice(-4));
             console.log('Client ID preview:', CLIENT_ID ? CLIENT_ID.substring(0,10) + '...' : 'MISSING');
             console.log('Client Secret present:', CLIENT_SECRET ? 'YES (' + CLIENT_SECRET.length + ' chars)' : 'MISSING');
 
@@ -132,11 +157,9 @@ jobs:
             const accessToken = tokenResp.data.access_token;
             const newRefreshToken = tokenResp.data.refresh_token;
             console.log('Token refreshed successfully.');
-            console.log('New token preview:', newRefreshToken.substring(0,20) + '...' + newRefreshToken.slice(-4));
 
-            // Write new refresh token back to repo file
-            fs.writeFileSync('whoop_token.txt', newRefreshToken + '\n');
-            console.log('New refresh token written to whoop_token.txt');
+            saveToken(newRefreshToken); // the old one stops working now, so save before anything else can fail
+            console.log('New refresh token saved, encrypted.');
 
             console.log('Fetching tennis workouts (sport_id=' + TENNIS_SPORT_ID + ')...');
             const cutoff = new Date('2026-01-01T00:00:00Z');
@@ -337,10 +360,13 @@ jobs:
           run().catch(e => { console.error(e); process.exit(1); });
           EOF
 
-      - name: Commit data.json and token to repo
+      - name: Commit data.json and encrypted token to repo
+        if: always() # the new token must be saved even if a later step fails
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data.json tags.json skipped.json whoop_token.txt 2>/dev/null || true
+          for f in whoop_token.enc data.json tags.json skipped.json; do if [ -f "$f" ]; then git add "$f"; fi; done
+          git rm -q --cached --ignore-unmatch whoop_token.txt
           git diff --staged --quiet || git commit -m "chore: sync WHOOP tennis data $(date -u '+%Y-%m-%d')"
+          git pull --rebase --autostash -q || true
           git push
