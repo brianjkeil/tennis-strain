@@ -1933,14 +1933,14 @@
     {
       "id": "whoop-api-085364de-baa7-4e10-a197-05434f7b58cb",
       "date": "2026-07-09",
-      "strain": 5.2,
+      "strain": 8.4,
       "type": "doubles",
-      "duration": 23,
+      "duration": 86,
       "recovery": 89,
       "source": "whoop-api",
-      "start": "2026-07-09T12:59:00.210Z",
-      "avgHr": 94,
-      "maxHr": 119,
+      "start": "2026-07-09T12:35:00.000Z",
+      "avgHr": 92,
+      "maxHr": 131,
       "pctRecorded": 1
     },
     {
@@ -2558,13 +2558,13 @@
     {
       "id": "whoop-api-0106a66c-dcf0-431a-930e-b5c7a7248f65",
       "date": "2026-09-02",
-      "strain": 6.9,
+      "strain": 9.1,
       "type": "doubles",
-      "duration": 20,
+      "duration": 104,
       "recovery": 45,
       "source": "whoop-api",
-      "start": "2026-09-02T13:14:00.020Z",
-      "avgHr": 115,
+      "start": "2026-09-02T11:50:00.000Z",
+      "avgHr": 92,
       "maxHr": 139,
       "pctRecorded": 1
     },
@@ -3164,7 +3164,7 @@
       "id": "whoop-api-f1bd403f-4409-48e2-b4e6-0f8de4c9496c",
       "date": "2026-11-07",
       "strain": 5.4,
-      "type": "doubles",
+      "type": "skip",
       "duration": 28,
       "recovery": 68,
       "source": "whoop-api",
@@ -3172,7 +3172,7 @@
       "avgHr": 94,
       "maxHr": 127,
       "pctRecorded": 1,
-      "tagSource": "calendar"
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-b7bb68a9-24e0-45a0-b260-19dde0104c91",
@@ -3407,13 +3407,13 @@
     {
       "id": "whoop-api-ef15e199-2415-405d-bbbd-9b610df6abe7",
       "date": "2026-11-23",
-      "strain": 5.2,
+      "strain": 7,
       "type": "doubles",
-      "duration": 17,
+      "duration": 92,
       "recovery": 40,
       "source": "whoop-api",
-      "start": "2026-11-23T13:00:00.790Z",
-      "avgHr": 101,
+      "start": "2026-11-23T12:50:00.000Z",
+      "avgHr": 87,
       "maxHr": 124,
       "pctRecorded": 1,
       "tagSource": "calendar"
@@ -3446,7 +3446,7 @@
       "id": "whoop-api-bbd67c21-fb3b-4d00-92cb-0ce7c086e7df",
       "date": "2026-11-24",
       "strain": 5.6,
-      "type": "singles",
+      "type": "skip",
       "duration": 60,
       "recovery": 77,
       "source": "whoop-api",
@@ -3502,7 +3502,7 @@
       "id": "whoop-api-eee6fc42-82e7-4534-89dd-ed721e57d304",
       "date": "2026-11-28",
       "strain": 6.1,
-      "type": "singles",
+      "type": "skip",
       "duration": 63,
       "recovery": 39,
       "source": "whoop-api",
@@ -3610,7 +3610,7 @@
       "id": "whoop-api-951b54eb-d03e-4ec7-8322-a9c98eb2e445",
       "date": "2026-12-10",
       "strain": 6.2,
-      "type": "doubles",
+      "type": "skip",
       "duration": 176,
       "recovery": 64,
       "source": "whoop-api",
@@ -3618,13 +3618,13 @@
       "avgHr": 73,
       "maxHr": 133,
       "pctRecorded": 0.9998106,
-      "tagSource": "calendar"
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-57f58eb4-0769-4e10-8837-30937a79fe69",
       "date": "2026-12-11",
       "strain": 5.6,
-      "type": "doubles",
+      "type": "skip",
       "duration": 180,
       "recovery": 85,
       "source": "whoop-api",
@@ -3632,13 +3632,13 @@
       "avgHr": 70,
       "maxHr": 141,
       "pctRecorded": 1,
-      "tagSource": "calendar"
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-1f102b4a-c856-4944-90f6-df06a040bafd",
       "date": "2026-12-11",
       "strain": 4.7,
-      "type": "doubles",
+      "type": "skip",
       "duration": 115,
       "recovery": 85,
       "source": "whoop-api",
@@ -3646,13 +3646,13 @@
       "avgHr": 68,
       "maxHr": 129,
       "pctRecorded": 1,
-      "tagSource": "calendar"
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-c948b2ab-5486-471f-8975-01535c74310f",
       "date": "2026-12-12",
       "strain": 5.3,
-      "type": "doubles",
+      "type": "skip",
       "duration": 231,
       "recovery": 53,
       "source": "whoop-api",
@@ -3660,7 +3660,7 @@
       "avgHr": 67,
       "maxHr": 125,
       "pctRecorded": 0.9999278,
-      "tagSource": "calendar"
+      "tagSource": "you"
     },
     {
       "id": "whoop-api-403990f4-0780-4604-8aca-288667dcad97",
@@ -3900,11 +3900,11 @@
       "pctRecorded": 1
     }
   ],
-  "lastSync": "2027-01-01T19:02:23.103Z",
+  "lastSync": "2027-01-01T19:23:49.374Z",
   "syncStats": {
     "added": 0,
-    "preserved": 293,
-    "updated": 2,
+    "preserved": 292,
+    "updated": 3,
     "total": 297
   }
 }
